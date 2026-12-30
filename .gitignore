@@ -1,0 +1,37 @@
+# Dependencias y resultados: se rehacen con npm install y npm run build
+node_modules/
+dist/
+salida/
+*.tsbuildinfo
+.vite/
+
+# Copia digital de Google: se usa como fuente, no se redistribuye
+Corografia_de_la_Provincia_de_Toro.pdf*
+
+# Fotos, dibujos y artículos: referencia, sin permiso de publicación
+imagenes/
+
+# Originales de Sketchfab: pesan 300 MB; en publico/ va la versión preparada
+models/
+
+# Capturas y vídeos de las pruebas
+capturas/
+
+# Claves y ajustes de cada equipo
+.env
+.env.*
+*.pem
+*.key
+*.local
+.claude/
+
+# Restos del sistema, de los editores y de Python
+*:Zone.Identifier
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+__pycache__/
+*.pyc
+*.log
+*.tmp

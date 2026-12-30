@@ -1,0 +1,1186 @@
+{
+ "nota": "Animales que se pueden coger y perros con nombre. Que en la villa hubiera mulas, burros, caballos y perros es VER; cada uno, su dueño y su sitio, INV. 'dueno' es el id de un vecino; vacío, de nadie con nombre. En 1812 quedan menos: se los llevan los ejércitos (A-26). 'capa' es el color. Los de 'cerrada' están en un corral o en el prado.",
+ "bestias": [
+  {
+   "id": "burra-rosalia",
+   "t": "burro",
+   "capa": 1,
+   "nombre": "La burra de Rosalía",
+   "dueno": "rosalia",
+   "x": 546.3,
+   "y": 246.4,
+   "a": 4.14,
+   "momentos": [
+    "1808-mayo",
+    "1812-junio",
+    "1812-julio"
+   ],
+   "clase": "INV",
+   "pelada": true
+  },
+  {
+   "id": "burro-roque",
+   "t": "burro",
+   "capa": 0,
+   "nombre": "El burro de Roque",
+   "dueno": "roque",
+   "x": 632.3,
+   "y": 402.7,
+   "a": 4.26,
+   "momentos": [
+    "1808-mayo",
+    "1812-junio",
+    "1812-julio"
+   ],
+   "clase": "INV",
+   "pelada": true
+  },
+  {
+   "id": "mula-baltasar",
+   "t": "mula",
+   "capa": 1,
+   "nombre": "La mula de Baltasar",
+   "dueno": "baltasar",
+   "x": 602.5,
+   "y": 326.7,
+   "a": 4.24,
+   "momentos": [
+    "1808-mayo",
+    "1812-junio"
+   ],
+   "clase": "INV"
+  },
+  {
+   "id": "caballo-ramon",
+   "t": "caballo",
+   "capa": 2,
+   "nombre": "El caballo de don Ramón",
+   "dueno": "don-ramon",
+   "x": 808.5,
+   "y": 399.1,
+   "a": -0.88,
+   "momentos": [
+    "1808-mayo"
+   ],
+   "clase": "INV"
+  },
+  {
+   "id": "burra-casilda",
+   "t": "burro",
+   "capa": 2,
+   "nombre": "La burra de Casilda",
+   "dueno": "casilda",
+   "x": 699.6,
+   "y": 502.8,
+   "a": 0.81,
+   "momentos": [
+    "1808-mayo",
+    "1812-junio",
+    "1812-julio"
+   ],
+   "clase": "INV",
+   "pelada": true
+  },
+  {
+   "id": "mula-leandro",
+   "t": "mula",
+   "capa": 2,
+   "nombre": "La mula de Leandro",
+   "dueno": "leandro",
+   "x": 781.6,
+   "y": 574,
+   "a": 1.04,
+   "momentos": [
+    "1808-mayo"
+   ],
+   "clase": "INV"
+  },
+  {
+   "id": "burro-eulogio",
+   "t": "burro",
+   "capa": 1,
+   "nombre": "El burro de Eulogio",
+   "dueno": "eulogio",
+   "x": 813.4,
+   "y": 600.7,
+   "a": 3.76,
+   "momentos": [
+    "1808-mayo",
+    "1812-junio"
+   ],
+   "clase": "INV",
+   "pelada": true
+  },
+  {
+   "id": "burra-ursula",
+   "t": "burro",
+   "capa": 0,
+   "nombre": "La burra de la tía Úrsula",
+   "dueno": "tia-ursula",
+   "x": 648.7,
+   "y": 243.8,
+   "a": 0.59,
+   "momentos": [
+    "1808-mayo",
+    "1812-junio",
+    "1812-julio"
+   ],
+   "clase": "INV",
+   "pelada": true
+  },
+  {
+   "id": "mula-gregorio",
+   "t": "mula",
+   "capa": 0,
+   "nombre": "La mula de Gregorio",
+   "dueno": "gregorio",
+   "x": 721.4,
+   "y": 304.9,
+   "a": 3.76,
+   "momentos": [
+    "1808-mayo"
+   ],
+   "clase": "INV"
+  },
+  {
+   "id": "caballo-forastero",
+   "t": "caballo",
+   "capa": 1,
+   "nombre": "El caballo de un forastero",
+   "dueno": "",
+   "x": 725.4,
+   "y": 482.3,
+   "a": -0.46,
+   "momentos": [
+    "1808-mayo"
+   ],
+   "clase": "INV"
+  },
+  {
+   "id": "burro-gil",
+   "t": "burro",
+   "capa": 2,
+   "nombre": "El burro viejo de Gil",
+   "dueno": "gil",
+   "x": 630.2,
+   "y": 327.6,
+   "a": 0.76,
+   "momentos": [
+    "1808-mayo",
+    "1812-junio"
+   ],
+   "clase": "INV",
+   "pelada": true
+  },
+  {
+   "id": "mula-zacarias",
+   "t": "mula",
+   "capa": 1,
+   "nombre": "La mula de Zacarías",
+   "dueno": "zacarias",
+   "x": 580.8,
+   "y": 261.1,
+   "a": 1.1,
+   "momentos": [
+    "1808-mayo"
+   ],
+   "clase": "INV"
+  },
+  {
+   "id": "burra-catalina",
+   "t": "burro",
+   "capa": 1,
+   "nombre": "La burra de Catalina",
+   "dueno": "catalina",
+   "x": 513.2,
+   "y": 261.9,
+   "a": 4.54,
+   "momentos": [
+    "1808-mayo"
+   ],
+   "clase": "INV",
+   "pelada": true
+  },
+  {
+   "id": "mula-isidro",
+   "t": "mula",
+   "capa": 2,
+   "nombre": "La mula de Isidro",
+   "dueno": "isidro",
+   "x": 487.6,
+   "y": 333.3,
+   "a": 4.87,
+   "momentos": [
+    "1808-mayo",
+    "1812-junio"
+   ],
+   "clase": "INV"
+  },
+  {
+   "id": "burro-hilario",
+   "t": "burro",
+   "capa": 0,
+   "nombre": "El burro de Hilario",
+   "dueno": "hilario",
+   "x": 686.5,
+   "y": 610.7,
+   "a": 3.67,
+   "momentos": [
+    "1808-mayo",
+    "1812-junio",
+    "1812-julio"
+   ],
+   "clase": "INV",
+   "pelada": true
+  },
+  {
+   "id": "caballo-tomas",
+   "t": "caballo",
+   "capa": 3,
+   "nombre": "La yegua de don Tomás",
+   "dueno": "don-tomas",
+   "x": 692.3,
+   "y": 573.2,
+   "a": 2.4,
+   "momentos": [
+    "1808-mayo"
+   ],
+   "clase": "INV"
+  },
+  {
+   "id": "burra-manuela",
+   "t": "burro",
+   "capa": 2,
+   "nombre": "La burra de Manuela",
+   "dueno": "manuela",
+   "x": 880.9,
+   "y": 570.1,
+   "a": 3.91,
+   "momentos": [
+    "1808-mayo"
+   ],
+   "clase": "INV",
+   "pelada": true
+  },
+  {
+   "id": "mula-justo",
+   "t": "mula",
+   "capa": 1,
+   "nombre": "La mula vieja del tío Justo",
+   "dueno": "tio-justo",
+   "x": 566.3,
+   "y": 638.5,
+   "a": 0.17,
+   "momentos": [
+    "1808-mayo",
+    "1812-junio"
+   ],
+   "clase": "INV"
+  },
+  {
+   "id": "caballo-eusebio",
+   "t": "caballo",
+   "capa": 1,
+   "nombre": "El caballo de Eusebio",
+   "dueno": "eusebio",
+   "x": 871.5,
+   "y": 415.6,
+   "a": 4.47,
+   "momentos": [
+    "1808-mayo"
+   ],
+   "clase": "INV"
+  },
+  {
+   "id": "burro-damian",
+   "t": "burro",
+   "capa": 0,
+   "nombre": "El burro de Damián",
+   "dueno": "damian",
+   "x": 559.7,
+   "y": 354.5,
+   "a": -0.79,
+   "momentos": [
+    "1808-mayo",
+    "1812-junio",
+    "1812-julio"
+   ],
+   "clase": "INV",
+   "pelada": true
+  },
+  {
+   "id": "corral-mula-0",
+   "t": "mula",
+   "capa": 0,
+   "nombre": "Una mula de Baltasar",
+   "dueno": "baltasar",
+   "x": 794.4,
+   "y": 602.7,
+   "a": 1.17,
+   "momentos": [
+    "1808-mayo",
+    "1812-junio"
+   ],
+   "clase": "INV",
+   "cerrada": true,
+   "pelada": true
+  },
+  {
+   "id": "corral-mula-1",
+   "t": "mula",
+   "capa": 1,
+   "nombre": "Una mula de Gregorio",
+   "dueno": "gregorio",
+   "x": 797.6,
+   "y": 599.1,
+   "a": 1.17,
+   "momentos": [
+    "1808-mayo"
+   ],
+   "clase": "INV",
+   "cerrada": true,
+   "pelada": true
+  },
+  {
+   "id": "corral-burro-2",
+   "t": "burro",
+   "capa": 2,
+   "nombre": "Un burro de Baltasar",
+   "dueno": "baltasar",
+   "x": 792,
+   "y": 600.2,
+   "a": 5.29,
+   "momentos": [
+    "1808-mayo",
+    "1812-junio",
+    "1812-julio"
+   ],
+   "clase": "INV",
+   "cerrada": true,
+   "pelada": true
+  },
+  {
+   "id": "corral-mula-3",
+   "t": "mula",
+   "capa": 3,
+   "nombre": "Una mula de Leandro",
+   "dueno": "leandro",
+   "x": 721.3,
+   "y": 346.2,
+   "a": 1.17,
+   "momentos": [
+    "1808-mayo",
+    "1812-junio"
+   ],
+   "clase": "INV",
+   "cerrada": true,
+   "pelada": true
+  },
+  {
+   "id": "corral-caballo-4",
+   "t": "caballo",
+   "capa": 0,
+   "nombre": "Un potro de Leandro",
+   "dueno": "leandro",
+   "x": 718.6,
+   "y": 348.5,
+   "a": 4.53,
+   "momentos": [
+    "1808-mayo"
+   ],
+   "clase": "INV",
+   "cerrada": true,
+   "pelada": true
+  },
+  {
+   "id": "corral-burro-5",
+   "t": "burro",
+   "capa": 1,
+   "nombre": "Un burro de Leandro",
+   "dueno": "leandro",
+   "x": 716.1,
+   "y": 344.4,
+   "a": 4.53,
+   "momentos": [
+    "1808-mayo",
+    "1812-junio",
+    "1812-julio"
+   ],
+   "clase": "INV",
+   "cerrada": true,
+   "pelada": true
+  },
+  {
+   "id": "corral-mula-6",
+   "t": "mula",
+   "capa": 2,
+   "nombre": "Una mula de Zacarías",
+   "dueno": "zacarias",
+   "x": 634.1,
+   "y": 452.8,
+   "a": 1.17,
+   "momentos": [
+    "1808-mayo",
+    "1812-junio"
+   ],
+   "clase": "INV",
+   "cerrada": true,
+   "pelada": true
+  },
+  {
+   "id": "corral-mula-7",
+   "t": "mula",
+   "capa": 3,
+   "nombre": "Una mula de Isidro",
+   "dueno": "isidro",
+   "x": 636.5,
+   "y": 459.2,
+   "a": 1.17,
+   "momentos": [
+    "1808-mayo"
+   ],
+   "clase": "INV",
+   "cerrada": true,
+   "pelada": true
+  },
+  {
+   "id": "corral-burro-8",
+   "t": "burro",
+   "capa": 0,
+   "nombre": "Un burro de Zacarías",
+   "dueno": "zacarias",
+   "x": 639.9,
+   "y": 452,
+   "a": 4.53,
+   "momentos": [
+    "1808-mayo",
+    "1812-junio",
+    "1812-julio"
+   ],
+   "clase": "INV",
+   "cerrada": true,
+   "pelada": true
+  },
+  {
+   "id": "corral-mula-9",
+   "t": "mula",
+   "capa": 1,
+   "nombre": "Una mula de Mateo",
+   "dueno": "mateo",
+   "x": 484.4,
+   "y": 199.8,
+   "a": 1.17,
+   "momentos": [
+    "1808-mayo",
+    "1812-junio"
+   ],
+   "clase": "INV",
+   "cerrada": true,
+   "pelada": true
+  },
+  {
+   "id": "corral-burro-10",
+   "t": "burro",
+   "capa": 2,
+   "nombre": "Un burro de Mateo",
+   "dueno": "mateo",
+   "x": 489.3,
+   "y": 199.7,
+   "a": 4.53,
+   "momentos": [
+    "1808-mayo"
+   ],
+   "clase": "INV",
+   "cerrada": true,
+   "pelada": true
+  },
+  {
+   "id": "corral-caballo-11",
+   "t": "caballo",
+   "capa": 3,
+   "nombre": "Un potro de Mateo",
+   "dueno": "mateo",
+   "x": 488.8,
+   "y": 203.2,
+   "a": 4.53,
+   "momentos": [
+    "1808-mayo",
+    "1812-junio",
+    "1812-julio"
+   ],
+   "clase": "INV",
+   "cerrada": true,
+   "pelada": true
+  },
+  {
+   "id": "prado-0",
+   "t": "caballo",
+   "capa": 1,
+   "nombre": "Una yegua del prado",
+   "dueno": "",
+   "x": 792.2,
+   "y": 43.4,
+   "a": 6.02,
+   "momentos": [
+    "1808-mayo",
+    "1812-junio",
+    "1812-julio"
+   ],
+   "clase": "INV",
+   "cerrada": true,
+   "pelada": true
+  },
+  {
+   "id": "prado-1",
+   "t": "mula",
+   "capa": 2,
+   "nombre": "Una mula del prado",
+   "dueno": "",
+   "x": 802.4,
+   "y": 48.5,
+   "a": 5.63,
+   "momentos": [
+    "1808-mayo",
+    "1812-junio",
+    "1812-julio"
+   ],
+   "clase": "INV",
+   "cerrada": true,
+   "pelada": true
+  },
+  {
+   "id": "prado-2",
+   "t": "burro",
+   "capa": 0,
+   "nombre": "Una burra del prado",
+   "dueno": "",
+   "x": 816.6,
+   "y": 66.4,
+   "a": 2.18,
+   "momentos": [
+    "1808-mayo",
+    "1812-junio"
+   ],
+   "clase": "INV",
+   "cerrada": true,
+   "pelada": true
+  },
+  {
+   "id": "prado-3",
+   "t": "caballo",
+   "capa": 0,
+   "nombre": "Una yegua del prado",
+   "dueno": "",
+   "x": 800.7,
+   "y": 70.9,
+   "a": 3.7,
+   "momentos": [
+    "1808-mayo",
+    "1812-junio"
+   ],
+   "clase": "INV",
+   "cerrada": true,
+   "pelada": true
+  },
+  {
+   "id": "prado-4",
+   "t": "burro",
+   "capa": 2,
+   "nombre": "Una burra del prado",
+   "dueno": "",
+   "x": 795.7,
+   "y": 78.2,
+   "a": 5.12,
+   "momentos": [
+    "1808-mayo"
+   ],
+   "clase": "INV",
+   "cerrada": true,
+   "pelada": true
+  },
+  {
+   "id": "prado-5",
+   "t": "mula",
+   "capa": 0,
+   "nombre": "Una mula del prado",
+   "dueno": "",
+   "x": 779.7,
+   "y": 66.9,
+   "a": 4.12,
+   "momentos": [
+    "1808-mayo"
+   ],
+   "clase": "INV",
+   "cerrada": true,
+   "pelada": true
+  },
+  {
+   "id": "prado-6",
+   "t": "burro",
+   "capa": 1,
+   "nombre": "Una burra del prado",
+   "dueno": "",
+   "x": 768.8,
+   "y": 70.5,
+   "a": 3.31,
+   "momentos": [
+    "1808-mayo"
+   ],
+   "clase": "INV",
+   "cerrada": true,
+   "pelada": true
+  },
+  {
+   "id": "prado-7",
+   "t": "caballo",
+   "capa": 3,
+   "nombre": "Una yegua del prado",
+   "dueno": "",
+   "x": 774.1,
+   "y": 73.4,
+   "a": 4.09,
+   "momentos": [
+    "1808-mayo"
+   ],
+   "clase": "INV",
+   "cerrada": true,
+   "pelada": true
+  },
+  {
+   "id": "prado-8",
+   "t": "mula",
+   "capa": 1,
+   "nombre": "Una mula del prado",
+   "dueno": "",
+   "x": 751.8,
+   "y": 77.2,
+   "a": 2.28,
+   "momentos": [
+    "1808-mayo"
+   ],
+   "clase": "INV",
+   "cerrada": true,
+   "pelada": true
+  },
+  {
+   "id": "yegua-1",
+   "t": "caballo",
+   "capa": 0,
+   "nombre": "La yegua castaña",
+   "dueno": "",
+   "x": 790,
+   "y": 782,
+   "a": 0.6,
+   "momentos": [
+    "1808-mayo",
+    "1812-junio",
+    "1812-julio"
+   ],
+   "clase": "INV",
+   "pelada": true,
+   "cerrada": true
+  },
+  {
+   "id": "potro-1",
+   "t": "caballo",
+   "capa": 1,
+   "nombre": "El potro de la castaña",
+   "dueno": "",
+   "x": 792.2,
+   "y": 784.6,
+   "a": 0.9,
+   "momentos": [
+    "1808-mayo",
+    "1812-junio"
+   ],
+   "clase": "INV",
+   "pelada": true,
+   "cerrada": true,
+   "talla": 0.66
+  },
+  {
+   "id": "yegua-2",
+   "t": "caballo",
+   "capa": 3,
+   "nombre": "La yegua torda",
+   "dueno": "",
+   "x": 782,
+   "y": 776,
+   "a": 2.4,
+   "momentos": [
+    "1808-mayo",
+    "1812-junio"
+   ],
+   "clase": "INV",
+   "pelada": true,
+   "cerrada": true
+  },
+  {
+   "id": "potro-2",
+   "t": "caballo",
+   "capa": 0,
+   "nombre": "El potro de la torda",
+   "dueno": "",
+   "x": 779.4,
+   "y": 777.2,
+   "a": 2.1,
+   "momentos": [
+    "1808-mayo"
+   ],
+   "clase": "INV",
+   "pelada": true,
+   "cerrada": true,
+   "talla": 0.6
+  },
+  {
+   "id": "yegua-3",
+   "t": "caballo",
+   "capa": 4,
+   "nombre": "La yegua negra",
+   "dueno": "",
+   "x": 797,
+   "y": 772,
+   "a": -1.1,
+   "momentos": [
+    "1808-mayo"
+   ],
+   "clase": "INV",
+   "pelada": true,
+   "cerrada": true
+  },
+  {
+   "id": "caballo-eras",
+   "t": "caballo",
+   "capa": 1,
+   "nombre": "El caballo de las eras",
+   "dueno": "",
+   "x": 470,
+   "y": 30,
+   "a": 1.2,
+   "momentos": [
+    "1808-mayo"
+   ],
+   "clase": "INV",
+   "pelada": true,
+   "cerrada": true
+  },
+  {
+   "id": "caballo-toro",
+   "t": "caballo",
+   "capa": 2,
+   "nombre": "El caballo del camino de Toro",
+   "dueno": "",
+   "x": 966,
+   "y": 722,
+   "a": 2.6,
+   "momentos": [
+    "1808-mayo",
+    "1812-junio",
+    "1812-julio"
+   ],
+   "clase": "INV",
+   "pelada": true,
+   "cerrada": true
+  }
+ ],
+ "perros": [
+  {
+   "id": "perro-moro",
+   "nombre": "Moro",
+   "raza": "mastin",
+   "capa": 2,
+   "x": 526.3,
+   "y": 200,
+   "de": "blas",
+   "clase": "INV"
+  },
+  {
+   "id": "perro-canela",
+   "nombre": "Canela",
+   "raza": "careo",
+   "capa": 0,
+   "x": 584,
+   "y": 293.4,
+   "de": "",
+   "clase": "INV"
+  },
+  {
+   "id": "perro-tarugo",
+   "nombre": "Tarugo",
+   "raza": "ratero",
+   "capa": 1,
+   "x": 647.2,
+   "y": 443.8,
+   "de": "nicasio",
+   "clase": "INV"
+  },
+  {
+   "id": "perro-lista",
+   "nombre": "Lista",
+   "raza": "galgo",
+   "capa": 1,
+   "x": 744.2,
+   "y": 467.2,
+   "de": "anselmo",
+   "clase": "INV"
+  },
+  {
+   "id": "perro-pinto",
+   "nombre": "Pinto",
+   "raza": "careo",
+   "capa": 3,
+   "x": 720.5,
+   "y": 447.6,
+   "de": "ines",
+   "clase": "INV"
+  },
+  {
+   "id": "perro-chispa",
+   "nombre": "Chispa",
+   "raza": "ratero",
+   "capa": 3,
+   "x": 737,
+   "y": 532,
+   "de": "petra",
+   "clase": "INV"
+  },
+  {
+   "id": "perro-sultan",
+   "nombre": "Sultán",
+   "raza": "mastin",
+   "capa": 1,
+   "x": 822,
+   "y": 613,
+   "de": "leandro",
+   "clase": "INV"
+  },
+  {
+   "id": "perro-liebre",
+   "nombre": "Liebre",
+   "raza": "galgo",
+   "capa": 0,
+   "x": 613.4,
+   "y": 202.6,
+   "de": "isidro",
+   "clase": "INV"
+  },
+  {
+   "id": "perro-curro",
+   "nombre": "Curro",
+   "raza": "careo",
+   "capa": 2,
+   "x": 747.6,
+   "y": 320,
+   "de": "gregorio",
+   "clase": "INV"
+  },
+  {
+   "id": "perro-mora",
+   "nombre": "Mora",
+   "raza": "ratero",
+   "capa": 2,
+   "x": 687.9,
+   "y": 365.3,
+   "de": "fabian",
+   "clase": "INV"
+  },
+  {
+   "id": "perro-trabuco",
+   "nombre": "Trabuco",
+   "raza": "mastin",
+   "capa": 3,
+   "x": 481.2,
+   "y": 272.4,
+   "de": "damian",
+   "clase": "INV"
+  },
+  {
+   "id": "perro-golfo",
+   "nombre": "Golfo",
+   "raza": "careo",
+   "capa": 1,
+   "x": 545.9,
+   "y": 454.5,
+   "de": "",
+   "clase": "INV"
+  },
+  {
+   "id": "perro-perla",
+   "nombre": "Perla",
+   "raza": "galgo",
+   "capa": 2,
+   "x": 582.1,
+   "y": 624.3,
+   "de": "mateo",
+   "clase": "INV"
+  },
+  {
+   "id": "perro-nublado",
+   "nombre": "Nublado",
+   "raza": "careo",
+   "capa": 3,
+   "x": 714,
+   "y": 626.8,
+   "de": "toribio",
+   "clase": "INV"
+  },
+  {
+   "id": "perro-pulga",
+   "nombre": "Pulga",
+   "raza": "ratero",
+   "capa": 0,
+   "x": 898.5,
+   "y": 598.1,
+   "de": "manuela",
+   "clase": "INV"
+  },
+  {
+   "id": "perro-tizon",
+   "nombre": "Tizón",
+   "raza": "mastin",
+   "capa": 2,
+   "x": 859.1,
+   "y": 407.9,
+   "de": "fermin",
+   "clase": "INV"
+  },
+  {
+   "id": "perro-paloma",
+   "nombre": "Paloma",
+   "raza": "galgo",
+   "capa": 3,
+   "x": 608.4,
+   "y": 591.5,
+   "de": "paula",
+   "clase": "INV"
+  }
+ ],
+ "gatos": [
+  {
+   "id": "gato-0",
+   "nombre": "Micifuz",
+   "capa": 1,
+   "x": 738.29,
+   "y": 613.0,
+   "tapia": true,
+   "a": -2.39,
+   "clase": "INV"
+  },
+  {
+   "id": "gato-1",
+   "nombre": "Zapirón",
+   "capa": 3,
+   "x": 723.59,
+   "y": 476.7,
+   "tapia": true,
+   "a": -0.4,
+   "clase": "INV"
+  },
+  {
+   "id": "gato-2",
+   "nombre": "Morronga",
+   "capa": 5,
+   "x": 536.98,
+   "y": 498.74,
+   "tapia": true,
+   "a": -1.23,
+   "clase": "INV"
+  },
+  {
+   "id": "gato-3",
+   "nombre": "Canelo",
+   "capa": 5,
+   "x": 508.81,
+   "y": 412.61,
+   "tapia": true,
+   "a": -0.91,
+   "clase": "INV"
+  },
+  {
+   "id": "gato-4",
+   "nombre": "Tizona",
+   "capa": 1,
+   "x": 711.1,
+   "y": 345.33,
+   "tapia": true,
+   "a": 2.16,
+   "clase": "INV"
+  },
+  {
+   "id": "gato-5",
+   "nombre": "Marramiau",
+   "capa": 2,
+   "x": 598.66,
+   "y": 219.31,
+   "tapia": true,
+   "a": -2.81,
+   "clase": "INV"
+  },
+  {
+   "id": "gato-6",
+   "nombre": "Minina",
+   "capa": 5,
+   "x": 500.2,
+   "y": 210.28,
+   "tapia": true,
+   "a": -1.78,
+   "clase": "INV"
+  },
+  {
+   "id": "gato-7",
+   "nombre": "Moreno",
+   "capa": 0,
+   "x": 933.54,
+   "y": 597.43,
+   "tapia": true,
+   "a": -1.21,
+   "clase": "INV"
+  },
+  {
+   "id": "gato-8",
+   "nombre": "Zape",
+   "capa": 1,
+   "x": 636.66,
+   "y": 623.09,
+   "tapia": true,
+   "a": -1.07,
+   "clase": "INV"
+  },
+  {
+   "id": "gato-9",
+   "nombre": "Bigotes",
+   "capa": 1,
+   "x": 705.9,
+   "y": 287.4,
+   "clase": "INV"
+  },
+  {
+   "id": "gato-10",
+   "nombre": "Rubia",
+   "capa": 5,
+   "x": 928.9,
+   "y": 489.6,
+   "clase": "INV"
+  },
+  {
+   "id": "gato-11",
+   "nombre": "Garduño",
+   "capa": 2,
+   "x": 883.8,
+   "y": 438.6,
+   "clase": "INV"
+  },
+  {
+   "id": "gato-12",
+   "nombre": "Sombra",
+   "capa": 0,
+   "x": 470.0,
+   "y": 174.2,
+   "clase": "INV"
+  },
+  {
+   "id": "gato-13",
+   "nombre": "Mizo",
+   "capa": 1,
+   "x": 651.8,
+   "y": 547.2,
+   "clase": "INV"
+  },
+  {
+   "id": "gato-14",
+   "nombre": "Pardilla",
+   "capa": 2,
+   "x": 620.8,
+   "y": 580.7,
+   "clase": "INV"
+  },
+  {
+   "id": "gato-15",
+   "nombre": "Raposo",
+   "capa": 3,
+   "x": 661.6,
+   "y": 298.3,
+   "clase": "INV"
+  },
+  {
+   "id": "gato-16",
+   "nombre": "Cenizo",
+   "capa": 2,
+   "x": 518.2,
+   "y": 257.9,
+   "clase": "INV"
+  },
+  {
+   "id": "gato-17",
+   "nombre": "Morito",
+   "capa": 4,
+   "x": 754.7,
+   "y": 328.2,
+   "clase": "INV"
+  },
+  {
+   "id": "gato-18",
+   "nombre": "Chata",
+   "capa": 1,
+   "x": 829.6,
+   "y": 618.3,
+   "clase": "INV"
+  },
+  {
+   "id": "gato-19",
+   "nombre": "Gatuno",
+   "capa": 3,
+   "x": 604.8,
+   "y": 453.2,
+   "clase": "INV"
+  },
+  {
+   "id": "gato-20",
+   "nombre": "Blanquilla",
+   "capa": 0,
+   "x": 581.2,
+   "y": 623.5,
+   "clase": "INV"
+  },
+  {
+   "id": "gato-21",
+   "nombre": "Ratón",
+   "capa": 3,
+   "x": 630.3,
+   "y": 398.3,
+   "clase": "INV"
+  },
+  {
+   "id": "gato-22",
+   "nombre": "Tigre",
+   "capa": 0,
+   "x": 811.2,
+   "y": 395.3,
+   "clase": "INV"
+  },
+  {
+   "id": "gato-23",
+   "nombre": "Mona",
+   "capa": 3,
+   "x": 769.0,
+   "y": 458.8,
+   "clase": "INV"
+  },
+  {
+   "id": "gato-24",
+   "nombre": "Hurón",
+   "capa": 5,
+   "x": 810.4,
+   "y": 487.0,
+   "clase": "INV"
+  },
+  {
+   "id": "gato-25",
+   "nombre": "Galana",
+   "capa": 0,
+   "x": 748.9,
+   "y": 392.5,
+   "clase": "INV"
+  }
+ ]
+}

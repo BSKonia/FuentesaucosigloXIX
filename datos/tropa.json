@@ -1,0 +1,50 @@
+{
+ "nota": "Dónde y cuándo hay soldados. Las fechas con ficha DOC son de Oman, Gras y la Gazeta; los puestos, patrullas, números y escenas son INV. 'desde' y 'hasta' son fecha y hora solar. 'ruta' usa las de trafico.json. En el modo libre es siempre 18 de junio de 1812: hay campamento, puestos, patrullas y alojados, sin columnas.",
+ "naciones": {
+  "francia": { "cuerpo": "infante", "ropa": "#3d4a66", "jefe": "#36425c", "caballo": "#46583f" },
+  "aliados": { "cuerpo": "casaca", "ropa": "#a03a2e", "jefe": "#a03a2e", "caballo": "#3f4a68" },
+  "portugal": { "cuerpo": "casaca", "ropa": "#3f4c70", "jefe": "#3f4c70", "caballo": "#3f4c70" },
+  "partida": { "cuerpo": "jornalero", "ropa": "#6b5138", "jefe": "#5a4632", "caballo": "#6b5138" }
+ },
+ "campamento": { "en": [506, 40], "caballos": [488, 58], "bagaje": [528, 62], "clase": "INV" },
+ "presencias": {
+  "1808-mayo": [],
+  "1812-junio": [
+   { "id": "puesto-entrada-0", "que": "puesto", "nacion": "francia", "n": 4, "calle": "derecha-salamanca", "s": 9, "desde": ["1812-06-13", 5], "hasta": ["1812-06-14", 18], "clase": "INV", "fichas": ["A-25"] },
+   { "id": "forraje", "que": "columna", "nacion": "francia", "n": 21, "ruta": "salamanca-toro", "sentido": -1, "desde": ["1812-06-13", 8.4], "para": [545, "1812-06-13", 11.5], "v": 1.2, "clase": "INV", "fichas": ["A-26"] },
+   { "id": "llegan-1", "que": "columna", "nacion": "francia", "n": 150, "ruta": "salamanca-toro", "sentido": -1, "desde": ["1812-06-14", 17.6], "v": 1.25, "clase": "VER", "fichas": ["H-05"] },
+   { "id": "llegan-2", "que": "columna", "nacion": "francia", "n": 24, "montada": true, "ruta": "salamanca-toro", "sentido": -1, "desde": ["1812-06-15", 9], "v": 1.7, "clase": "VER", "fichas": ["H-05"] },
+   { "id": "llegan-3", "que": "columna", "nacion": "francia", "n": 180, "ruta": "salamanca-toro", "sentido": -1, "desde": ["1812-06-17", 10], "v": 1.25, "clase": "VER", "fichas": ["H-06"] },
+   { "id": "campo", "que": "campamento", "nacion": "francia", "n": 74, "desde": ["1812-06-14", 20], "hasta": ["1812-06-20", 4.6], "clase": "VER", "fichas": ["H-06"] },
+   { "id": "puesto-entrada", "que": "puesto", "nacion": "francia", "n": 5, "calle": "derecha-salamanca", "s": 9, "desde": ["1812-06-14", 18], "hasta": ["1812-06-20", 4.6], "clase": "INV", "fichas": ["A-25"] },
+   { "id": "puesto-toro", "que": "puesto", "nacion": "francia", "n": 4, "calle": "derecha-toro-final", "s": 20, "desde": ["1812-06-14", 18], "hasta": ["1812-06-20", 4.6], "clase": "INV", "fichas": ["A-25"] },
+   { "id": "ronda-1", "que": "patrulla", "nacion": "francia", "n": 5, "calles": [["derecha-toro", -1], ["derecha-salamanca", -1]], "desde": ["1812-06-14", 21], "hasta": ["1812-06-20", 4], "clase": "INV", "fichas": [] },
+   { "id": "ronda-2", "que": "patrulla", "nacion": "francia", "n": 4, "calles": [["iglesia", 1], ["santa-maria", 1]], "desde": ["1812-06-15", 6], "hasta": ["1812-06-20", 4], "clase": "INV", "fichas": [] },
+   { "id": "alojados", "que": "alojados", "nacion": "francia", "n": 34, "desde": ["1812-06-14", 21], "hasta": ["1812-06-20", 4], "clase": "VER", "fichas": ["O-02", "H-06"] },
+   { "id": "salen", "que": "columna", "nacion": "francia", "n": 240, "ruta": "salamanca-toro", "sentido": -1, "desde": ["1812-06-20", 4.7], "v": 1.25, "clase": "DOC", "fichas": ["H-07"] },
+   { "id": "retirada-1", "que": "columna", "nacion": "francia", "n": 150, "ruta": "salamanca-toro", "sentido": 1, "desde": ["1812-06-28", 13], "v": 1.3, "clase": "VER", "fichas": ["H-08"] },
+   { "id": "retirada-puesto", "que": "puesto", "nacion": "francia", "n": 5, "calle": "derecha-salamanca", "s": 380, "desde": ["1812-06-28", 14], "hasta": ["1812-06-29", 6], "clase": "VER", "fichas": ["H-08"] },
+   { "id": "retirada-2", "que": "rezagados", "nacion": "francia", "n": 34, "ruta": "salamanca-toro", "sentido": 1, "desde": ["1812-06-28", 16.5], "v": 0.85, "clase": "VER", "fichas": ["H-08"] },
+   { "id": "caballeria", "que": "columna", "nacion": "portugal", "n": 32, "montada": true, "ruta": "salamanca-toro", "sentido": -1, "desde": ["1812-07-18", 10], "v": 1.7, "clase": "VER", "fichas": ["H-09"] }
+  ],
+  "1812-julio": [
+   { "id": "heridos-1", "que": "rezagados", "nacion": "francia", "n": 16, "ruta": "salamanca-toro", "sentido": 1, "desde": ["1812-07-26", 6], "v": 0.7, "clase": "VER", "fichas": ["H-27"] },
+   { "id": "aliados-puesto", "que": "puesto", "nacion": "aliados", "n": 4, "calle": "derecha-salamanca", "s": 9, "desde": ["1812-07-26", 8], "hasta": ["1812-07-30", 12], "clase": "INV", "fichas": ["A-27"] },
+   { "id": "aliados-1", "que": "columna", "nacion": "aliados", "n": 60, "ruta": "salamanca-toro", "sentido": 1, "desde": ["1812-07-26", 11], "v": 1.25, "clase": "VER", "fichas": ["A-27"] },
+   { "id": "aliados-campo", "que": "campamento", "nacion": "aliados", "n": 40, "desde": ["1812-07-26", 13], "hasta": ["1812-07-30", 5], "clase": "INV", "fichas": [] },
+   { "id": "aliados-aloja", "que": "alojados", "nacion": "aliados", "n": 14, "desde": ["1812-07-26", 14], "hasta": ["1812-07-30", 5], "clase": "INV", "fichas": [] },
+   { "id": "heridos-2", "que": "rezagados", "nacion": "portugal", "n": 12, "ruta": "salamanca-toro", "sentido": 1, "desde": ["1812-07-27", 9], "v": 0.75, "clase": "VER", "fichas": ["H-27"] },
+   { "id": "partida", "que": "columna", "nacion": "partida", "n": 12, "montada": true, "ruta": "salamanca-toro", "sentido": -1, "desde": ["1812-07-28", 20.5], "v": 1.8, "clase": "INV", "fichas": [] }
+  ]
+ },
+ "lejos": {
+  "nota": "Humo, polvo y resplandor en su dirección real desde la villa: metros al este y al norte. Castrillo, por las coordenadas de la AEMET y Wikipedia (41,2303 N, 5,325 O). El sitio del fuego y el de la marcha son VER: junto al Guareña, entre Castrillo, El Olmo y Vallesa. El tamaño, INV.",
+  "cosas": [
+   { "id": "castrillo", "que": "humo", "en": [15150, -75], "ancho": 1100, "alto": 1300, "desde": ["1812-07-18", 7], "hasta": ["1812-07-18", 20], "clase": "VER", "fichas": ["H-24"] },
+   { "id": "fuego", "que": "fuego", "en": [15300, -4000], "ancho": 3200, "alto": 2100, "desde": ["1812-07-19", 15], "hasta": ["1812-07-20", 9], "clase": "VER", "fichas": ["H-25"] },
+   { "id": "marcha", "que": "polvo", "en": [14200, -9000], "ancho": 4200, "alto": 420, "desde": ["1812-07-20", 6], "hasta": ["1812-07-20", 19], "clase": "VER", "fichas": ["H-26"] },
+   { "id": "rescoldo", "que": "humo", "en": [15200, -3800], "ancho": 1500, "alto": 420, "desde": ["1812-07-26", 4], "hasta": ["1812-07-27", 12], "clase": "INV", "fichas": [] }
+  ]
+ },
+ "canones": [["1812-07-18", 7, 12], ["1812-07-19", 14, 19], ["1812-07-22", 14, 21]]
+}

@@ -1,0 +1,29 @@
+{
+ "nota": "Carros de otros. Que por la villa pasaran carros de labranza y de arriería es VER (A-10 a A-16); cada carro, su dueño y su hora, INV. 'ruta' son calles seguidas, con su sentido; 'momentos' dice cuándo hay tráfico: en 1812 casi no quedan mulas. 'tiro' es lo que lo lleva: sin él, una mula; 'bueyes', una yunta (el partido labraba con ellas: Corografía, p. XVI); 'galera', el caballo de tiro de un tratante; 'bagaje', un carro francés. Los parados están junto a la pared: calle, metro y lado.",
+ "rutas": {
+  "salamanca-toro": [["camino-salamanca", 1], ["derecha-salamanca", 1], ["derecha-toro", 1], ["derecha-toro-final", 1]],
+  "ronda": [["ronda-sur", 1], ["camino-salamanca", -1]]
+ },
+ "carros": [
+  { "id": "sacos", "ruta": "salamanca-toro", "sentido": 1, "s": 1000, "lleva": "harina", "capa": 1, "v": 1.15, "momentos": ["1808-mayo", "1812-junio", "1812-julio"], "clase": "INV" },
+  { "id": "vino", "ruta": "salamanca-toro", "sentido": -1, "s": 1520, "lleva": "vino-toro", "capa": 2, "v": 1.05, "momentos": ["1808-mayo", "1812-junio"], "clase": "INV" },
+  { "id": "leña", "ruta": "salamanca-toro", "sentido": -1, "s": 760, "lleva": "carbon", "capa": 0, "v": 1.1, "momentos": ["1808-mayo", "1812-julio"], "clase": "INV" },
+  { "id": "loza", "ruta": "salamanca-toro", "sentido": 1, "s": 420, "lleva": "cantaros", "capa": 3, "v": 1.2, "momentos": ["1808-mayo"], "clase": "INV" },
+  { "id": "yunta-1", "ruta": "salamanca-toro", "sentido": 1, "s": 1200, "tiro": "bueyes", "lleva": "paja", "capa": 0, "v": 0.83, "momentos": ["1808-mayo", "1812-junio"], "clase": "INV" },
+  { "id": "yunta-2", "ruta": "ronda", "sentido": -1, "s": 160, "tiro": "bueyes", "lleva": "sacos", "capa": 1, "v": 0.8, "momentos": ["1808-mayo", "1812-julio"], "clase": "INV" },
+  { "id": "galera", "ruta": "salamanca-toro", "sentido": -1, "s": 300, "tiro": "galera", "lleva": "", "capa": 0, "v": 1.2, "momentos": ["1808-mayo"], "clase": "INV" },
+  { "id": "bagaje", "ruta": "salamanca-toro", "sentido": -1, "s": 420, "tiro": "bagaje", "lleva": "", "capa": 1, "v": 1.2, "momentos": ["1812-junio"], "clase": "INV" },
+  { "id": "verdura", "ruta": "ronda", "sentido": 1, "s": 120, "lleva": "verdura", "capa": 1, "v": 1.1, "momentos": ["1808-mayo", "1812-junio"], "clase": "INV" }
+ ],
+ "parados": [
+  { "id": "parado-1", "calle": "derecha-salamanca", "s": 30, "mula": false, "lleva": "", "capa": 0, "momentos": ["1808-mayo", "1812-junio", "1812-julio"], "clase": "INV" },
+  { "id": "parado-2", "calle": "santa-maria", "s": 60, "mula": true, "lleva": "harina", "capa": 2, "momentos": ["1808-mayo"], "clase": "INV" },
+  { "id": "parado-3", "calle": "derecha-toro-final", "s": 40, "mula": true, "lleva": "lana", "capa": 1, "momentos": ["1808-mayo", "1812-junio"], "clase": "INV" },
+  { "id": "parado-4", "calle": "ronda", "s": 200, "mula": false, "lleva": "", "capa": 0, "momentos": ["1808-mayo", "1812-junio", "1812-julio"], "clase": "INV" },
+  { "id": "parado-5", "calle": "arrabal-san-pedro", "s": 40, "mula": false, "lleva": "carbon", "capa": 0, "momentos": ["1808-mayo", "1812-junio"], "clase": "INV" },
+  { "id": "yunta-parada", "calle": "camino-salamanca", "s": 1100, "mula": true, "tiro": "bueyes", "lleva": "leña", "capa": 1, "momentos": ["1808-mayo"], "clase": "INV" },
+  { "id": "galera-parada", "calle": "ronda", "s": 110, "mula": true, "tiro": "galera", "lleva": "", "capa": 2, "momentos": ["1808-mayo"], "clase": "INV" },
+  { "id": "bagaje-parado", "calle": "campo-san-juan", "s": 60, "mula": true, "tiro": "bagaje", "lleva": "", "capa": 3, "momentos": ["1812-junio"], "clase": "INV" },
+  { "id": "parado-6", "calle": "campo-san-juan", "s": 60, "mula": true, "lleva": "vino-toro", "capa": 3, "momentos": ["1808-mayo"], "clase": "INV" }
+ ]
+}

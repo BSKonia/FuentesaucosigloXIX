@@ -1,0 +1,32 @@
+{
+ "formas": "Como en cinco fotos de bodegas del pueblo que aportó quien encarga el juego: galería ancha picada en la roca, arcos sueltos de ladrillo, escalera encalada, hornacinas y poyos.",
+ "nota": "Lo que hay bajo la villa. Metros, x al este e y al norte. Que hubiera bodegas en 1802 es DOC (V-19). Los tres túneles: testimonio local, sin fuente escrita encontrada; que existieran en 1808 es VER y su trazado exacto, INV. Para corregir un trazado basta cambiar 'puntos'. 'puerta': la puerta de casa más cercana a ese punto; la portezuela se pone a su lado.",
+ "hondo": 5.2,
+ "tuneles": [
+  {"id": "santa-maria-plaza", "nombre": "Túnel de Santa María a la plaza", "clase": "VER", "trazado": "INV", "ancho": 1.5, "alto": 2.05, "puntos": [[803, 436], [795, 441], [783, 446.5], [771, 451.5], [759, 463], [741, 472.5], [730, 478], [718, 483.5], [699, 493], [684, 496], [672, 499], [663, 505]]},
+  {"id": "plaza-toros", "nombre": "Túnel de la plaza al campo", "clase": "VER", "trazado": "INV", "ancho": 1.4, "alto": 2.0, "humedo": 796.4, "puntos": [[663, 505], [650, 515], [633, 523], [619, 539], [607, 560], [591, 584], [577, 600], [559, 617], [544, 640], [521, 671], [499, 697], [481, 716], [470, 727]]},
+  {"id": "san-juan-pez", "nombre": "Túnel de San Juan a la calle del Pez", "clase": "VER", "trazado": "INV", "ancho": 1.45, "alto": 2.0, "puntos": [[583, 391], [575, 379], [571, 352], [563, 320], [557, 291], [551, 266], [543, 236], [532, 209], [529, 192]]}
+ ],
+ "bocas": [
+  {"id": "santa-maria", "interior": "santa-maria", "nombre": "Santa María", "en": [-8.5, 24.5], "tunel": "santa-maria-plaza", "clase": "INV"},
+  {"id": "san-juan", "interior": "san-juan", "nombre": "San Juan", "en": [-7, 15.5], "tunel": "san-juan-pez", "clase": "INV"},
+  {"id": "caseta", "caseta": [462, 735], "mira": [-0.65, 0.76], "nombre": "Caseta de las afueras", "tunel": "plaza-toros", "clase": "INV", "nota": "Donde hoy está la plaza de toros; en 1808 era campo."},
+  {"id": "casa-infierno", "casa": [741.2, 385.3], "desde": [735, 390], "nombre": "Subida a una casa", "tunel": "", "clase": "INV", "nota": "Que por las bodegas se podía llegar a las casas: La Opinión de Zamora, 11-10-2014. En qué casas, INV."},
+  {"id": "casa-lagar", "casa": [610.8, 534.3], "desde": [619, 539], "nombre": "Subida a una casa", "tunel": "", "clase": "INV"}
+ ],
+ "bodegas": [
+  {"id": "meson", "nombre": "Bodega del mesón", "puerta": [711, 514.8], "largo": 11.2, "ancho": 5.3, "alto": 3.2, "tipo": "vino", "ladrillo": true, "galeria": {"lado": 0, "hasta": [[697.5, 506], [698, 493.5]]}, "gente": "trasiega", "clase": "INV", "grande": true, "oculto": true},
+  {"id": "clerigo", "nombre": "Bodega del beneficiado", "puerta": [760.5, 457.5], "largo": 6, "ancho": 3.4, "alto": 2.5, "tipo": "tinajas", "ladrillo": true, "galeria": {"lado": 0, "frente": true, "hasta": [[759, 463]]}, "grano": "tabique", "clase": "INV"},
+  {"id": "labrador", "nombre": "Bodega de labradores", "puerta": [737, 470.5], "largo": 9, "ancho": 3.9, "alto": 3.0, "tipo": "tinajas", "galeria": {"lado": 0, "frente": true, "hasta": [[738, 474]]}, "grano": "paja", "clase": "INV", "grande": true},
+  {"id": "plaza", "nombre": "Bodega de la plaza", "puerta": [656.2, 486], "largo": 10.4, "ancho": 5.1, "alto": 3.1, "tipo": "vino", "ladrillo": true, "galeria": {"lado": 0, "frente": true, "hasta": [[663, 505]]}, "clase": "INV", "grande": true},
+  {"id": "lagar", "nombre": "Bodega del lagar", "puerta": [640.5, 532.3], "largo": 11.6, "ancho": 6.0, "alto": 3.2, "tipo": "lagar", "galeria": {"lado": 0, "hasta": [[619, 539]]}, "gente": "limpia", "clase": "INV", "nota": "Lagar con viga, como el de Doctor Olivares 13 (V-46), sin medidas conocidas.", "grande": true},
+  {"id": "arrabal", "nombre": "Bodega del arrabal", "puerta": [572, 625], "largo": 4.5, "ancho": 2.8, "alto": 2.2, "tipo": "humilde", "galeria": {"lado": 0, "hasta": [[552, 627]]}, "clase": "INV"},
+  {"id": "taberna", "nombre": "Bodega de la taberna", "puerta": [759.1, 560.5], "largo": 9, "ancho": 4.9, "alto": 3.1, "tipo": "vino", "gente": "jarra", "clase": "INV", "grande": true},
+  {"id": "vecina", "nombre": "Bodega medianera", "puerta": [751.4, 552.9], "largo": 6, "ancho": 3, "alto": 2.3, "tipo": "trastero", "con": "taberna", "grano": "cuba", "clase": "INV"},
+  {"id": "enfrente", "nombre": "Bodega de enfrente", "puerta": [753.6, 546.1], "largo": 5.5, "ancho": 3, "alto": 2.3, "tipo": "humilde", "con": "vecina", "clase": "INV", "nota": "Pasa bajo la calle, como se cuenta de las de Toro."},
+  {"id": "derecha", "nombre": "Bodega de la calle Derecha", "puerta": [572, 289.4], "largo": 9.5, "ancho": 3.8, "alto": 3.0, "tipo": "tinajas", "galeria": {"lado": 0, "frente": true, "hasta": [[557, 291]]}, "clase": "INV", "grande": true, "oculto": true},
+  {"id": "piedra", "nombre": "Bodega de la casa de piedra", "puerta": [601.3, 322.8], "largo": 10.4, "ancho": 5.2, "alto": 3.2, "tipo": "vino", "ladrillo": true, "grano": "cuba", "clase": "INV", "grande": true},
+  {"id": "cruce", "nombre": "Bodega del cruce del Pez", "puerta": [533.2, 180.6], "largo": 8, "ancho": 3.7, "alto": 3.0, "tipo": "trastero", "galeria": {"lado": 0, "frente": true, "hasta": [[529, 192]]}, "clase": "INV", "grande": true},
+  {"id": "infierno", "nombre": "Bodega del Infierno", "puerta": [711, 374.3], "largo": 13.6, "ancho": 5.2, "alto": 3.1, "tipo": "vino", "ladrillo": true, "grande": true, "clase": "DOC", "nota": "Existe hoy y se ramifica en laberinto entre González Longoria, la plaza de Santa María y Derecha de Salamanca (La Opinión de Zamora, 11-10-2014 y 22-6-2018). Que existiera en 1808 es VER. Boca, sala y trazado: INV; nadie los conoce con precisión.", "ramales": [{"puntos": [[714.2, 364], [709, 362], [703, 365], [699, 372], [697, 381], [694, 389], [694, 397], [697, 406], [704, 412], [713, 415]]}, {"puntos": [[717, 365.2], [724, 369], [731, 374], [737, 382], [735, 390], [730, 397], [722, 401], [713, 404], [704, 404.5], [697, 406]]}, {"puntos": [[735, 390], [743, 395], [750, 401], [755, 409], [757, 418]], "fin": "hundido"}, {"puntos": [[713, 415], [722, 419], [731, 417], [737, 409], [730, 397]]}, {"puntos": [[697, 381], [690, 377], [684, 379], [678, 384], [672, 386]], "fin": "hundido"}, {"puntos": [[694, 397], [685, 400], [677, 406], [671, 414]], "fin": "cegado"}, {"puntos": [[722, 401], [719, 393], [712, 387], [704, 384], [697, 381]]}, {"puntos": [[718.8, 361.3], [721.4, 361.8], [725.1, 358.2], [731.1, 355], [739, 358], [745, 363]]}]}
+ ]
+}

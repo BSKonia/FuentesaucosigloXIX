@@ -1,0 +1,1 @@
+Voces grabadas (mp3 u ogg). Para usar una, se pone el nombre del archivo en el campo "audio" de su línea, en datos/dialogos.json o datos/trato.json. Sin archivo suena un murmullo.

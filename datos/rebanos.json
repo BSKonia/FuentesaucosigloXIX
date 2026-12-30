@@ -1,0 +1,11 @@
+{
+ "nota": "Ganado de fuera de la villa, que se puede arrear y encerrar. Que hubiera ovejas, vacas, bueyes, cabras y cerdos pastando es VER (V-12, E-12); cuántos y dónde, INV. En 1812 quedan menos: los ejércitos se los llevan (A-26). 'r' es lo que se abren al pastar, en metros.",
+ "rebanos": [
+  {"id": "hato-camino", "nombre": "Las ovejas del camino", "t": "oveja", "n": 24, "x": 422, "y": 116, "r": 10, "momentos": ["1808-mayo"], "clase": "INV"},
+  {"id": "hato-toro", "nombre": "Las ovejas del camino de Toro", "t": "oveja", "n": 26, "x": 991, "y": 654, "r": 11, "momentos": ["1808-mayo", "1812-junio", "1812-julio"], "clase": "INV"},
+  {"id": "vacas-prado", "nombre": "Las vacas del prado", "t": "vaca", "n": 8, "x": 740, "y": 765, "r": 14, "momentos": ["1808-mayo", "1812-junio"], "clase": "INV"},
+  {"id": "bueyes-prado", "nombre": "Los bueyes del prado", "t": "vaca", "n": 5, "x": 560, "y": 712, "r": 11, "momentos": ["1808-mayo"], "clase": "INV"},
+  {"id": "cabras-fuera", "nombre": "Las cabras de las afueras", "t": "cabra", "n": 14, "x": 1084, "y": 364, "r": 9, "momentos": ["1808-mayo", "1812-junio"], "clase": "INV"},
+  {"id": "cerdos-fuera", "nombre": "Los cerdos de las afueras", "t": "cerdo", "n": 7, "x": 412, "y": 240, "r": 7, "momentos": ["1808-mayo", "1812-junio"], "clase": "INV"}
+ ]
+}

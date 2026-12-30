@@ -1,0 +1,62 @@
+{
+ "nota": "Ritmo del reloj. 'normal' y 'lento' son minutos reales por cada hora del juego. 'transicion', segundos que tarda en pasar de uno a otro. Las horas son solares, como las del reloj de la villa. La llegada va en lento hasta entrar en la plaza.",
+ "normal": 4,
+ "lento": 20,
+ "transicion": 45,
+ "inicio": {
+  "1808-mayo": {
+   "fecha": "1808-05-10",
+   "hora": 5.75
+  },
+  "1812-junio": {
+   "fecha": "1812-06-13",
+   "hora": 5.4
+  },
+  "1812-julio": {
+   "fecha": "1812-07-26",
+   "hora": 5.75
+  }
+ },
+ "libre": {
+  "nota": "Modo libre: la luz es fija y la gente vive entre 'de' y 'a'. El 18 de junio de 1812 el ejército francés estaba concentrado en la villa y Bleines (H-05 a H-07).",
+  "1808-mayo": "1808-05-10",
+  "1812-junio": "1812-06-18",
+  "dia": [
+   9.1,
+   19
+  ],
+  "noche": [
+   21,
+   28.5
+  ]
+ },
+ "sol": {
+  "dia": 16.5,
+  "noche": 22
+ },
+ "trabajo": {
+  "desde": 4.9,
+  "hasta": 20.2
+ },
+ "velocidades": {
+  "nota": "En km/h y en llano. Animales: paso, trote y galope. El galope empieza en unos 29 y llega a su tope en 5 segundos; en las calles no pasa del suyo.",
+  "andar": 6.5,
+  "correr": 18,
+  "caballo": [
+   6.5,
+   15,
+   40
+  ],
+  "mula": [
+   5.6,
+   12,
+   22
+  ],
+  "burro": [
+   4.8,
+   10,
+   18
+  ],
+  "galope_en_calle": 25
+ }
+}

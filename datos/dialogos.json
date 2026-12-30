@@ -1,0 +1,1748 @@
+{
+ "nota": "Todo lo que se dice hablando con los vecinos. Frases cortas, para decirlas en voz alta. 'audio': nombre de un archivo en publico/voces/, por ejemplo 'juana-de.mp3'; sin él suena un murmullo. Las personas son inventadas. 'fijo': vecino con rutina propia, en vecinos.json; los demás son el primero del censo con ese oficio, sexo y edad.",
+ "personas": [
+  {
+   "id": "juana",
+   "fijo": true,
+   "clase": "INV",
+   "de": "juana-de",
+   "confia": "juana-confia"
+  },
+  {
+   "id": "fermin",
+   "fijo": true,
+   "clase": "INV",
+   "de": "fermin-de",
+   "confia": "fermin-confia"
+  },
+  {
+   "id": "teresa",
+   "fijo": true,
+   "clase": "INV",
+   "de": "teresa-de",
+   "confia": "teresa-confia",
+   "vende": [
+    "pan",
+    "vino",
+    "pienso"
+   ]
+  },
+  {
+   "id": "anselmo",
+   "fijo": true,
+   "clase": "INV",
+   "de": "anselmo-de",
+   "confia": "anselmo-confia"
+  },
+  {
+   "id": "blas",
+   "fijo": true,
+   "clase": "INV",
+   "de": "blas-de",
+   "confia": "blas-confia"
+  },
+  {
+   "id": "lucas",
+   "fijo": true,
+   "clase": "INV",
+   "de": "lucas-de",
+   "confia": "lucas-confia"
+  },
+  {
+   "id": "petra",
+   "fijo": true,
+   "clase": "INV",
+   "de": "petra-de",
+   "confia": "petra-confia",
+   "vende": [
+    "pan"
+   ]
+  },
+  {
+   "id": "marcos",
+   "fijo": true,
+   "clase": "INV",
+   "de": "marcos-de",
+   "confia": "marcos-confia"
+  },
+  {
+   "id": "ines",
+   "fijo": true,
+   "clase": "INV",
+   "de": "ines-de",
+   "confia": "ines-confia"
+  },
+  {
+   "id": "gil",
+   "fijo": true,
+   "clase": "INV",
+   "de": "gil-de",
+   "confia": "gil-confia"
+  },
+  {
+   "id": "bernarda",
+   "nombre": "Bernarda",
+   "clase": "INV",
+   "oficio": "abacera",
+   "sexo": "m",
+   "edad": [
+    20,
+    70
+   ],
+   "de": "bernarda-de",
+   "confia": "bernarda-confia",
+   "vende": [
+    "velas",
+    "queso"
+   ]
+  },
+  {
+   "id": "ciriaco",
+   "nombre": "Ciriaco",
+   "clase": "INV",
+   "oficio": "boticario",
+   "sexo": "h",
+   "edad": [
+    25,
+    75
+   ],
+   "de": "ciriaco-de",
+   "confia": "ciriaco-confia",
+   "vende": [
+    "remedio"
+   ]
+  },
+  {
+   "id": "nicasio",
+   "nombre": "Nicasio",
+   "clase": "INV",
+   "oficio": "tabernero",
+   "sexo": "h",
+   "edad": [
+    20,
+    75
+   ],
+   "de": "nicasio-de",
+   "confia": "nicasio-confia",
+   "vende": [
+    "vino"
+   ]
+  },
+  {
+   "id": "eusebio",
+   "nombre": "Eusebio",
+   "clase": "INV",
+   "oficio": "carnicero",
+   "sexo": "h",
+   "edad": [
+    20,
+    75
+   ],
+   "de": "eusebio-de",
+   "confia": "eusebio-confia",
+   "vende": [
+    "queso"
+   ]
+  },
+  {
+   "id": "saturnina",
+   "nombre": "Saturnina",
+   "clase": "INV",
+   "oficio": "panadera",
+   "sexo": "m",
+   "edad": [
+    20,
+    75
+   ],
+   "de": "saturnina-de",
+   "confia": "saturnina-confia",
+   "vende": [
+    "pan"
+   ]
+  },
+  {
+   "id": "hilario",
+   "nombre": "Hilario",
+   "clase": "INV",
+   "oficio": "carpintero",
+   "sexo": "h",
+   "edad": [
+    20,
+    75
+   ],
+   "de": "hilario-de",
+   "confia": "hilario-confia"
+  },
+  {
+   "id": "melchor",
+   "nombre": "Melchor",
+   "clase": "INV",
+   "oficio": "zapatero",
+   "sexo": "h",
+   "edad": [
+    20,
+    75
+   ],
+   "de": "melchor-de",
+   "confia": "melchor-confia"
+  },
+  {
+   "id": "fabian",
+   "nombre": "Fabián",
+   "clase": "INV",
+   "oficio": "sastre",
+   "sexo": "h",
+   "edad": [
+    20,
+    75
+   ],
+   "de": "fabian-de",
+   "confia": "fabian-confia"
+  },
+  {
+   "id": "toribio",
+   "nombre": "Toribio",
+   "clase": "INV",
+   "oficio": "tejedor",
+   "sexo": "h",
+   "edad": [
+    20,
+    75
+   ],
+   "de": "toribio-de",
+   "confia": "toribio-confia"
+  },
+  {
+   "id": "eulogio",
+   "nombre": "Eulogio",
+   "clase": "INV",
+   "oficio": "cestero",
+   "sexo": "h",
+   "edad": [
+    20,
+    75
+   ],
+   "de": "eulogio-de",
+   "confia": "eulogio-confia"
+  },
+  {
+   "id": "don-tomas",
+   "nombre": "Don Tomás",
+   "clase": "INV",
+   "oficio": "maestro",
+   "sexo": "h",
+   "edad": [
+    20,
+    75
+   ],
+   "de": "don-tomas-de",
+   "confia": "don-tomas-confia"
+  },
+  {
+   "id": "don-ramon",
+   "nombre": "Don Ramón",
+   "clase": "INV",
+   "oficio": "clerigo",
+   "sexo": "h",
+   "edad": [
+    25,
+    80
+   ],
+   "de": "don-ramon-de",
+   "confia": "don-ramon-confia"
+  },
+  {
+   "id": "damian",
+   "nombre": "Damián",
+   "clase": "INV",
+   "oficio": "pastor",
+   "sexo": "h",
+   "edad": [
+    12,
+    75
+   ],
+   "de": "damian-de",
+   "confia": "damian-confia"
+  },
+  {
+   "id": "casilda",
+   "nombre": "Casilda",
+   "clase": "INV",
+   "oficio": "aguadora",
+   "sexo": "m",
+   "edad": [
+    13,
+    70
+   ],
+   "de": "casilda-de",
+   "confia": "casilda-confia"
+  },
+  {
+   "id": "roque",
+   "nombre": "Roque",
+   "clase": "INV",
+   "oficio": "leñador",
+   "sexo": "h",
+   "edad": [
+    16,
+    75
+   ],
+   "de": "roque-de",
+   "confia": "roque-confia"
+  },
+  {
+   "id": "leandro",
+   "nombre": "Leandro",
+   "clase": "INV",
+   "oficio": "labrador",
+   "sexo": "h",
+   "edad": [
+    30,
+    45
+   ],
+   "de": "leandro-de",
+   "confia": "leandro-confia"
+  },
+  {
+   "id": "baltasar",
+   "nombre": "Baltasar",
+   "clase": "INV",
+   "oficio": "labrador",
+   "sexo": "h",
+   "edad": [
+    46,
+    58
+   ],
+   "de": "baltasar-de",
+   "confia": "baltasar-confia"
+  },
+  {
+   "id": "mateo",
+   "nombre": "Mateo",
+   "clase": "INV",
+   "oficio": "labrador",
+   "sexo": "h",
+   "edad": [
+    17,
+    24
+   ],
+   "de": "mateo-de",
+   "confia": "mateo-confia"
+  },
+  {
+   "id": "zacarias",
+   "nombre": "Zacarías",
+   "clase": "INV",
+   "oficio": "labrador",
+   "sexo": "h",
+   "edad": [
+    30,
+    58
+   ],
+   "de": "zacarias-de",
+   "confia": "zacarias-confia"
+  },
+  {
+   "id": "gregorio",
+   "nombre": "Gregorio",
+   "clase": "INV",
+   "oficio": "labrador",
+   "sexo": "h",
+   "edad": [
+    30,
+    58
+   ],
+   "de": "gregorio-de",
+   "confia": "gregorio-confia"
+  },
+  {
+   "id": "isidro",
+   "nombre": "Isidro",
+   "clase": "INV",
+   "oficio": "labrador",
+   "sexo": "h",
+   "edad": [
+    17,
+    40
+   ],
+   "de": "isidro-de",
+   "confia": "isidro-confia"
+  },
+  {
+   "id": "manuela",
+   "nombre": "Manuela",
+   "clase": "INV",
+   "oficio": "hilandera",
+   "sexo": "m",
+   "edad": [
+    18,
+    60
+   ],
+   "de": "manuela-de",
+   "confia": "manuela-confia"
+  },
+  {
+   "id": "rosalia",
+   "nombre": "Rosalía",
+   "clase": "INV",
+   "oficio": "hilandera",
+   "sexo": "m",
+   "edad": [
+    18,
+    60
+   ],
+   "de": "rosalia-de",
+   "confia": "rosalia-confia"
+  },
+  {
+   "id": "agustina",
+   "nombre": "Agustina",
+   "clase": "INV",
+   "oficio": "casa",
+   "sexo": "m",
+   "edad": [
+    28,
+    49
+   ],
+   "de": "agustina-de",
+   "confia": "agustina-confia"
+  },
+  {
+   "id": "paula",
+   "nombre": "Paula",
+   "clase": "INV",
+   "oficio": "casa",
+   "sexo": "m",
+   "edad": [
+    18,
+    27
+   ],
+   "de": "paula-de",
+   "confia": "paula-confia"
+  },
+  {
+   "id": "josefa",
+   "nombre": "Josefa",
+   "clase": "INV",
+   "oficio": "casa",
+   "sexo": "m",
+   "edad": [
+    28,
+    49
+   ],
+   "de": "josefa-de",
+   "confia": "josefa-confia"
+  },
+  {
+   "id": "catalina",
+   "nombre": "Catalina",
+   "clase": "INV",
+   "oficio": "casa",
+   "sexo": "m",
+   "edad": [
+    28,
+    49
+   ],
+   "de": "catalina-de",
+   "confia": "catalina-confia"
+  },
+  {
+   "id": "tia-ursula",
+   "nombre": "Tía Úrsula",
+   "clase": "INV",
+   "oficio": "anciano",
+   "sexo": "m",
+   "edad": [
+    60,
+    95
+   ],
+   "de": "tia-ursula-de",
+   "confia": "tia-ursula-confia"
+  },
+  {
+   "id": "tio-justo",
+   "nombre": "Tío Justo",
+   "clase": "INV",
+   "oficio": "anciano",
+   "sexo": "h",
+   "edad": [
+    60,
+    95
+   ],
+   "de": "tio-justo-de",
+   "confia": "tio-justo-confia"
+  },
+  {
+   "id": "tio-benito",
+   "nombre": "Tío Benito",
+   "clase": "INV",
+   "oficio": "anciano",
+   "sexo": "h",
+   "edad": [
+    60,
+    95
+   ],
+   "de": "tio-benito-de",
+   "confia": "tio-benito-confia"
+  }
+ ],
+ "comunes": {
+  "saludo": {
+   "rechazo": [
+    "com-rechazo-1",
+    "com-rechazo-2",
+    "com-rechazo-3"
+   ],
+   "desconfianza": [
+    "com-lejos-1",
+    "com-lejos-2",
+    "com-lejos-3",
+    "com-lejos-4"
+   ],
+   "costumbre": [
+    "com-costumbre-1",
+    "com-costumbre-2",
+    "com-costumbre-3",
+    "com-costumbre-4"
+   ],
+   "confianza": [
+    "com-confianza-1",
+    "com-confianza-2",
+    "com-confianza-3"
+   ]
+  },
+  "nada": [
+   "com-nada-1",
+   "com-nada-2",
+   "com-nada-4",
+   "com-nada-5",
+   "com-nada-6"
+  ],
+  "nadaguerra": [
+   "com-guerra-1",
+   "com-guerra-2",
+   "com-guerra-3",
+   "com-guerra-4",
+   "com-guerra-5"
+  ],
+  "nadamas": [
+   "com-nada-3",
+   "com-nada-1"
+  ],
+  "ya": [
+   "com-ya-1",
+   "com-ya-2"
+  ],
+  "oye": [
+   "com-oye-1",
+   "com-oye-2",
+   "com-oye-3"
+  ],
+  "duda": [
+   "com-duda-1",
+   "com-duda-2"
+  ],
+  "mentira": [
+   "com-mentira-1",
+   "com-mentira-2"
+  ],
+  "gracias": [
+   "com-gracias-1",
+   "com-gracias-2",
+   "com-gracias-3"
+  ],
+  "perdon": [
+   "com-perdon-1",
+   "com-perdon-2"
+  ],
+  "oido-bien": [
+   "com-oido-bien-1",
+   "com-oido-bien-2"
+  ],
+  "oido-mal": [
+   "com-oido-mal-1",
+   "com-oido-mal-2"
+  ],
+  "nino": [
+   "com-nino-1",
+   "com-nino-2",
+   "com-nino-3",
+   "com-nino-4"
+  ],
+  "otro": [
+   "com-otro-1",
+   "com-otro-2",
+   "com-otro-3",
+   "com-otro-4",
+   "com-otro-5"
+  ],
+  "compra": [
+   "com-compra-1",
+   "com-compra-2",
+   "com-compra-3"
+  ],
+  "pobre": [
+   "com-pobre-1",
+   "com-pobre-2"
+  ],
+  "adios": [
+   "com-adios-1",
+   "com-adios-2",
+   "com-adios-3"
+  ]
+ },
+ "mias": {
+  "noticias": "yo-noticias",
+  "de": "yo-de",
+  "trabajo": "yo-trabajo",
+  "compra": "yo-compra",
+  "dormir": "yo-dormir",
+  "viaje": "yo-viaje",
+  "regalo": "yo-regalo",
+  "vino": "yo-vino",
+  "perdon": "yo-perdon",
+  "adios": "yo-adios",
+  "nada": "yo-nada",
+  "acepto": "yo-acepto",
+  "ahora-no": "yo-ahora-no",
+  "mula": "yo-mula",
+  "otra": "yo-otra",
+  "posada": "yo-posada",
+  "cuadra": "yo-cuadra",
+  "sacar": "yo-sacar",
+  "cuento": "yo-cuento",
+  "pide": "yo-pide",
+  "dar": "yo-dar",
+  "convida": "yo-convida"
+ },
+ "lineas": {
+  "com-rechazo-1": {
+   "texto": "Contigo no tengo nada que hablar.",
+   "audio": null
+  },
+  "com-rechazo-2": {
+   "texto": "Sigue tu camino.",
+   "audio": null
+  },
+  "com-rechazo-3": {
+   "texto": "Aquí no se te ha perdido nada.",
+   "audio": null
+  },
+  "com-lejos-1": {
+   "texto": "¿Qué se te ofrece?",
+   "audio": null
+  },
+  "com-lejos-2": {
+   "texto": "Tú dirás.",
+   "audio": null
+  },
+  "com-lejos-3": {
+   "texto": "No te conozco yo a ti.",
+   "audio": null
+  },
+  "com-lejos-4": {
+   "texto": "Dime, pero deprisa.",
+   "audio": null
+  },
+  "com-costumbre-1": {
+   "texto": "Hombre, el del carro.",
+   "audio": null
+  },
+  "com-costumbre-2": {
+   "texto": "¿Otra vez por aquí?",
+   "audio": null
+  },
+  "com-costumbre-3": {
+   "texto": "Buenas. ¿Cómo va la mula?",
+   "audio": null
+  },
+  "com-costumbre-4": {
+   "texto": "¿Qué tal está el camino?",
+   "audio": null
+  },
+  "com-confianza-1": {
+   "texto": "Ven aquí, que me alegro de verte.",
+   "audio": null
+  },
+  "com-confianza-2": {
+   "texto": "A ti te estaba esperando.",
+   "audio": null
+  },
+  "com-confianza-3": {
+   "texto": "Siéntate un rato, hombre.",
+   "audio": null
+  },
+  "com-nada-1": {
+   "texto": "Nada nuevo, que yo sepa.",
+   "audio": null
+  },
+  "com-nada-2": {
+   "texto": "Lo de siempre. Trabajo y polvo.",
+   "audio": null
+  },
+  "com-nada-3": {
+   "texto": "Ya te lo he contado todo.",
+   "audio": null
+  },
+  "com-nada-4": {
+   "texto": "Por aquí, tranquilo. Y que dure.",
+   "audio": null
+  },
+  "com-nada-5": {
+   "texto": "Pregunta en el mesón, que allí lo saben todo.",
+   "audio": null
+  },
+  "com-guerra-1": {
+   "texto": "Baje la voz. Hay franceses en cada esquina.",
+   "audio": null
+  },
+  "com-guerra-2": {
+   "texto": "Se lo llevan todo: grano, mulas y leña.",
+   "audio": null
+  },
+  "com-guerra-3": {
+   "texto": "Hoy, lo mejor es no saber nada.",
+   "audio": null
+  },
+  "com-guerra-4": {
+   "texto": "Dicen que los ingleses andan cerca. Quién sabe.",
+   "audio": null
+  },
+  "com-guerra-5": {
+   "texto": "Más soldados que vecinos. Y todos comen.",
+   "audio": null
+  },
+  "com-nada-6": {
+   "texto": "A mí nadie me cuenta nada.",
+   "audio": null
+  },
+  "com-ya-1": {
+   "texto": "Eso ya lo sabía yo.",
+   "audio": null
+  },
+  "com-ya-2": {
+   "texto": "Ya me lo han dicho.",
+   "audio": null
+  },
+  "com-oye-1": {
+   "texto": "No me digas.",
+   "audio": null
+  },
+  "com-oye-2": {
+   "texto": "Eso hay que contarlo.",
+   "audio": null
+  },
+  "com-oye-3": {
+   "texto": "Pues no lo sabía. Gracias.",
+   "audio": null
+  },
+  "com-duda-1": {
+   "texto": "¿Tanto? Me cuesta creerlo.",
+   "audio": null
+  },
+  "com-duda-2": {
+   "texto": "Madre mía. ¿Estás seguro?",
+   "audio": null
+  },
+  "com-mentira-1": {
+   "texto": "Lo que me contaste no era verdad.",
+   "audio": null
+  },
+  "com-mentira-2": {
+   "texto": "Me hiciste pasar por tonto. No era así.",
+   "audio": null
+  },
+  "com-gracias-1": {
+   "texto": "Dios te lo pague.",
+   "audio": null
+  },
+  "com-gracias-2": {
+   "texto": "No se me olvida.",
+   "audio": null
+  },
+  "com-gracias-3": {
+   "texto": "Eres buena gente.",
+   "audio": null
+  },
+  "com-perdon-1": {
+   "texto": "Bueno. Por esta vez.",
+   "audio": null
+  },
+  "com-perdon-2": {
+   "texto": "Ya veremos. El pan te lo cojo.",
+   "audio": null
+  },
+  "com-oido-bien-1": {
+   "texto": "Me han hablado bien de ti.",
+   "audio": null
+  },
+  "com-oido-bien-2": {
+   "texto": "Dicen que cumples.",
+   "audio": null
+  },
+  "com-oido-mal-1": {
+   "texto": "He oído cosas de ti. Y no buenas.",
+   "audio": null
+  },
+  "com-oido-mal-2": {
+   "texto": "Me han dicho que no eres de fiar.",
+   "audio": null
+  },
+  "com-nino-1": {
+   "texto": "¿Me dejas subir al carro?",
+   "audio": null
+  },
+  "com-nino-2": {
+   "texto": "¿Cómo se llama la mula?",
+   "audio": null
+  },
+  "com-nino-3": {
+   "texto": "Mi madre no me deja hablar contigo.",
+   "audio": null
+  },
+  "com-nino-4": {
+   "texto": "¡Mira, el del carro!",
+   "audio": null
+  },
+  "com-otro-1": {
+   "texto": "Con Dios.",
+   "audio": null
+  },
+  "com-otro-2": {
+   "texto": "Buenas.",
+   "audio": null
+  },
+  "com-otro-3": {
+   "texto": "No me puedo entretener.",
+   "audio": null
+  },
+  "com-otro-4": {
+   "texto": "Hay mucho que hacer.",
+   "audio": null
+  },
+  "com-otro-5": {
+   "texto": "Que vaya bien el camino.",
+   "audio": null
+  },
+  "com-compra-1": {
+   "texto": "Aquí tienes.",
+   "audio": null
+  },
+  "com-compra-2": {
+   "texto": "Que aproveche.",
+   "audio": null
+  },
+  "com-compra-3": {
+   "texto": "Buen provecho te haga.",
+   "audio": null
+  },
+  "com-pobre-1": {
+   "texto": "Con eso no te llega.",
+   "audio": null
+  },
+  "com-pobre-2": {
+   "texto": "Sin dinero no hay trato.",
+   "audio": null
+  },
+  "com-adios-1": {
+   "texto": "Con Dios.",
+   "audio": null
+  },
+  "com-adios-2": {
+   "texto": "Ve con cuidado.",
+   "audio": null
+  },
+  "com-adios-3": {
+   "texto": "Hasta otra.",
+   "audio": null
+  },
+  "juana-de": {
+   "texto": "Llevo agua desde niña. El cántaro ya sabe el camino.",
+   "audio": null
+  },
+  "juana-confia": {
+   "texto": "Por la mañana, en el pozo, se oye todo. Más de lo que quisiera.",
+   "audio": null
+  },
+  "fermin-de": {
+   "texto": "Hierro mulas y arreglo rejas. Lo demás no lo entiendo.",
+   "audio": null
+  },
+  "fermin-confia": {
+   "texto": "Los clavos los guardo bajo el fuelle. Hay quien los paga bien, y no pregunto.",
+   "audio": null
+  },
+  "teresa-de": {
+   "texto": "Este mesón lo hizo la villa. Yo solo mantengo la lumbre.",
+   "audio": null
+  },
+  "teresa-confia": {
+   "texto": "Al que viene con prisa y paga de más, lo miro dos veces. Tú no eres de esos.",
+   "audio": null
+  },
+  "anselmo-de": {
+   "texto": "Abro la iglesia, toco y barro. En ese orden.",
+   "audio": null
+  },
+  "anselmo-confia": {
+   "texto": "Hay toques que no son para misa. Si oyes dos y uno, guarda la mula.",
+   "audio": null
+  },
+  "blas-de": {
+   "texto": "No tengo tierra. Tengo brazos.",
+   "audio": null
+  },
+  "blas-confia": {
+   "texto": "El año pasado comimos garbanzos de la simiente. No lo digas por ahí.",
+   "audio": null
+  },
+  "lucas-de": {
+   "texto": "Yo leo los bandos. No los escribo.",
+   "audio": null
+  },
+  "lucas-confia": {
+   "texto": "Cuando pregonan que nadie se alarme, yo escondo el trigo.",
+   "audio": null
+  },
+  "petra-de": {
+   "texto": "Me levanto a las tres. El pan no espera a nadie.",
+   "audio": null
+  },
+  "petra-confia": {
+   "texto": "Cada semana aparto un pan. Hay una casa donde no entra otro.",
+   "audio": null
+  },
+  "marcos-de": {
+   "texto": "He visto cinco sequías y tres reyes. Las sequías fueron peores.",
+   "audio": null
+  },
+  "marcos-confia": {
+   "texto": "Tengo una linde movida desde hace treinta años. La moví yo.",
+   "audio": null
+  },
+  "ines-de": {
+   "texto": "Hilo mientras haya luz. Y cuando no la hay, rezo.",
+   "audio": null
+  },
+  "ines-confia": {
+   "texto": "Mi hijo se fue de arriero, como tú. Todavía pongo su plato.",
+   "audio": null
+  },
+  "gil-de": {
+   "texto": "El burro y yo cavamos lo mismo. Él se queja menos.",
+   "audio": null
+  },
+  "gil-confia": {
+   "texto": "Riego de noche cuando no me toca. Lo hacemos todos.",
+   "audio": null
+  },
+  "bernarda-de": {
+   "texto": "Sal, aceite y jabón. Lo que no da la tierra.",
+   "audio": null
+  },
+  "bernarda-confia": {
+   "texto": "El aceite viene de lejos y cada vez viene menos.",
+   "audio": null
+  },
+  "ciriaco-de": {
+   "texto": "Tengo hierbas para casi todo. Para el miedo, no.",
+   "audio": null
+  },
+  "ciriaco-confia": {
+   "texto": "La quina se ha acabado. No se lo digas a nadie, que se mueren antes.",
+   "audio": null
+  },
+  "nicasio-de": {
+   "texto": "Aquí se bebe y se calla. O se bebe y se habla.",
+   "audio": null
+  },
+  "nicasio-confia": {
+   "texto": "El vino lo aguo los lunes. Los lunes no se nota.",
+   "audio": null
+  },
+  "eusebio-de": {
+   "texto": "Mato los sábados. Entre semana, lo que quede.",
+   "audio": null
+  },
+  "eusebio-confia": {
+   "texto": "Una oveja se murió sola. Esa no la vendí. Casi ninguno puede decir lo mismo.",
+   "audio": null
+  },
+  "saturnina-de": {
+   "texto": "Mi pan pesa lo que digo que pesa.",
+   "audio": null
+  },
+  "saturnina-confia": {
+   "texto": "Petra amasa mejor que yo. Pero no lo sabrá por mí.",
+   "audio": null
+  },
+  "hilario-de": {
+   "texto": "Hago arcas, puertas y ruedas. Y ataúdes, cuando toca.",
+   "audio": null
+  },
+  "hilario-confia": {
+   "texto": "Las cajas pequeñas las hago gratis.",
+   "audio": null
+  },
+  "melchor-de": {
+   "texto": "Dime cómo pisas y te diré quién eres.",
+   "audio": null
+  },
+  "melchor-confia": {
+   "texto": "Tú cargas del lado izquierdo. Eso es de mirar mucho atrás.",
+   "audio": null
+  },
+  "fabian-de": {
+   "texto": "De una capa vieja saco un chaleco. Del chaleco, un gorro.",
+   "audio": null
+  },
+  "fabian-confia": {
+   "texto": "He cosido monedas en más de un forro. No diré en cuál.",
+   "audio": null
+  },
+  "toribio-de": {
+   "texto": "El telar suena igual que mi padre andando.",
+   "audio": null
+  },
+  "toribio-confia": {
+   "texto": "El paño bueno se lo llevan fuera. Aquí nos queda el recio.",
+   "audio": null
+  },
+  "eulogio-de": {
+   "texto": "El mimbre se corta en luna menguante. Si no, se raja.",
+   "audio": null
+  },
+  "eulogio-confia": {
+   "texto": "Hago una cesta de doble fondo. Si te hace falta, me avisas.",
+   "audio": null
+  },
+  "don-tomas-de": {
+   "texto": "Enseño a leer a dieciséis. Cuando hay siega, a tres.",
+   "audio": null
+  },
+  "don-tomas-confia": {
+   "texto": "Leo las cartas de medio pueblo. Pesa mucho saber tanto.",
+   "audio": null
+  },
+  "don-ramon-de": {
+   "texto": "Digo misa, entierro y bautizo. Este año, demasiado de lo segundo.",
+   "audio": null
+  },
+  "don-ramon-confia": {
+   "texto": "A veces me piden que calle una cosa. Y la callo.",
+   "audio": null
+  },
+  "damian-de": {
+   "texto": "Las ovejas me conocen por la tos.",
+   "audio": null
+  },
+  "damian-confia": {
+   "texto": "Desde el prado se ve venir a la gente. Antes que nadie la veo yo.",
+   "audio": null
+  },
+  "casilda-de": {
+   "texto": "Juana tiene su pozo y yo el mío. Así no reñimos.",
+   "audio": null
+  },
+  "casilda-confia": {
+   "texto": "El pozo de abajo sabe a hierro. No le des de ese a la mula.",
+   "audio": null
+  },
+  "roque-de": {
+   "texto": "Cada año hay que ir más lejos por la leña.",
+   "audio": null
+  },
+  "roque-confia": {
+   "texto": "He visto huellas de caballos herrados en el monte. Y no eran de aquí.",
+   "audio": null
+  },
+  "leandro-de": {
+   "texto": "Dos tierras de trigo, una de garbanzo y muchas piedras.",
+   "audio": null
+  },
+  "leandro-confia": {
+   "texto": "Tengo dos fanegas escondidas bajo la paja. Si me pasa algo, díselo a mi mujer.",
+   "audio": null
+  },
+  "baltasar-de": {
+   "texto": "El garbanzo de aquí no necesita que lo alaben.",
+   "audio": null
+  },
+  "baltasar-confia": {
+   "texto": "Vendí simiente para pagar una deuda. No duermo desde entonces.",
+   "audio": null
+  },
+  "mateo-de": {
+   "texto": "Mi padre dice que este año me toca una tierra.",
+   "audio": null
+  },
+  "mateo-confia": {
+   "texto": "Si vienen a por mozos, me voy al monte.",
+   "audio": null
+  },
+  "zacarias-de": {
+   "texto": "Si llueve, malo. Si no llueve, peor.",
+   "audio": null
+  },
+  "zacarias-confia": {
+   "texto": "Mi vecino riega con mi agua. Yo le sigo la corriente, que tiene cinco hijos.",
+   "audio": null
+  },
+  "gregorio-de": {
+   "texto": "Mi mula y la tuya se entenderían. Las dos son tercas.",
+   "audio": null
+  },
+  "gregorio-confia": {
+   "texto": "Me ofrecieron dinero por la mula. Al que ofrecía no lo conocía nadie.",
+   "audio": null
+  },
+  "isidro-de": {
+   "texto": "Yo no hablo mucho.",
+   "audio": null
+  },
+  "isidro-confia": {
+   "texto": "Me gusta la hija de Leandro. Ya está. Ya lo he dicho.",
+   "audio": null
+  },
+  "manuela-de": {
+   "texto": "Hilo lino para otras. El mío es de lana.",
+   "audio": null
+  },
+  "manuela-confia": {
+   "texto": "Estoy ahorrando para una cabra. Solo lo sabes tú.",
+   "audio": null
+  },
+  "rosalia-de": {
+   "texto": "Tres hijos y una rueca. No me aburro.",
+   "audio": null
+  },
+  "rosalia-confia": {
+   "texto": "El pequeño tose por las noches. No me gusta esa tos.",
+   "audio": null
+  },
+  "agustina-de": {
+   "texto": "Mi marido está en el campo. Yo también, pero después de la casa.",
+   "audio": null
+  },
+  "agustina-confia": {
+   "texto": "Llevo yo las cuentas. Él cree que las lleva él.",
+   "audio": null
+  },
+  "paula-de": {
+   "texto": "En esta calle todas nos llamamos primas.",
+   "audio": null
+  },
+  "paula-confia": {
+   "texto": "Quiero ver el mar. No se lo digas a mi madre.",
+   "audio": null
+  },
+  "josefa-de": {
+   "texto": "La lumbre no se apaga nunca. Si se apaga, se pide.",
+   "audio": null
+  },
+  "josefa-confia": {
+   "texto": "Hay una casa cerrada junto a la fuente. Por las noches alguien enciende luz.",
+   "audio": null
+  },
+  "catalina-de": {
+   "texto": "¿Has comido? Tienes cara de no haber comido.",
+   "audio": null
+  },
+  "catalina-confia": {
+   "texto": "Le llevo la cena a la señora Inés. Ella cree que me sobra.",
+   "audio": null
+  },
+  "tia-ursula-de": {
+   "texto": "Antes nevaba en noviembre. Ahora, cuando le parece.",
+   "audio": null
+  },
+  "tia-ursula-confia": {
+   "texto": "Enterré a dos maridos. Al segundo lo echo de menos.",
+   "audio": null
+  },
+  "tio-justo-de": {
+   "texto": "Yo ya solo tomo el sol. Y cada vez me lo cobran más.",
+   "audio": null
+  },
+  "tio-justo-confia": {
+   "texto": "De joven fui contrabandista de tabaco. Tu carro habría valido.",
+   "audio": null
+  },
+  "tio-benito-de": {
+   "texto": "¿Eh? Habla más alto.",
+   "audio": null
+  },
+  "tio-benito-confia": {
+   "texto": "Oigo perfectamente. Pero así me cuentan más.",
+   "audio": null
+  },
+  "fermin-herraje": {
+   "texto": "Era un clavo. Ya pisa bien.",
+   "audio": null
+  },
+  "teresa-paja": {
+   "texto": "Si no hay dinero, hay paja. Una noche.",
+   "audio": null
+  },
+  "teresa-coja": {
+   "texto": "Con esa mula coja no llegas ni a la fuente.",
+   "audio": null
+  },
+  "teresa-cuadra": {
+   "texto": "Al fondo hay sitio. Agua y pienso tienen.",
+   "audio": null
+  },
+  "teresa-saca": {
+   "texto": "Ahí los tienes. Han comido bien.",
+   "audio": null
+  },
+  "yo-noticias": {
+   "texto": "¿Qué se cuenta?",
+   "audio": null
+  },
+  "yo-de": {
+   "texto": "¿Y tú, cómo vives?",
+   "audio": null
+  },
+  "yo-trabajo": {
+   "texto": "¿Hay algo que llevar?",
+   "audio": null
+  },
+  "yo-compra": {
+   "texto": "¿Qué vendes?",
+   "audio": null
+  },
+  "yo-dormir": {
+   "texto": "¿Hay sitio para quedarse?",
+   "audio": null
+  },
+  "yo-viaje": {
+   "texto": "Me voy de viaje.",
+   "audio": null
+  },
+  "yo-regalo": {
+   "texto": "Toma, te he traído pan.",
+   "audio": null
+  },
+  "yo-vino": {
+   "texto": "Te convido a un vaso.",
+   "audio": null
+  },
+  "yo-perdon": {
+   "texto": "Te debo una disculpa. Toma este pan.",
+   "audio": null
+  },
+  "yo-adios": {
+   "texto": "Con Dios.",
+   "audio": null
+  },
+  "yo-nada": {
+   "texto": "Nada, nada.",
+   "audio": null
+  },
+  "yo-acepto": {
+   "texto": "Lo llevo yo.",
+   "audio": null
+  },
+  "yo-ahora-no": {
+   "texto": "Ahora no puedo.",
+   "audio": null
+  },
+  "yo-mula": {
+   "texto": "¿Le miras la pata a la mula?",
+   "audio": null
+  },
+  "yo-otra": {
+   "texto": "Hablemos de otra cosa.",
+   "audio": null
+  },
+  "yo-posada": {
+   "texto": "Necesito algo del mesón.",
+   "audio": null
+  },
+  "yo-cuadra": {
+   "texto": "¿Me guardas los animales?",
+   "audio": null
+  },
+  "yo-sacar": {
+   "texto": "Me llevo los animales.",
+   "audio": null
+  },
+  "yo-cuento": {
+   "texto": "Traigo noticias.",
+   "audio": null
+  },
+  "bod-cerrada-1": {
+   "texto": "¿Quién anda ahí? La bodega no se enseña.",
+   "audio": null
+  },
+  "bod-cerrada-2": {
+   "texto": "Está cerrada. Vuelva cuando esté mi marido.",
+   "audio": null
+  },
+  "bod-cerrada-3": {
+   "texto": "Aquí abajo no hay más que ratones.",
+   "audio": null
+  },
+  "bod-cerrada-g1": {
+   "texto": "No hay vino. No hay nada. Váyase.",
+   "audio": null
+  },
+  "bod-cerrada-g2": {
+   "texto": "Ya vinieron ayer. No queda ni una fanega.",
+   "audio": null
+  },
+  "bod-meson-1": {
+   "texto": "Cuidado con la cabeza. Mi abuelo era más bajo.",
+   "audio": null
+  },
+  "bod-meson-2": {
+   "texto": "Este lo trasiego con luna menguante. Si no, se enturbia.",
+   "audio": null
+  },
+  "bod-meson-3": {
+   "texto": "Dicen que por ahí se llega hasta Santa María. Yo no paso de la segunda luz.",
+   "audio": null
+  },
+  "bod-meson-g1": {
+   "texto": "Hable bajo. Arriba duermen dos furrieles.",
+   "audio": null
+  },
+  "bod-meson-g2": {
+   "texto": "Llenan las cubas de agua y las cobran por vino. Quien dice ellos, dice yo.",
+   "audio": null
+  },
+  "bod-lagar-1": {
+   "texto": "En octubre esto no se para. Ahora toca fregar.",
+   "audio": null
+  },
+  "bod-lagar-2": {
+   "texto": "La viga vino entera de un negrillo. Bajarla costó dos días.",
+   "audio": null
+  },
+  "bod-lagar-3": {
+   "texto": "Si se apaga el candil, salga. Es que falta el aire.",
+   "audio": null
+  },
+  "bod-lagar-g1": {
+   "texto": "Este año no sé quién va a vendimiar.",
+   "audio": null
+  },
+  "bod-lagar-g2": {
+   "texto": "Cuentan que hay quien guarda trigo bajo tierra. Yo no he visto nada.",
+   "audio": null
+  },
+  "bod-taberna-1": {
+   "texto": "De esta cuba bebo yo. De aquella, los demás.",
+   "audio": null
+  },
+  "bod-taberna-2": {
+   "texto": "Por ese paso se va a la casa del vecino. Y al revés, que es lo malo.",
+   "audio": null
+  },
+  "bod-taberna-g1": {
+   "texto": "Si preguntan, esa pared siempre ha estado ahí.",
+   "audio": null
+  },
+  "bod-taberna-g2": {
+   "texto": "Baje la voz. El trigo tiene oídos.",
+   "audio": null
+  },
+  "torno-1": {
+   "texto": "Ave María purísima.",
+   "audio": null
+  },
+  "torno-2": {
+   "texto": "Sin pecado concebida. ¿Qué se ofrece, hermano?",
+   "audio": null
+  },
+  "torno-3": {
+   "texto": "Deje la limosna en el torno. Rezaremos por el caminante.",
+   "audio": null
+  },
+  "torno-4": {
+   "texto": "A estas horas la comunidad está en el coro. Vuelva luego.",
+   "audio": null
+  },
+  "choque-hombre-1": {
+   "texto": "¡Eh! ¡Mira por dónde vas!",
+   "audio": null
+  },
+  "choque-hombre-2": {
+   "texto": "¡Cuidado, hombre!",
+   "audio": null
+  },
+  "choque-hombre-3": {
+   "texto": "¡Que me tiras!",
+   "audio": null
+  },
+  "choque-mujer-1": {
+   "texto": "¡Ay! ¡Ten más cuidado!",
+   "audio": null
+  },
+  "choque-mujer-2": {
+   "texto": "¡Jesús, qué prisas!",
+   "audio": null
+  },
+  "choque-mujer-3": {
+   "texto": "¡Que aquí hay gente!",
+   "audio": null
+  },
+  "choque-nino-1": {
+   "texto": "¡Ay!",
+   "audio": null
+  },
+  "choque-nino-2": {
+   "texto": "¡Que me has dado!",
+   "audio": null
+  },
+  "choque-nino-3": {
+   "texto": "¡Se lo digo a mi madre!",
+   "audio": null
+  },
+  "choque-tropa-1": {
+   "texto": "¡Atrás!",
+   "audio": null
+  },
+  "choque-tropa-2": {
+   "texto": "¡Fuera de aquí!",
+   "audio": null
+  },
+  "choque-tropa-3": {
+   "texto": "¡Aparta!",
+   "audio": null
+  },
+  "choque-paso-1": {
+   "texto": "Pasa, pasa.",
+   "audio": null
+  },
+  "choque-paso-2": {
+   "texto": "Ya me quito.",
+   "audio": null
+  },
+  "choque-paso-3": {
+   "texto": "No empujes, que ya voy.",
+   "audio": null
+  },
+  "bod-cuba-meson-1": {
+   "texto": "¿Quién va? Baje ese candil, por Dios.",
+   "audio": null
+  },
+  "bod-cuba-meson-2": {
+   "texto": "Llevo aquí dentro desde el domingo. Si preguntan, esta cuba está vacía.",
+   "audio": null
+  },
+  "bod-cuba-meson-3": {
+   "texto": "No haga ruido. Arriba hay botas.",
+   "audio": null
+  },
+  "bod-cuba-derecha-1": {
+   "texto": "¡Chis! Hable bajo, que la voz corre por la galería.",
+   "audio": null
+  },
+  "bod-cuba-derecha-2": {
+   "texto": "Me buscan para llevar bagajes. Al que se llevan no siempre vuelve.",
+   "audio": null
+  },
+  "bod-cuba-derecha-3": {
+   "texto": "Lo peor es el aire. Huele a vino viejo y marea.",
+   "audio": null
+  },
+  "bod-cuba-infierno-1": {
+   "texto": "Tape esa luz. Aquí no baja nadie que no sea de casa.",
+   "audio": null
+  },
+  "bod-cuba-infierno-2": {
+   "texto": "En el Infierno no entran. Dicen que se pierden, y es verdad.",
+   "audio": null
+  },
+  "bod-cuba-infierno-3": {
+   "texto": "Si sale usted, no se vuelva a mirar. Y no me ha visto.",
+   "audio": null
+  },
+  "bod-susurro-meson": {
+   "texto": "Apague… apague eso…",
+   "audio": null
+  },
+  "bod-susurro-derecha": {
+   "texto": "Chis… ¿es usted de aquí?",
+   "audio": null
+  },
+  "bod-susurro-infierno": {
+   "texto": "¿Quién anda ahí?",
+   "audio": null
+  },
+  "calle-infierno-1": {
+   "texto": "Esa portezuela es la del Infierno. Se entra bien; lo malo es salir.",
+   "audio": null
+  },
+  "calle-infierno-2": {
+   "texto": "¿Busca el Infierno? Lo tiene en esta misma calle, donde el ramo grande.",
+   "audio": null
+  },
+  "calle-infierno-3": {
+   "texto": "Mi abuelo decía que por el Infierno se llegaba hasta Santa María. Yo no he probado.",
+   "audio": null
+  },
+  "nota-cubas": {
+   "texto": "Se cuenta en el pueblo. Cuando se fueron los franceses, abrieron las cubas. Dentro había muertos, de los que se habían escondido. Es tradición oral: ningún papel lo dice.",
+   "audio": null
+  },
+  "bod-susto-1": {
+   "texto": "¡Virgen santa! ¿Por dónde ha subido usted?",
+   "audio": null
+  },
+  "bod-susto-2": {
+   "texto": "¡Ay! Creí que eran los ratones. Salga por la puerta, como la gente.",
+   "audio": null
+  },
+  "bod-susto-3": {
+   "texto": "Otra vez la trampilla. Ya le dije a mi padre que la clavara.",
+   "audio": null
+  },
+  "bod-susto-g1": {
+   "texto": "¡Baje la voz! Si los franceses ven esa trampilla, nos arruinan.",
+   "audio": null
+  },
+  "bod-susto-g2": {
+   "texto": "¡Dios! Pensé que era la requisa. ¿Ha visto usted algo ahí abajo? No ha visto nada.",
+   "audio": null
+  },
+  "bod-meson-4": {
+   "texto": "¿La del Infierno? Entra uno y salen dos, dicen. Yo no he entrado.",
+   "audio": null
+  },
+  "bod-lagar-4": {
+   "texto": "Por esa galería se sube a una casa. Pregunte antes, que se asustan.",
+   "audio": null
+  },
+  "bod-meson-g3": {
+   "texto": "Los garbanzos, detrás de las cubas. En el libro del comisario no salen.",
+   "audio": null
+  },
+  "bod-lagar-g3": {
+   "texto": "Fanega escondida, fanega que no paga. Y que comen los míos.",
+   "audio": null
+  },
+  "bod-taberna-g3": {
+   "texto": "De esa cuba no beba. Está llena de trigo.",
+   "audio": null
+  },
+  "matadero-1": {
+   "texto": "La res entra por la otra puerta. Esa de ahí no se abre.",
+   "audio": null
+  },
+  "matadero-2": {
+   "texto": "Esto va para la carnicería. Hoy hay mercado y vuela.",
+   "audio": null
+  },
+  "matadero-3": {
+   "texto": "Las pieles se curten. Aquí no se tira nada.",
+   "audio": null
+  },
+  "matadero-4": {
+   "texto": "Cuidado, que resbala.",
+   "audio": null
+  },
+  "matadero-g1": {
+   "texto": "Ya ve. Ni una res. Las que había se las llevaron.",
+   "audio": null
+  },
+  "matadero-g2": {
+   "texto": "Quien tiene vaca la esconde. Y hace bien.",
+   "audio": null
+  },
+  "matadero-g3": {
+   "texto": "Vienen los furrieles, matan ellos y no pagan.",
+   "audio": null
+  },
+  "posada-1": {
+   "texto": "Cama hay. Limpia, casi siempre.",
+   "audio": null
+  },
+  "posada-2": {
+   "texto": "El burro, a la cuadra. Usted, donde quepa.",
+   "audio": null
+  },
+  "posada-3": {
+   "texto": "Hoy hay garbanzos. Mañana también.",
+   "audio": null
+  },
+  "posada-4": {
+   "texto": "En el mesón le cobran la fama. Aquí, el vino.",
+   "audio": null
+  },
+  "posada-g1": {
+   "texto": "Las camas son de los franceses. Le queda la paja.",
+   "audio": null
+  },
+  "posada-g2": {
+   "texto": "Coma deprisa y no mire a nadie.",
+   "audio": null
+  },
+  "posada-g3": {
+   "texto": "Pan no hay. Pregunte otro día.",
+   "audio": null
+  },
+  "yo-pide": {
+   "texto": "Ponme algo.",
+   "audio": null
+  },
+  "yo-dar": {
+   "texto": "Toma, para ti.",
+   "audio": null
+  },
+  "yo-convida": {
+   "texto": "Un vaso para quien tengo al lado.",
+   "audio": null
+  },
+  "tie-abacera-1": {
+   "texto": "¿Qué va a ser?",
+   "audio": null
+  },
+  "tie-abacera-2": {
+   "texto": "Hay bacalao. Póngalo en agua dos días.",
+   "audio": null
+  },
+  "tie-abacera-3": {
+   "texto": "Mire, mire. Tocar, solo lo que se lleve.",
+   "audio": null
+  },
+  "tie-abacera-g1": {
+   "texto": "Aceite no queda. Chocolate, ni lo nombre.",
+   "audio": null
+  },
+  "tie-abacera-g2": {
+   "texto": "Lo que ve es lo que hay.",
+   "audio": null
+  },
+  "tie-carnicero-1": {
+   "texto": "Carnero de esta mañana.",
+   "audio": null
+  },
+  "tie-carnicero-2": {
+   "texto": "El chorizo es de casa.",
+   "audio": null
+  },
+  "tie-carnicero-g1": {
+   "texto": "Tocino, y gracias.",
+   "audio": null
+  },
+  "tie-carnicero-g2": {
+   "texto": "La carne se la comen otros.",
+   "audio": null
+  },
+  "tie-panadera-1": {
+   "texto": "Pan de trigo. Todavía quema.",
+   "audio": null
+  },
+  "tie-panadera-2": {
+   "texto": "Las roscas, para hoy. Mañana son piedras.",
+   "audio": null
+  },
+  "tie-panadera-g1": {
+   "texto": "Es de centeno. El trigo ya no se ve.",
+   "audio": null
+  },
+  "tie-panadera-g2": {
+   "texto": "Un pan y no me pida más.",
+   "audio": null
+  },
+  "tie-boticario-1": {
+   "texto": "¿Qué le duele?",
+   "audio": null
+  },
+  "tie-boticario-2": {
+   "texto": "La manzanilla no cura, pero acompaña.",
+   "audio": null
+  },
+  "tie-boticario-g1": {
+   "texto": "Lo poco que hay es para los heridos.",
+   "audio": null
+  },
+  "tie-tabernero-1": {
+   "texto": "¿Un vaso? Es de aquí.",
+   "audio": null
+  },
+  "tie-tabernero-2": {
+   "texto": "De la cuba grande. Pruébelo.",
+   "audio": null
+  },
+  "tie-tabernero-g1": {
+   "texto": "Vino hay. Lo escondido, escondido está.",
+   "audio": null
+  },
+  "tie-posada-1": {
+   "texto": "Siéntese. ¿Qué le pongo?",
+   "audio": null
+  },
+  "tie-posada-2": {
+   "texto": "Hoy hay garbanzos. Mañana también.",
+   "audio": null
+  },
+  "tie-posada-g1": {
+   "texto": "Hay caldo. No pregunte de qué.",
+   "audio": null
+  },
+  "tie-posada-g2": {
+   "texto": "Coma deprisa y no mire a nadie.",
+   "audio": null
+  },
+  "tie-toma-1": {
+   "texto": "Aquí tiene.",
+   "audio": null
+  },
+  "tie-toma-2": {
+   "texto": "Que aproveche.",
+   "audio": null
+  },
+  "tie-toma-3": {
+   "texto": "Ya me lo pagará.",
+   "audio": null
+  },
+  "tie-sienta-1": {
+   "texto": "Siéntese, que ahora se lo llevan.",
+   "audio": null
+  },
+  "tie-va-1": {
+   "texto": "¡Ya va!",
+   "audio": null
+  },
+  "tie-convida-1": {
+   "texto": "A su salud. El vino de aquí no engaña.",
+   "audio": null
+  },
+  "tie-convida-2": {
+   "texto": "Mi abuelo bajó a una bodega y salió por otra.",
+   "audio": null
+  },
+  "tie-convida-3": {
+   "texto": "El martes hay mercado. Venga temprano.",
+   "audio": null
+  },
+  "tie-convida-4": {
+   "texto": "Vienen papeles de Madrid. Yo no sé leerlos.",
+   "audio": null
+  },
+  "tie-convida-5": {
+   "texto": "Al Infierno se baja con candil y con amigos.",
+   "audio": null
+  },
+  "tie-convida-g1": {
+   "texto": "Beba y calle. Aquí oyen las paredes.",
+   "audio": null
+  },
+  "tie-convida-g2": {
+   "texto": "El trigo no está donde lo buscan.",
+   "audio": null
+  },
+  "tie-convida-g3": {
+   "texto": "A mi hermano le quitaron el carro.",
+   "audio": null
+  },
+  "tie-convida-g4": {
+   "texto": "Cuando se marchen, hablamos.",
+   "audio": null
+  }
+ }
+}

@@ -1,0 +1,1084 @@
+{
+ "nota": "Junio de 1800. Los hechos y sus fuentes están en HISTORIA.md, apartado 1800. Personaje de quien juega, frases, escondites, encubridor, tajo y fonda: INV. Los importes son INV.",
+ "personajes": {
+  "miñon": {
+   "nombre": "Miñón",
+   "resumen": "Vienes de Álava a acabar con la banda.",
+   "arma": [
+    "fusil"
+   ],
+   "dinero": 8,
+   "cuerpo": "miñon"
+  },
+  "bandolero": {
+   "nombre": "Bandolero",
+   "resumen": "Robas con el Periquillo y te enfrentas a los miñones.",
+   "arma": [
+    "trabuco",
+    "pistola"
+   ],
+   "dinero": 4,
+   "cuerpo": "bandolero"
+  },
+  "miliciano": {
+   "nombre": "Miliciano",
+   "resumen": "Siegas a jornal y cobras de la banda.",
+   "arma": [
+    "escopeta"
+   ],
+   "dinero": 5,
+   "cuerpo": "miliciano"
+  }
+ },
+ "escenas": {
+  "miñon": [
+   "La villa calla",
+   "Las chozas",
+   "La fonda",
+   "La vuelta"
+  ],
+  "bandolero": [
+   "A robar",
+   "El encubridor",
+   "El camino",
+   "La fonda",
+   "Los refuerzos"
+  ],
+  "miliciano": [
+   "A jornal",
+   "La posada",
+   "La ronda",
+   "La fonda",
+   "La gente del rey"
+  ]
+ },
+ "pagos": {
+  "jornal": 6,
+  "aviso": 30,
+  "convida": 3,
+  "calle": [
+   2,
+   6
+  ],
+  "tienda": 14,
+  "casa": 18,
+  "joyas": 20,
+  "paga": 24,
+  "meta": 60,
+  "arriero": 35,
+  "silencio": 8,
+  "recobra": 3,
+  "preso": 8,
+  "soplo": 12,
+  "delata": 15,
+  "multa": 6
+ },
+ "precios": {
+  "_": 1,
+  "vino": 0.5,
+  "pan": 0.5,
+  "chocolate": 4,
+  "aceite": 3,
+  "bacalao": 3,
+  "queso": 2,
+  "cocido": 2
+ },
+ "lineas": {
+  "ob-pregunta": {
+   "texto": "Pregunta a los vecinos por la banda.",
+   "audio": null
+  },
+  "ob-chozas": {
+   "texto": "Ve a las chozas de Carrevenialbo. El caballo te ahorra camino.",
+   "audio": null
+  },
+  "ob-pelea-chozas": {
+   "texto": "Acaba con los que guardan las chozas.",
+   "audio": null
+  },
+  "ob-prende": {
+   "texto": "Ata a uno de los que se han rendido.",
+   "audio": null
+  },
+  "ob-joyas": {
+   "texto": "Busca las joyas robadas entre las chozas.",
+   "audio": null
+  },
+  "ob-amezaga": {
+   "texto": "Habla con Domingo de Amézaga, junto a la lumbre.",
+   "audio": null
+  },
+  "ob-espera": {
+   "texto": "Es tarde. Quédate en la fonda.",
+   "audio": null
+  },
+  "ob-aguanta": {
+   "texto": "Aguanta dentro de la fonda.",
+   "audio": null
+  },
+  "ob-banda": {
+   "texto": "Echa a la banda de la calle.",
+   "audio": null
+  },
+  "ob-losa": {
+   "texto": "Entra en Santa María y despídete de Amézaga.",
+   "audio": null
+  },
+  "ob-roba": {
+   "texto": "Roba en una casa, en una tienda y en la calle. Junta 60 reales.",
+   "audio": null
+  },
+  "ob-infierno": {
+   "texto": "Baja el botín a la bodega del Infierno.",
+   "audio": null
+  },
+  "ob-vende": {
+   "texto": "Vende el botín al que espera abajo.",
+   "audio": null
+  },
+  "ob-junta": {
+   "texto": "Reúnete con la banda frente a la fonda.",
+   "audio": null
+  },
+  "ob-callado": {
+   "texto": "Espera la señal. No tires todavía.",
+   "audio": null
+  },
+  "ob-asalta": {
+   "texto": "Ataca la fonda.",
+   "audio": null
+  },
+  "ob-periquillo": {
+   "texto": "Habla con el Periquillo.",
+   "audio": null
+  },
+  "ob-resiste": {
+   "texto": "Frena a los miñones que vienen por ti.",
+   "audio": null
+  },
+  "ob-huye": {
+   "texto": "Escapa por la salida de Toro con el botín.",
+   "audio": null
+  },
+  "ob-siega": {
+   "texto": "Ve al tajo y siega con la cuadrilla.",
+   "audio": null
+  },
+  "ob-jornal": {
+   "texto": "Cobra el jornal al capataz.",
+   "audio": null
+  },
+  "ob-posada": {
+   "texto": "Busca en la posada al hombre de la faja roja.",
+   "audio": null
+  },
+  "ob-mira": {
+   "texto": "Mira quién hay en la fonda, sin entrar.",
+   "audio": null
+  },
+  "ob-vuelve": {
+   "texto": "Vuelve a la posada y cuéntalo.",
+   "audio": null
+  },
+  "ob-junta-m": {
+   "texto": "Reúnete con los milicianos frente a la fonda.",
+   "audio": null
+  },
+  "ob-gochicoa": {
+   "texto": "Habla con Gochicoa, el jefe de los miñones.",
+   "audio": null
+  },
+  "ob-huye-m": {
+   "texto": "Huye por la salida de Salamanca.",
+   "audio": null
+  },
+  "ob-delata": {
+   "texto": "Guía a los miñones contra la banda.",
+   "audio": null
+  },
+  "ob-fin": {
+   "texto": "Se acabó la historia. Puedes seguir por la villa.",
+   "audio": null
+  },
+  "yo-sabes": {
+   "texto": "¿Qué sabes de la banda?",
+   "audio": null
+  },
+  "yo-bolsa": {
+   "texto": "¡La bolsa o la vida!",
+   "audio": null
+  },
+  "yo-trabajo": {
+   "texto": "¿Hay trabajo?",
+   "audio": null
+  },
+  "yo-adios": {
+   "texto": "Queda con Dios.",
+   "audio": null
+  },
+  "yo-familia": {
+   "texto": "¿Tienes familia, Domingo?",
+   "audio": null
+  },
+  "yo-guardia": {
+   "texto": "Duerme tú. Yo haré la guardia.",
+   "audio": null
+  },
+  "yo-vende": {
+   "texto": "Mira lo que traigo.",
+   "audio": null
+  },
+  "yo-resisto": {
+   "texto": "Me quedo a plantarles cara.",
+   "audio": null
+  },
+  "yo-huyo": {
+   "texto": "Me voy con lo mío.",
+   "audio": null
+  },
+  "yo-convido": {
+   "texto": "Te convido a un vaso. (3 reales)",
+   "audio": null
+  },
+  "yo-callo": {
+   "texto": "Yo no he visto nada.",
+   "audio": null
+  },
+  "yo-ofrezco": {
+   "texto": "Sé oír, y sé callar. ¿Cuánto vale eso?",
+   "audio": null
+  },
+  "yo-denuncio": {
+   "texto": "Debería dar parte de ti.",
+   "audio": null
+  },
+  "yo-cuento": {
+   "texto": "Son miñones. Van armados y duermen en la fonda.",
+   "audio": null
+  },
+  "yo-cobro": {
+   "texto": "Vengo por el jornal.",
+   "audio": null
+  },
+  "yo-corro": {
+   "texto": "Echar a correr.",
+   "audio": null
+  },
+  "yo-nosé": {
+   "texto": "No sé nada de esa noche.",
+   "audio": null
+  },
+  "yo-delato": {
+   "texto": "Os llevo hasta ellos.",
+   "audio": null
+  },
+  "yo-lista": {
+   "texto": "Estoy listo.",
+   "audio": null
+  },
+  "miedo-saludo-1": {
+   "texto": "Habla bajo.",
+   "audio": null
+  },
+  "miedo-saludo-2": {
+   "texto": "¿Qué quieres? Tengo prisa.",
+   "audio": null
+  },
+  "miedo-saludo-3": {
+   "texto": "No me pares aquí, que miran.",
+   "audio": null
+  },
+  "miedo-saludo-4": {
+   "texto": "Buenas. Y sigue tu camino.",
+   "audio": null
+  },
+  "miedo-saludo-5": {
+   "texto": "Cierra pronto, que anochece.",
+   "audio": null
+  },
+  "miedo-saludo-6": {
+   "texto": "Yo no me meto en nada.",
+   "audio": null
+  },
+  "miedo-minon-1": {
+   "texto": "Vienes de lejos, por lo que veo.",
+   "audio": null
+  },
+  "miedo-minon-2": {
+   "texto": "Otro con fusil. Lo que faltaba.",
+   "audio": null
+  },
+  "miedo-minon-3": {
+   "texto": "¿Eres de los vascos? Habla bajo.",
+   "audio": null
+  },
+  "miedo-nada-1": {
+   "texto": "No sé nada. Y si supiera, tampoco.",
+   "audio": null
+  },
+  "miedo-nada-2": {
+   "texto": "Pregunta en otra puerta.",
+   "audio": null
+  },
+  "miedo-nada-3": {
+   "texto": "Tengo hijos. No me hagas hablar.",
+   "audio": null
+  },
+  "miedo-nada-4": {
+   "texto": "Se han llevado hasta el trigo. No digo más.",
+   "audio": null
+  },
+  "miedo-nada-5": {
+   "texto": "Aquí el que habla amanece sin mulas.",
+   "audio": null
+  },
+  "miedo-pista-1": {
+   "texto": "Son una treintena. Los manda el Periquillo.",
+   "audio": null
+  },
+  "miedo-pista-2": {
+   "texto": "No te fíes de los milicianos.",
+   "audio": null
+  },
+  "miedo-pista-3": {
+   "texto": "De noche se ve lumbre en las chozas de Carrevenialbo.",
+   "audio": null
+  },
+  "miedo-pista-4": {
+   "texto": "El Chafandín anda con él. Ten cuidado.",
+   "audio": null
+  },
+  "miedo-crio": {
+   "texto": "Mi madre dice que no hable contigo.",
+   "audio": null
+  },
+  "robo-da-1": {
+   "texto": "¡Toma, toma! No me hagas nada.",
+   "audio": null
+  },
+  "robo-da-2": {
+   "texto": "Es lo que tengo. ¡Déjame!",
+   "audio": null
+  },
+  "robo-da-3": {
+   "texto": "Dios te lo tenga en cuenta.",
+   "audio": null
+  },
+  "robo-da-4": {
+   "texto": "Llévatelo y vete.",
+   "audio": null
+  },
+  "robo-ya": {
+   "texto": "Ya me lo has quitado todo.",
+   "audio": null
+  },
+  "robo-tienda": {
+   "texto": "La caja del día. No hay más.",
+   "audio": null
+  },
+  "robo-casa": {
+   "texto": "Lo del arca, no. ¡Ay, Señor!",
+   "audio": null
+  },
+  "robo-grita": {
+   "texto": "¡Ladrones! ¡A mí la justicia!",
+   "audio": null
+  },
+  "trabajo-no": {
+   "texto": "En el tajo dan jornal. Pregunta allí.",
+   "audio": null
+  },
+  "minon-1-a-1": {
+   "texto": "Junio de 1800. Las bandas roban a sus anchas entre Zamora y Salamanca.",
+   "audio": null
+  },
+  "minon-1-a-2": {
+   "texto": "La Chancillería de Valladolid ha pedido gente de fiar.",
+   "audio": null
+  },
+  "minon-1-a-3": {
+   "texto": "Han venido ocho miñones de Álava y cuatro hombres de Valladolid.",
+   "audio": null
+  },
+  "minon-1-a-4": {
+   "texto": "Tú eres uno de los alaveses. Aquí nadie quiere hablar.",
+   "audio": null
+  },
+  "minon-1-b": {
+   "texto": "La gente calla, pero ya sabes algo: hay lumbre en las chozas.",
+   "audio": null
+  },
+  "minon-2-a": {
+   "texto": "Tus compañeros esperan junto a las chozas.",
+   "audio": null
+  },
+  "minon-2-b-1": {
+   "texto": "Has prendido a uno y recuperado parte de las joyas.",
+   "audio": null
+  },
+  "minon-2-b-2": {
+   "texto": "Lleváis al preso a la villa y os alojáis en la fonda.",
+   "audio": null
+  },
+  "minon-2-b-3": {
+   "texto": "En Valladolid os avisaron: de la milicia de aquí, no os fiéis.",
+   "audio": null
+  },
+  "goch-chozas": {
+   "texto": "Despacio. Están ahí dentro.",
+   "audio": null
+  },
+  "preso": {
+   "texto": "No tires. Yo solo guardaba esto.",
+   "audio": null
+  },
+  "minon-3-a": {
+   "texto": "La fonda, esa misma noche.",
+   "audio": null
+  },
+  "amez-saludo": {
+   "texto": "Buen golpe el de hoy. Siéntate.",
+   "audio": null
+  },
+  "amez-familia": {
+   "texto": "Mujer y tres hijos, en Vitoria. A ver si acabamos pronto.",
+   "audio": null
+  },
+  "amez-guardia": {
+   "texto": "Déjame antes mirar la calle. He oído algo.",
+   "audio": null
+  },
+  "goch-noche": {
+   "texto": "Atrancad la puerta. No me gusta tanto silencio.",
+   "audio": null
+  },
+  "ruido": {
+   "texto": "Se oyen pasos en la calle.",
+   "audio": null
+  },
+  "amez-ventana": {
+   "texto": "Hay gente ahí fuera…",
+   "audio": null
+  },
+  "goch-cae": {
+   "texto": "¡Domingo! ¡A las armas!",
+   "audio": null
+  },
+  "minon-3-b-1": {
+   "texto": "Domingo de Amézaga muere a los dos días, en el hospital.",
+   "audio": null
+  },
+  "minon-3-b-2": {
+   "texto": "A los demás os apalean, os ponen grilletes y os llevan a Zamora.",
+   "audio": null
+  },
+  "minon-3-b-3": {
+   "texto": "Los milicianos dicen que os tomaron por ladrones.",
+   "audio": null
+  },
+  "minon-3-b-4": {
+   "texto": "Pagáis a un carcelero para sacar una carta. Llega al rey.",
+   "audio": null
+  },
+  "minon-3-b-5": {
+   "texto": "El rey manda soltaros. Podéis volver a casa.",
+   "audio": null
+  },
+  "minon-3-b-6": {
+   "texto": "Decís que no. Os dan caballos, y llega más gente de Álava.",
+   "audio": null
+  },
+  "minon-5-a": {
+   "texto": "Volvéis a Fuentesaúco. La banda sigue en la villa.",
+   "audio": null
+  },
+  "goch-vuelta": {
+   "texto": "Esta vez somos más. Calle por calle.",
+   "audio": null
+  },
+  "peri-huye": {
+   "texto": "¡Al monte! ¡Sálvese quien pueda!",
+   "audio": null
+  },
+  "minon-5-b": {
+   "texto": "La banda se deshace. El Periquillo y el Chafandín han escapado.",
+   "audio": null
+  },
+  "losa": {
+   "texto": "Once curas y todo el pueblo lo acompañaron hasta aquí.",
+   "audio": null
+  },
+  "minon-fin-1": {
+   "texto": "Cobras la paga, que es corta, y vuelves a Álava.",
+   "audio": null
+  },
+  "minon-fin-2": {
+   "texto": "A Domingo lo dejáis en Santa María, bajo la losa número doce.",
+   "audio": null
+  },
+  "banda-1-a-1": {
+   "texto": "Junio de 1800. Andas con la banda del Periquillo.",
+   "audio": null
+  },
+  "banda-1-a-2": {
+   "texto": "Sois una treintena. La villa os teme y calla.",
+   "audio": null
+  },
+  "banda-1-a-3": {
+   "texto": "Hoy toca traer algo. Hay una ronda de miñones: que no te vean.",
+   "audio": null
+  },
+  "banda-1-b": {
+   "texto": "Ya llevas bastante. Hay quien lo compra sin preguntar.",
+   "audio": null
+  },
+  "banda-2-a": {
+   "texto": "El que compra espera en el Infierno, bajo tierra.",
+   "audio": null
+  },
+  "encub-saludo": {
+   "texto": "Baja la voz. ¿Qué traes?",
+   "audio": null
+  },
+  "encub-paga": {
+   "texto": "Te doy la mitad de lo que vale. Es lo que hay.",
+   "audio": null
+  },
+  "encub-aviso": {
+   "texto": "Han cogido a uno de los vuestros. Los miñones duermen en la fonda.",
+   "audio": null
+  },
+  "banda-2-b": {
+   "texto": "El Periquillo quiere escarmentarlos. Será esta noche.",
+   "audio": null
+  },
+  "banda-3-a": {
+   "texto": "La calle, frente a la fonda. Es de noche.",
+   "audio": null
+  },
+  "peri-senal": {
+   "texto": "Quietos hasta que yo diga.",
+   "audio": null
+  },
+  "chaf-luz": {
+   "texto": "Hay uno en la ventana.",
+   "audio": null
+  },
+  "grito-fuego": {
+   "texto": "¡Fuego! ¡Fuego!",
+   "audio": null
+  },
+  "banda-3-b-1": {
+   "texto": "Nadie sabrá decir quién tiró primero.",
+   "audio": null
+  },
+  "banda-3-b-2": {
+   "texto": "El miñón de la ventana muere a los dos días.",
+   "audio": null
+  },
+  "banda-3-b-3": {
+   "texto": "A los demás los apalean y se los llevan presos a Zamora.",
+   "audio": null
+  },
+  "banda-3-b-4": {
+   "texto": "Pero una carta suya llega al rey. Los sueltan, y vuelven con refuerzos.",
+   "audio": null
+  },
+  "peri-saludo": {
+   "texto": "Vienen con caballos y más gente. Yo no me quedo. ¿Y tú?",
+   "audio": null
+  },
+  "banda-4-a": {
+   "texto": "Las semanas buenas se acaban.",
+   "audio": null
+  },
+  "banda-fin-resiste-1": {
+   "texto": "Los has frenado, pero la banda ya no existe.",
+   "audio": null
+  },
+  "banda-fin-resiste-2": {
+   "texto": "Te escondes unos meses. Nadie vuelve a llamarte.",
+   "audio": null
+  },
+  "banda-fin-huye-1": {
+   "texto": "Pasas a tierra de Toro con el botín.",
+   "audio": null
+  },
+  "banda-fin-huye-2": {
+   "texto": "Muchos de los tuyos acabarán peor.",
+   "audio": null
+  },
+  "mili-1-a-1": {
+   "texto": "Junio de 1800. Eres miliciano, y con eso no se come.",
+   "audio": null
+  },
+  "mili-1-a-2": {
+   "texto": "Por la mañana siegas a jornal. Por la tarde guardas la villa.",
+   "audio": null
+  },
+  "capataz": {
+   "texto": "Lo tuyo es esa punta. Cinco gavillas.",
+   "audio": null
+  },
+  "capataz-falta": {
+   "texto": "Aún no has acabado.",
+   "audio": null
+  },
+  "capataz-paga": {
+   "texto": "Seis reales. Mañana, a la misma hora.",
+   "audio": null
+  },
+  "siega-dice-1": {
+   "texto": "Corta bajo, que la paja también vale.",
+   "audio": null
+  },
+  "siega-dice-2": {
+   "texto": "A mi cuñado le quitaron la mula anoche.",
+   "audio": null
+  },
+  "siega-dice-3": {
+   "texto": "Aquí no se puede hablar de eso.",
+   "audio": null
+  },
+  "mili-1-b": {
+   "texto": "En la posada hay un hombre que paga sin mirar. Todos saben de qué vive.",
+   "audio": null
+  },
+  "hombre-saludo": {
+   "texto": "¿Tú no eres de la milicia?",
+   "audio": null
+  },
+  "hombre-vaso": {
+   "texto": "Se agradece. Mal oficio, el tuyo, y mal pagado.",
+   "audio": null
+  },
+  "hombre-calla": {
+   "texto": "Eso me gusta oírlo.",
+   "audio": null
+  },
+  "hombre-trato": {
+   "texto": "Vale treinta reales. Mira quién duerme en la fonda, y me lo dices.",
+   "audio": null
+  },
+  "hombre-mal": {
+   "texto": "Pues ve. A ver quién te cree.",
+   "audio": null
+  },
+  "hombre-espera": {
+   "texto": "¿Has ido ya a la fonda?",
+   "audio": null
+  },
+  "hombre-paga": {
+   "texto": "Miñones. Bien. Toma lo tuyo. Esta noche hará falta tu escopeta.",
+   "audio": null
+  },
+  "fonda-vista": {
+   "texto": "Son forasteros, con fusiles y sombrero de copa.",
+   "audio": null
+  },
+  "hombre-frio": {
+   "texto": "Aún no te conozco bastante.",
+   "audio": null
+  },
+  "mili-3-a-1": {
+   "texto": "Os han dicho que en la fonda hay ladrones.",
+   "audio": null
+  },
+  "mili-3-a-2": {
+   "texto": "Unos lo creen. Tú sabes que no es verdad.",
+   "audio": null
+  },
+  "cabo-senal": {
+   "texto": "Quietos. Cuando salga uno, se le da el alto.",
+   "audio": null
+  },
+  "cabo-luz": {
+   "texto": "Hay uno en la ventana.",
+   "audio": null
+  },
+  "mili-3-b-1": {
+   "texto": "Nadie dio el alto. Nadie sabrá decir quién tiró.",
+   "audio": null
+  },
+  "mili-3-b-2": {
+   "texto": "El miñón de la ventana muere a los dos días.",
+   "audio": null
+  },
+  "mili-3-b-3": {
+   "texto": "Lleváis a los demás a Zamora, a golpes y con grilletes.",
+   "audio": null
+  },
+  "mili-3-b-4": {
+   "texto": "Una carta suya llega al rey. Los sueltan, y vuelven con refuerzos.",
+   "audio": null
+  },
+  "mili-4-a-1": {
+   "texto": "Vuelven los miñones, con gente del rey.",
+   "audio": null
+  },
+  "mili-4-a-2": {
+   "texto": "Buscan a los que estuvieron aquella noche.",
+   "audio": null
+  },
+  "goch-pregunta": {
+   "texto": "Tú estabas en la calle aquella noche. Habla.",
+   "audio": null
+  },
+  "goch-nose": {
+   "texto": "Eso dicen todos. Vete, pero te tengo visto.",
+   "audio": null
+  },
+  "goch-delata": {
+   "texto": "Entonces ve delante. Y no nos vendas otra vez.",
+   "audio": null
+  },
+  "mili-fin-callo-1": {
+   "texto": "Nadie te acusa. Tampoco nadie te saluda.",
+   "audio": null
+  },
+  "mili-fin-callo-2": {
+   "texto": "Los treinta reales te duran un mes.",
+   "audio": null
+  },
+  "mili-fin-huyo-1": {
+   "texto": "Te pierdes camino de Salamanca.",
+   "audio": null
+  },
+  "mili-fin-huyo-2": {
+   "texto": "No vuelves a la villa.",
+   "audio": null
+  },
+  "mili-fin-delato-1": {
+   "texto": "La banda se deshace. Sus jefes escapan.",
+   "audio": null
+  },
+  "mili-fin-delato-2": {
+   "texto": "Has salvado el cuello. En la villa saben cómo.",
+   "audio": null
+  },
+  "caes-1": {
+   "texto": "Caes herido. Te recogen y te curan como pueden.",
+   "audio": null
+  },
+  "caes-2": {
+   "texto": "Despiertas en un jergón del hospital, con una venda.",
+   "audio": null
+  },
+  "no-niño": {
+   "texto": "Hay niños cerca. Bajas el arma.",
+   "audio": null
+  },
+  "no-gente": {
+   "texto": "Hay un vecino delante. Bajas el arma.",
+   "audio": null
+  },
+  "no-amigo": {
+   "texto": "Es de los tuyos.",
+   "audio": null
+  },
+  "no-todavia": {
+   "texto": "Todavía no.",
+   "audio": null
+  },
+  "no-rendido": {
+   "texto": "Se ha rendido.",
+   "audio": null
+  },
+  "visto": {
+   "texto": "¡Te ha visto la ronda!",
+   "audio": null
+  },
+  "sin-dinero": {
+   "texto": "No te llega.",
+   "audio": null
+  },
+  "nota-1": {
+   "texto": "Esto pasó de verdad. En junio de 1800 vinieron ocho miñones alaveses y cuatro hombres de Valladolid.",
+   "audio": null
+  },
+  "nota-2": {
+   "texto": "Prendieron a uno de la banda y recuperaron joyas. Se alojaron en una fonda de la villa.",
+   "audio": null
+  },
+  "nota-3": {
+   "texto": "Allí mataron a Domingo de Amézaga de un tiro, al asomarse a una ventana. Murió a los dos días.",
+   "audio": null
+  },
+  "nota-4": {
+   "texto": "No se sabe quién disparó. Unas noticias culpan a la banda. Otras, a unos veinte milicianos.",
+   "audio": null
+  },
+  "nota-5": {
+   "texto": "Está enterrado en Santa María, bajo la losa número doce.",
+   "audio": null
+  },
+  "nota-6": {
+   "texto": "El Chafandín murió en noviembre de ese año. En 1802 ejecutaron en Salamanca a dieciséis de la banda.",
+   "audio": null
+  },
+  "nota-7": {
+   "texto": "Tu personaje, los diálogos, los escondites y la fonda que has visto son inventados.",
+   "audio": null
+  },
+  "nota-8": {
+   "texto": "Fuentes: la investigación de Jorge Cabanellas y la asociación La Reguera, contadas por la prensa en 2024.",
+   "audio": null
+  },
+  "ob-camino": {
+   "texto": "Ve al camino de Toro con los tuyos.",
+   "audio": null
+  },
+  "ob-arriero": {
+   "texto": "Dale el alto al arriero.",
+   "audio": null
+  },
+  "ob-monte": {
+   "texto": "Vienen los miñones. Escapa a las chozas.",
+   "audio": null
+  },
+  "ob-ronda": {
+   "texto": "Haz la ronda con el cabo.",
+   "audio": null
+  },
+  "ob-cabo": {
+   "texto": "Habla con el cabo.",
+   "audio": null
+  },
+  "yo-tomo": {
+   "texto": "Yo no he visto nada. (8 reales)",
+   "audio": null
+  },
+  "yo-alto": {
+   "texto": "Voy a darles el alto.",
+   "audio": null
+  },
+  "banda-c-a": {
+   "texto": "El Periquillo tiene un soplo: un arriero vuelve de Toro con la bolsa llena.",
+   "audio": null
+  },
+  "banda-c-b": {
+   "texto": "Los pierdes entre las chozas. De noche hay otra cita, en la fonda.",
+   "audio": null
+  },
+  "peri-camino": {
+   "texto": "Ahí viene. Va solo.",
+   "audio": null
+  },
+  "arriero-da": {
+   "texto": "¡No tires! Es de la venta de las mulas.",
+   "audio": null
+  },
+  "arriero-aviso": {
+   "texto": "Un pastor lo ha visto todo y corre a avisar. ¡Los miñones!",
+   "audio": null
+  },
+  "mili-r-a": {
+   "texto": "Esa noche te toca ronda con el cabo, antes de lo de la fonda.",
+   "audio": null
+  },
+  "mili-r-b": {
+   "texto": "Acaba la ronda. El cabo reúne a los demás en la calle de la fonda.",
+   "audio": null
+  },
+  "cabo-anda": {
+   "texto": "Tú delante. Y sin prisa.",
+   "audio": null
+  },
+  "cabo-ve": {
+   "texto": "Quieto. Ahí hay dos con un saco.",
+   "audio": null
+  },
+  "cabo-calla": {
+   "texto": "Son de los que pagan. Ocho reales por mirar a otro lado.",
+   "audio": null
+  },
+  "cabo-bien": {
+   "texto": "Así me gusta. Sigamos.",
+   "audio": null
+  },
+  "cabo-mal": {
+   "texto": "Allá tú. Luego no me vengas con quejas.",
+   "audio": null
+  },
+  "ronda-nada": {
+   "texto": "Todo cerrado. Nadie abre a estas horas.",
+   "audio": null
+  },
+  "ronda-fonda": {
+   "texto": "Hay luz en la fonda. Los forasteros no duermen.",
+   "audio": null
+  },
+  "ronda-huyen": {
+   "texto": "Sueltan el saco y echan a correr.",
+   "audio": null
+  },
+  "li-miñon": {
+   "texto": "Junio de 1800. Eres miñón y vas por libre: acude a los robos y prende a quien puedas.",
+   "audio": null
+  },
+  "li-bandolero": {
+   "texto": "Junio de 1800. Eres bandolero y vas por libre. Si te ven delinquir, irán a por ti.",
+   "audio": null
+  },
+  "li-miliciano": {
+   "texto": "Junio de 1800. Eres miliciano y vas por libre. Trabaja, cobra de unos o de otros, o roba.",
+   "audio": null
+  },
+  "li-calma-miñon": {
+   "texto": "Recorre la villa. Si hay un robo, acude.",
+   "audio": null
+  },
+  "li-calma": {
+   "texto": "Nadie te busca.",
+   "audio": null
+  },
+  "li-1": {
+   "texto": "Te dan el alto. Párate, o piérdelos de vista.",
+   "audio": null
+  },
+  "li-2": {
+   "texto": "Te buscan armados. Piérdelos de vista.",
+   "audio": null
+  },
+  "li-3": {
+   "texto": "Hay sangre: te buscan todos. Piérdelos de vista.",
+   "audio": null
+  },
+  "li-asalto": {
+   "texto": "Están robando. Prende a los que puedas.",
+   "audio": null
+  },
+  "li-soplo": {
+   "texto": "Asalta al arriero del soplo.",
+   "audio": null
+  },
+  "li-mira": {
+   "texto": "Mira por dónde anda la ronda y vuelve a la posada.",
+   "audio": null
+  },
+  "li-mira-ya": {
+   "texto": "Vuelve a la posada y cuéntalo.",
+   "audio": null
+  },
+  "li-alto": {
+   "texto": "¡Alto a la justicia!",
+   "audio": null
+  },
+  "li-corre": {
+   "texto": "¡Que se escapa! ¡Fuego!",
+   "audio": null
+  },
+  "li-perdido": {
+   "texto": "Te han perdido el rastro.",
+   "audio": null
+  },
+  "li-denuncia": {
+   "texto": "Te han denunciado.",
+   "audio": null
+  },
+  "li-ladrones": {
+   "texto": "¡Ladrones! ¡A ellos!",
+   "audio": null
+  },
+  "li-huyen": {
+   "texto": "Los ladrones se han escapado.",
+   "audio": null
+  },
+  "li-preso-1": {
+   "texto": "Te llevan a la cárcel de la villa. Te quitan el botín y pagas una multa.",
+   "audio": null
+  },
+  "li-preso-2": {
+   "texto": "Al día siguiente te sueltan. Aquí todos te conocen ya.",
+   "audio": null
+  },
+  "li-caes-1": {
+   "texto": "Caes herido. Alguien te arrastra hasta el hospital.",
+   "audio": null
+  },
+  "li-caes-2": {
+   "texto": "Al día siguiente te levantas, sin botín y con media bolsa.",
+   "audio": null
+  },
+  "li-falta": {
+   "texto": "¿Un miñón robando? A la próxima te prendo yo.",
+   "audio": null
+  },
+  "li-echan": {
+   "texto": "Ya no eres de los nuestros. ¡Prendedlo!",
+   "audio": null
+  },
+  "li-jefe": {
+   "texto": "Anda con ojo. ¿Qué quieres?",
+   "audio": null
+  },
+  "li-goch": {
+   "texto": "Sin novedad. Si oyes gritos, acude.",
+   "audio": null
+  },
+  "li-goch-m": {
+   "texto": "¿Tú eres de la milicia? Di lo que sepas.",
+   "audio": null
+  },
+  "li-peri-soplo": {
+   "texto": "Un arriero viene por el camino de Toro. Es tuyo.",
+   "audio": null
+  },
+  "li-peri-ya": {
+   "texto": "Hoy no hay más soplos. Vuelve mañana.",
+   "audio": null
+  },
+  "li-peri-van": {
+   "texto": "Que vayan contigo. Tráelos enteros.",
+   "audio": null
+  },
+  "li-peri-nadie": {
+   "texto": "No me queda nadie que darte.",
+   "audio": null
+  },
+  "li-goch-paga": {
+   "texto": "Eso vale quince reales. Vamos a por ellos.",
+   "audio": null
+  },
+  "li-goch-ya": {
+   "texto": "Ya me lo has dicho. Déjanos trabajar.",
+   "audio": null
+  },
+  "li-hombre": {
+   "texto": "Doce reales si me dices por dónde anda la ronda.",
+   "audio": null
+  },
+  "li-hombre-ya": {
+   "texto": "Bien. Vuelve más tarde.",
+   "audio": null
+  },
+  "li-hombre-no": {
+   "texto": "Me han dicho que hablas con los miñones. Fuera.",
+   "audio": null
+  },
+  "li-arriero": {
+   "texto": "¡No tires! Llévate la bolsa.",
+   "audio": null
+  },
+  "yo-soplo": {
+   "texto": "¿Sabes de algún golpe?",
+   "audio": null
+  },
+  "yo-gente": {
+   "texto": "Necesito gente.",
+   "audio": null
+  },
+  "yo-ronda": {
+   "texto": "Sé por dónde andan.",
+   "audio": null
+  },
+  "yo-voy": {
+   "texto": "Voy a mirar.",
+   "audio": null
+  },
+  "yo-chivo": {
+   "texto": "La banda para junto a la bodega del Infierno.",
+   "audio": null
+  }
+ }
+}

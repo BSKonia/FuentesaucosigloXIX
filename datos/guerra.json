@@ -1,0 +1,403 @@
+{
+ "nota": "Encuentros con soldados y tratos de animales. Todo INV salvo el hecho de que se pedía papel y se embargaban mulas y carros (A-21 a A-27, O-16). Precios en reales, INV. 'jornaleros': quién da trabajo por un día. Las líneas llevan identificador y hueco para la voz.",
+ "precios": {
+  "1808-mayo": {
+   "mula": 320,
+   "burro": 90,
+   "caballo": 280,
+   "carro": 120,
+   "rueda": 18,
+   "jornal": 5
+  },
+  "1812-junio": {
+   "mula": 380,
+   "burro": 120,
+   "caballo": 420,
+   "carro": 90,
+   "rueda": 24,
+   "jornal": 8
+  },
+  "1812-julio": {
+   "mula": 360,
+   "burro": 110,
+   "caballo": 380,
+   "carro": 90,
+   "rueda": 24,
+   "jornal": 10
+  }
+ },
+ "jornaleros": [
+  "leandro",
+  "baltasar",
+  "gregorio",
+  "zacarias",
+  "marcos"
+ ],
+ "ganaderos": {},
+ "lineas": {
+  "yo-papel": {
+   "texto": "Aquí está el papel, señor.",
+   "audio": null
+  },
+  "yo-no-entiendo": {
+   "texto": "No le entiendo.",
+   "audio": null
+  },
+  "yo-ofrece-vino": {
+   "texto": "¿Un trago? Hace calor.",
+   "audio": null
+  },
+  "yo-ofrece-pan": {
+   "texto": "Tome, un pan.",
+   "audio": null
+  },
+  "yo-huye": {
+   "texto": "(Arrear y salir de aquí)",
+   "audio": null
+  },
+  "yo-obedece": {
+   "texto": "(Apartarte y dejar que miren)",
+   "audio": null
+  },
+  "yo-dinero": {
+   "texto": "(Ponerle diez reales en la mano)",
+   "audio": null
+  },
+  "yo-dinero-mucho": {
+   "texto": "(Darle veinticinco reales)",
+   "audio": null
+  },
+  "yo-protesta": {
+   "texto": "Vivo de este carro.",
+   "audio": null
+  },
+  "yo-recibo": {
+   "texto": "Deme un recibo, al menos.",
+   "audio": null
+  },
+  "yo-bagaje": {
+   "texto": "Voy yo con el carro. Y luego me vuelvo.",
+   "audio": null
+  },
+  "yo-suplica": {
+   "texto": "Por Dios, que no tengo otra cosa.",
+   "audio": null
+  },
+  "yo-reclama": {
+   "texto": "Tengo un recibo.",
+   "audio": null
+  },
+  "yo-trabaja": {
+   "texto": "Trabajo el día por lo mío.",
+   "audio": null
+  },
+  "yo-paga": {
+   "texto": "(Dejar cuarenta reales sobre la mesa)",
+   "audio": null
+  },
+  "yo-deja": {
+   "texto": "Nada. Ya me voy.",
+   "audio": null
+  },
+  "yo-otra": {
+   "texto": "Otra cosa.",
+   "audio": null
+  },
+  "yo-g:animales": {
+   "texto": "Quería hablar de animales.",
+   "audio": null
+  },
+  "yo-g:presta": {
+   "texto": "¿Me lo dejas hasta mañana?",
+   "audio": null
+  },
+  "yo-g:compra": {
+   "texto": "Te lo compro.",
+   "audio": null
+  },
+  "yo-g:fia": {
+   "texto": "¿Me lo fías? Te voy pagando.",
+   "audio": null
+  },
+  "yo-g:carro": {
+   "texto": "Me hace falta un carro.",
+   "audio": null
+  },
+  "yo-g:jornal": {
+   "texto": "¿Hay jornal para hoy?",
+   "audio": null
+  },
+  "yo-g:intercede": {
+   "texto": "Me lo han quitado todo. ¿Puede hablar por mí?",
+   "audio": null
+  },
+  "fr-papel": {
+   "texto": "Papiers. El papel. ¿Dónde vas?",
+   "audio": null
+  },
+  "fr-papel2": {
+   "texto": "Descends. Baja. El papel, vite.",
+   "audio": null
+  },
+  "fr-mira": {
+   "texto": "Un carro. Una mula. ¿Qué llevas ahí?",
+   "audio": null
+  },
+  "fr-huele": {
+   "texto": "Ah. Esto se come.",
+   "audio": null
+  },
+  "fr-vino": {
+   "texto": "Merci. En mi casa también hay viñas.",
+   "audio": null
+  },
+  "fr-pan": {
+   "texto": "Pan. Hace tres días que no veo pan.",
+   "audio": null
+  },
+  "fr-ofendido": {
+   "texto": "¿Qué es esto? ¿Me compras?",
+   "audio": null
+  },
+  "fr-calla": {
+   "texto": "Silence.",
+   "audio": null
+  },
+  "fr-orden": {
+   "texto": "Yo también tengo un oficio. Este no lo escogí.",
+   "audio": null
+  },
+  "fr-pasa": {
+   "texto": "Allez. Pasa.",
+   "audio": null
+  },
+  "fr-requisa-carro": {
+   "texto": "La mula y el carro se quedan. Orden del general.",
+   "audio": null
+  },
+  "fr-requisa-mula": {
+   "texto": "La mula se queda. Hay que mover los cañones.",
+   "audio": null
+  },
+  "fr-requisa-caballo": {
+   "texto": "El caballo. El capitán va a pie.",
+   "audio": null
+  },
+  "fr-ablanda": {
+   "texto": "Bon. Una cosa sola. Y no me mires así.",
+   "audio": null
+  },
+  "fr-recibo": {
+   "texto": "Toma. Un papel por otro papel.",
+   "audio": null
+  },
+  "fr-sin-recibo": {
+   "texto": "¿Recibo? Pídeselo a Marmont.",
+   "audio": null
+  },
+  "fr-bagaje": {
+   "texto": "¿Vienes tú? Mejor. Yo no entiendo de mulas.",
+   "audio": null
+  },
+  "in-papel": {
+   "texto": "Papers. ¿Papel, señor?",
+   "audio": null
+  },
+  "in-mira": {
+   "texto": "What’s in the cart? ¿Qué hay?",
+   "audio": null
+  },
+  "in-huele": {
+   "texto": "Food. Good. Se paga, se paga.",
+   "audio": null
+  },
+  "in-vino": {
+   "texto": "God bless you. ¡Viva España!",
+   "audio": null
+  },
+  "in-pan": {
+   "texto": "Bread! Thank you.",
+   "audio": null
+  },
+  "in-ofendido": {
+   "texto": "No, no. No money.",
+   "audio": null
+  },
+  "in-calla": {
+   "texto": "Quiet, please.",
+   "audio": null
+  },
+  "in-orden": {
+   "texto": "Sorry, amigo. Orders.",
+   "audio": null
+  },
+  "in-pasa": {
+   "texto": "Go on. Vaya usted.",
+   "audio": null
+  },
+  "in-requisa-carro": {
+   "texto": "Mula y carro. Para los heridos. Se paga.",
+   "audio": null
+  },
+  "in-requisa-mula": {
+   "texto": "The mule. La mula. Vale para cobrar.",
+   "audio": null
+  },
+  "in-requisa-caballo": {
+   "texto": "Buen caballo. The army needs him.",
+   "audio": null
+  },
+  "in-ablanda": {
+   "texto": "All right. Only one.",
+   "audio": null
+  },
+  "in-recibo": {
+   "texto": "Here. Un vale. En Salamanca, dinero.",
+   "audio": null
+  },
+  "in-bagaje": {
+   "texto": "You come too? Good man.",
+   "audio": null
+  },
+  "pt-papel": {
+   "texto": "O papel, faz favor. ¿De onde vens?",
+   "audio": null
+  },
+  "pt-pasa": {
+   "texto": "Vai com Deus.",
+   "audio": null
+  },
+  "pt-pan": {
+   "texto": "Pão! Obrigado, homem.",
+   "audio": null
+  },
+  "pt-vino": {
+   "texto": "Este é bom. Como o da minha terra.",
+   "audio": null
+  },
+  "pt-mira": {
+   "texto": "¿Que levas aí? Mostra.",
+   "audio": null
+  },
+  "of-que": {
+   "texto": "Diga. Tengo poco tiempo y menos mulas.",
+   "audio": null
+  },
+  "of-nada": {
+   "texto": "Aquí no hay nada suyo. Circule.",
+   "audio": null
+  },
+  "of-si": {
+   "texto": "Es mi firma, sí. Llévesela antes de que cambie de idea.",
+   "audio": null
+  },
+  "of-manana": {
+   "texto": "Mañana. Siempre mañana, como dicen ustedes.",
+   "audio": null
+  },
+  "of-cuarenta": {
+   "texto": "No he visto nada. Usted tampoco.",
+   "audio": null
+  },
+  "ve-animales": {
+   "texto": "¿Qué le hace falta?",
+   "audio": null
+  },
+  "ve-presta": {
+   "texto": "Hasta mañana a la noche. Y con el pienso dado.",
+   "audio": null
+  },
+  "ve-no-presta": {
+   "texto": "Hoy no. Bastante me falta ya.",
+   "audio": null
+  },
+  "ve-caro": {
+   "texto": "Con eso no llegas. Vuelve cuando puedas.",
+   "audio": null
+  },
+  "ve-trato": {
+   "texto": "Trato hecho. Trátala bien, que me ha dado de comer.",
+   "audio": null
+  },
+  "ve-fia": {
+   "texto": "Me fío de ti. Que no me arrepienta.",
+   "audio": null
+  },
+  "ve-a-cuenta": {
+   "texto": "Bien. Lo demás, cuando puedas.",
+   "audio": null
+  },
+  "ve-pagado": {
+   "texto": "En paz. Así da gusto.",
+   "audio": null
+  },
+  "ve-rueda": {
+   "texto": "Le he puesto dos pinas nuevas. Rueda, que es lo que importa.",
+   "audio": null
+  },
+  "ve-carro": {
+   "texto": "Es viejo, pero no te va a dejar tirado. A la puerta lo tienes.",
+   "audio": null
+  },
+  "ve-intercede": {
+   "texto": "Iré a hablar con ellos. No te prometo nada.",
+   "audio": null
+  },
+  "sol-francia-1": {
+   "texto": "De Lyon. Tengo dos hijas. Una no la conozco.",
+   "audio": null
+  },
+  "sol-francia-2": {
+   "texto": "¿Agua? ¿Dónde hay agua?",
+   "audio": null
+  },
+  "sol-francia-3": {
+   "texto": "Cuatro años en España. Cuatro.",
+   "audio": null
+  },
+  "sol-francia-4": {
+   "texto": "Aquí la tierra es como la de mi padre. Pero más seca.",
+   "audio": null
+  },
+  "sol-francia-5": {
+   "texto": "No duermas cerca del camino esta noche.",
+   "audio": null
+  },
+  "sol-aliados-1": {
+   "texto": "Hot. Muy calor.",
+   "audio": null
+  },
+  "sol-aliados-2": {
+   "texto": "Irlanda. Verde, todo verde. Nada que ver.",
+   "audio": null
+  },
+  "sol-aliados-3": {
+   "texto": "¿Garbanzos? Sí. Todos los días, garbanzos.",
+   "audio": null
+  },
+  "sol-portugal-1": {
+   "texto": "A minha casa fica a três dias daqui. Tan cerca.",
+   "audio": null
+  },
+  "sol-portugal-2": {
+   "texto": "Bom dia, homem. ¿Tens pão?",
+   "audio": null
+  },
+  "sol-partida-1": {
+   "texto": "Tú no nos has visto pasar.",
+   "audio": null
+  },
+  "sol-partida-2": {
+   "texto": "Al que lleva cartas a los franceses le cortamos una oreja. ¿Tú llevas cartas?",
+   "audio": null
+  },
+  "sol-herido-1": {
+   "texto": "Agua. Por favor.",
+   "audio": null
+  },
+  "sol-herido-2": {
+   "texto": "¿Falta mucho para Toro?",
+   "audio": null
+  }
+ }
+}

@@ -1,0 +1,239 @@
+FUENTES DE «FUENTESAÚCO: MUNDO ABIERTO, 1808-1813»
+Hasta el 29 de diciembre de 2026
+
+CÓMO LEERLO
+Cada entrada dice qué es, dónde está y para qué se usó.
+  FIRME      Fuente de la época, estudio con referencias o dato oficial.
+  ORIENTA    Sirve de apoyo, pero es posterior, trata de otro lugar o no cita de dónde lo saca.
+  TESTIMONIO Lo has contado tú o se cuenta en el pueblo. No hay papel que lo pruebe.
+Los códigos entre paréntesis (V-19, E-02...) son los de HISTORIA.md, donde está cada dato.
+Que una fuente sea firme no significa que todo lo del juego lo sea: lo inventado va marcado como INV en HISTORIA.md.
+
+
+1. LIBROS Y DOCUMENTOS DE LA ÉPOCA
+
+1.1  A. Gómez de la Torre. Corografía de la provincia de Toro. 1802.
+     Páginas 275-285 (la villa) y XVI (el partido). PDF de Google Books, descargado por ti.
+     Para: calles empedradas, veinte pozos, dos plazas, soportales, consistorio, convento, hospital, ermitas,
+     fuentes, molino, mesón de 1782, mercado de los martes, 600 vecinos, yuntas y carnicerías.
+     FIRME. Es la fuente principal. Sus tablas finales están sin leer con calma.
+1.2  Gazeta de la Regencia, 12 de julio de 1812.
+     https://boe.es/gazeta/dias/1812/07/12/pdfs/GRE-1812-87E.pdf
+     Para: la retirada francesa de finales de junio de 1812 (H-08). FIRME.
+1.3  P. Madoz. Diccionario geográfico, 1848-1850. Voz «Fuentesaúco».
+     No leído entero: solo lo que copian las normas de 1998 (3.1) y otros estudios.
+     Para: unas 700 casas de dos pisos, bodegas, fuentes Cohahices, hospital de San Pedro. ORIENTA: es posterior.
+
+
+2. ESTUDIOS Y ARTÍCULOS DE HISTORIA
+
+2.1  R. Gras y de Esteva. Zamora en tiempo de la Guerra de la Independencia (1808-1814). Madrid, 1913.
+     https://bibliotecadigital.jcyl.es/es/consulta/registro.do?id=963
+     Para: levantamiento de 1808, cobros, raciones, castigos y requisas. FIRME para Zamora ciudad; para la villa, ORIENTA.
+2.2  C. Oman. A History of the Peninsular War, volúmenes III, V y VI.
+     https://www.gutenberg.org/ebooks/55231   https://www.gutenberg.org/ebooks/62291   https://www.gutenberg.org/ebooks/73069
+     Para: qué ejércitos pasaron por la villa y cuándo; Marmont, junio de 1812; el fuego del Guareña. FIRME.
+2.3  L. Torrecilla. «La villa de Cañizal (partido de Toro) según las Respuestas Generales del Catastro de Ensenada».
+     Anuario del Instituto de Estudios Zamoranos (IEZ), 2002. https://dialnet.unirioja.es/descarga/articulo/929988.pdf
+     Para: año y vez, cultivos, cosechas, ganado, oficios y precios de 1752. FIRME para Cañizal; para la villa, ORIENTA.
+2.4  V. Pérez Moreda. Estudio sobre consumo y crisis (en catalán). Estudis d'Història Agrària.
+     https://revistes.ub.edu/index.php/estudishistoriaagraria/article/download/34075/33506
+     Para: consumo de trigo por persona. FIRME en general. Referencia incompleta: falta título exacto y año.
+2.5  Estudio sobre la división provincial y la desaparición de la provincia de Toro. Primer Congreso de Historia de Zamora, tomo IV.
+     https://dialnet.unirioja.es/descarga/articulo/7153145.pdf
+     Para: a qué partido y provincia pertenecía la villa. FIRME. Referencia incompleta: falta autor y título exacto.
+2.6  J. Burgueño. «La reforma de la división provincial castellano-leonesa en la revolución liberal». Estudios Geográficos, 220, 1995.
+     https://repositori.udl.cat/server/api/core/bitstreams/a0083693-5d44-4797-b29f-272e5e2b7591/content
+     Para: lo mismo que 2.5. FIRME.
+2.7  M.ª Á. Martín Ferrero. Estudio sobre ferias y mercados en Toro. Anuario del IEZ, 1996.
+     https://dialnet.unirioja.es/descarga/articulo/6549991.pdf
+     Para: qué llevaban y traían los arrieros. FIRME para Toro. Referencia incompleta: falta el título exacto.
+2.8  Estudio sobre el comercio de grano en Zamora en el siglo XVIII. Primer Congreso de Historia de Zamora.
+     https://dialnet.unirioja.es/descarga/articulo/6336624.pdf
+     Para: labradores que hacían de arrieros. FIRME para la zona. Referencia incompleta: falta autor y título exacto.
+2.9  J. M. Bragado. «Aproximación al estudio de la red viaria romana en la provincia de Zamora».
+     Primer Congreso de Historia de Zamora, tomo II, 1990. https://dialnet.unirioja.es/descarga/articulo/7612013.pdf
+     Para: el camino viejo de Salamanca. ORIENTA.
+2.10 M. García Ruipérez y J. C. Galende. Estudio sobre pasaportes y pases en la primera mitad del siglo XIX.
+     https://www.toledo.es/wp-content/uploads/2017/01/los_pasaportes.pdf
+     Para: los papeles que pedían los soldados. FIRME en general. Referencia incompleta: falta título exacto y año.
+2.11 A. Martín Criado. «Un taller de carretería tradicional». Revista de Folklore, 83, 1987.
+     https://funjdiaz.net/folklore/07ficha.php?ID=832
+     Para: el carro de varas y sus maderas. ORIENTA: es un taller de Burgos del siglo XX.
+2.12 J. I. Martín Benito. «Hospitales y caminos zamoranos en el siglo XVIII». En Homenaje a Miguel Ángel Mateos, IEZ, 2022.
+     ISBN 978-84-18846-06-9, páginas 348-350 aproximadamente. Aportado por ti (imagenes/referencias).
+     Para: hospital de las Angustias, médico y cirujano, calzadas y señor de la villa en 1752 (V-66). FIRME.
+
+
+3. NORMAS, MAPAS Y DATOS
+
+3.1  Normas subsidiarias de planeamiento de Fuentesaúco, 23 de julio de 1998.
+     Archivo de Planeamiento de la Junta de Castilla y León, documento 279779. Enlace facilitado por ti:
+     https://servicios.jcyl.es/PlanPublica/searchVPubDocMuniPlau.do (provincia 49, municipio 081)
+     Para: iglesias, convento, soportales, casas de sillería, suelo del pueblo y la voz de Madoz.
+     FIRME para lo que hay hoy; su resumen histórico no cita fuentes.
+3.2  Vuelo americano de 1956-57 (serie B). Instituto Geográfico Nacional (IGN), PNOA histórico.
+     Para: contrastar calles, zonas de cultivo, caminos, arroyo y eras. ORIENTA para 1808.
+3.3  Mapa Topográfico Nacional 1:50.000, primera edición. IGN.
+     Para: fuentes Cohahices y su camino. ORIENTA.
+3.4  LiDAR del PNOA, 2025. IGN, en la copia abierta del ITACyL (Junta de Castilla y León).
+     Para: relieve y altura de las iglesias. FIRME en medidas. Licencia pendiente: ver el apartado 11.
+3.5  Modelo digital del terreno MDT200. IGN. Para: el horizonte. FIRME en medidas.
+3.6  Catastro, servicios INSPIRE y consulta por dirección. Dirección General del Catastro.
+     Para: plantas de casas y tapias; situar Molinos 20 y Matadero 25. FIRME para hoy.
+3.7  OpenStreetMap. https://www.openstreetmap.org/copyright
+     Para: plaza de toros, camino de Guarrate y pago de Carrevenialbo. ORIENTA.
+3.8  Calendario, sol y luna: calculados con programas propios. FIRME en lo astronómico.
+
+
+4. PRENSA
+
+4.1  Irene Gómez. «El inquietante subsuelo de Fuentesaúco». La Opinión de Zamora, 11 de octubre de 2014.
+     https://www.laopiniondezamora.es/comarcas/2014/10/11/inquietante-subsuelo-fuentesauco-1141110.html
+4.2  Irene Gómez. «El Ayuntamiento de Fuentesaúco elabora un censo de bodegas "para ponerlas en orden"».
+     La Opinión de Zamora, 22 de junio de 2018.
+     https://www.laopiniondezamora.es/comarcas/2018/06/22/ayuntamiento-fuentesauco-elabora-censo-bodegas-2624008.html
+     Los dos, para: bodegas comunicadas y la bodega del Infierno. Leídos en el texto que pegaste (carpeta models).
+     FIRME para hoy; para 1808, ORIENTA. No nombran los tres túneles ni el grano escondido.
+4.3  Noticias de Álava, 16 de mayo de 2024, Txus Díez: «Un pueblo de Zamora rinde tributo al primer miñón muerto en acto
+     de servicio». Texto aportado por ti. Para la historia de 1800.
+4.4  elDiario.es, 20 de mayo de 2024: «Homenajean en la localidad zamorana de Fuentesaúco al primer miñón alavés fallecido
+     en acto de servicio, en 1800». Texto aportado por ti.
+     https://www.eldiario.es/euskadi/homenajean-localidad-zamorana-fuentesauco-primer-minon-alaves-fallecido-acto-servicio-1800_1_11379583.html
+4.5  Gasteiz Hoy, sobre el miñón asesinado en Zamora. https://www.gasteizhoy.com/minon-asesinado-zamora/
+4.6  EITB, Radio Euskadi, «Más que palabras»: entrevista a Endika Etxebarria. Solo se ha leído la página.
+     https://www.eitb.eus/es/radio/radio-euskadi/programas/mas-que-palabras/detalle/9499565/homenaje-en-fuentesauco-dos-siglos-despues-al-cuerpo-de-minones-endika-etxebarria/
+     Las noticias no coinciden en quién disparó ni en el año en que nacieron los miñones: ver HISTORIA.md, apartado 19.
+
+
+5. PÁGINAS WEB
+
+5.1  Wikipedia, «Fuentesaúco». https://es.wikipedia.org/wiki/Fuentesa%C3%BAco
+     Para: población de 1842, situación, señorío y pueblos vecinos. ORIENTA.
+5.2  Asociación Guías Zamora. https://asociacionguiaszamora.com/fuentesauco-y-la-virgen-de-la-antigua/
+     Para: ermitas, convento y hospital de San Pedro. ORIENTA.
+5.3  Turismo de Castilla y León, Santa María del Castillo.
+     https://www.turismocastillayleon.com/es/patrimonio-cultura/iglesias-ermitas/iglesia-santa-maria-castillo-6511
+     Para: fechas de la iglesia. ORIENTA.
+5.4  Guiarte, Fuentesaúco. https://guiarte.com/pueblos/fuentesauco.html
+     Para: la portada de San Juan. ORIENTA.
+5.5  España Fascinante. https://www.espanafascinante.com/articulo/lugares/que-ver-en-fuentesauco/20191011092930273432.html
+     Para: el interior de Santa María. ORIENTA.
+5.6  España Viajar. https://espanaviajar.com/zamora/fuentesauco/
+     Para: retablo y altares de San Juan. ORIENTA.
+5.7  Centro Virtual Cervantes, viajeros extranjeros. https://cvc.cervantes.es/literatura/viajeros/viaje/alojamiento.php
+     Para: cómo eran los mesones. ORIENTA: casi todo es posterior a 1812.
+5.8  Documento único de la IGP Garbanzo de Fuentesaúco, ITACyL.
+     https://www.itacyl.es/documents/20143/342640/2019_06_03+D+Unico+IGP+Garbanzo+F_MM..pdf/34688f79-cbbe-b335-792b-cb3b87973d40
+     Para: el garbanzo y la ordenanza de 1569. FIRME en lo actual; la ordenanza la cita de segunda mano.
+5.9  Historias de Villafáfila, sobre la banda (el Chafandín).
+     https://historiasdevillafafila.blogspot.com/2022/02/la-venta-de-costilla-en-villafafila.html
+5.10 Salamanca paso a paso, curiosidades salmantinas (las ejecuciones de 1802).
+     http://salamancapasoapaso.blogspot.com/2012/05/curiosidades-salmantinas-ii.html
+5.11 España Fascinante, bandoleros del interior.
+     https://www.espanafascinante.com/articulo/bandoleros-espana-historia/bandoleros-interior-espana-famosos/20220820060045275464.html
+5.12 Wikipedia, «Bandolerismo». Solo como orientación.
+
+
+6. FOTOS (solo de referencia; no se publican)
+
+6.1  Dieciséis fotos del siglo XX aportadas por ti (carpeta imagenes), varias con la marca «Foto Julián Prieto, La Saucana».
+     Para: torre, soportales, muros, carro y mula. ORIENTA. Fecha y autor de cada una, sin confirmar.
+6.2  Cinco fotos actuales de bodegas aportadas por ti. Autor sin confirmar.
+     Para: arcos, escaleras, hornacinas y poyos. FIRME para hoy; para 1808, ORIENTA.
+6.3  Figurín de miñón de la Academia de Arkaute, foto de la Asociación Cultural La Reguera, aportada por ti. Rótulo sin leer bien.
+
+
+7. DIBUJOS (solo de referencia; no se publican ni se copian como imagen)
+
+Los aportaste tú (imagenes/referencias) y los sitúas hacia 1890-1900. Cuatro llevan la firma «Lozano» y fecha
+de 2009 a 2012; pueden copiar vistas más antiguas. ORIENTAN sobre las formas.
+
+7.1  vistas_Desde_cementerio_mirando_hacia_plaza_1890   Para: la espadaña de San Juan.
+7.2  puerta_principal_san_juan                          Para: la portada de San Juan.
+7.3  torre_santamaria                                   Para: la torre de Santa María.
+7.4  WhatsApp Image 2026-12-28 at 23.33.39              Para: la cabecera de Santa María, sus tejadillos y los maderos.
+7.5  vista_santa_maria_llegada_pueblo                   Para: la casa del portal y las cuadras. La torre es la espadaña de San Juan.
+7.6  carrabenialbo_prereforma_marcelina_del_valle       Para: las casetas de Carrevenialbo.
+7.7  fachada_calle_dcha                                 No usado: el relieve dice «año del 1845».
+
+
+8. TESTIMONIOS TUYOS Y TRADICIÓN DEL PUEBLO
+
+8.1  Túneles: Santa María - Plaza Mayor, Plaza Mayor - plaza de toros y San Juan - cruce de Pez con Derecha de Salamanca.
+     «Alguien ha entrado o los ha visto». Trazado y hondura, inventados.
+8.2  Bodegas con puerta baja a la calle, candiles, muchas comunicadas.
+8.3  Cubas grandes tumbadas sobre maderos, al fondo de la bodega, y escaños junto a las paredes.
+8.4  Grano y garbanzo escondidos de los franceses. No está escrito en ninguna fuente leída.
+8.5  Muertos hallados en las cubas al irse los franceses. Se cuenta en el pueblo; sin texto que lo diga.
+8.6  Matadero en la esquina de Matadero (hoy 25) con Arrastrabueyes.
+8.7  Casi no había ladrillo: adobe y piedra. De piedra, la Plaza Mayor y la casa de teléfonos (Molinos, 20).
+8.8  Poyetes junto a las puertas.
+8.9  Carrevenialbo: a la derecha del camino alto, unos 150 m después de la bifurcación.
+8.10 Bodega del Infierno, en la calle González Longoria. El callejero y la prensa dicen González, no Fernández.
+
+
+9. MODELOS 3D (todos modificados; licencias completas en CREDITOS.md)
+
+9.1  Caballo y mula: «Akhal-Teke Stallion», Animal Animator. CC BY 4.0.
+     https://sketchfab.com/3d-models/akhal-teke-stallion-rigged-animated-3d-model-3d6e93ffd4154c308ee2e35cfde3bc42
+9.2  Caballo de tiro: «Horse - Draft Horse», BlueMesh. CC BY 4.0.
+     https://sketchfab.com/3d-models/horse-draft-horse-725065392aad4b04b7a172f8cd965497
+9.3  Burro cargado: «DONKEY 13», amoreno. CC BY 4.0. El burro sin carga sale del Akhal-Teke.
+     https://sketchfab.com/3d-models/donkey-13-77bcefe8d32b40cba8e706f43e3e0996
+9.4  Vacas y bueyes: «Realistic Cow», iRahulRajput. CC BY 4.0.
+     https://sketchfab.com/3d-models/realistic-cow-3d-model-free-4366744767dd47c7a713f9e51716d182
+9.5  Ovejas y carneros: «Low poly Realistic Woolly Ram», iRahulRajput. CC BY 4.0.
+     https://sketchfab.com/3d-models/low-poly-realistic-woolly-ram-3d-model-free-519b1325eb774a7fbe3402e207093759
+9.6  Gallinas: «Chicken - Stylized», AnimalMesh 3D. CC BY-NC 4.0: SOLO SIN ÁNIMO DE LUCRO.
+     https://sketchfab.com/3d-models/chicken-stylized-3d-model-cf5bdf537e6a4f86af8261dae2605d2d
+9.7  Cerdos: «lowpoly pig», fabiotambone. CC BY 4.0.
+     https://sketchfab.com/3d-models/lowpoly-pig-26ae14bd0d2b4650b4bf878ca85ad06a
+9.8  Cabras: «Goat», hendrikReyneke. CC BY 4.0.
+     https://sketchfab.com/3d-models/goat-2624ac2ce2364930ba2d5f70eb7aa1ea
+9.9  Perros: «Dog animated», MAXDESIGN-3D. CC BY 4.0.
+     https://sketchfab.com/3d-models/dog-animated-21b7336c58a442578ab88fc47233ef11
+9.10 Gatos: «Bicolor Cat», kenchoo. CC BY 4.0.
+     https://sketchfab.com/3d-models/bicolor-cat-e623a618ca344a8393d7ba4d63ec23cf
+9.11 Personas: MakeHuman, cuerpo base y ocho pieles. CC0.
+     https://files.makehumancommunity.org/asset_packs/makehuman_system_assets/makehuman_system_assets_cc0.zip
+
+
+10. TEXTURAS Y PROGRAMAS
+
+10.1 Poly Haven (https://polyhaven.com), CC0. Muros, tejas, madera, suelos, cuero y cielo con nubes.
+     La lista de nombres está en CREDITOS.md.
+10.2 three.js, MIT. Dibuja el juego.
+10.3 Basis Universal, Apache 2.0. Lee las texturas comprimidas.
+10.4 Solo para preparar o probar, no van en la web: Blender, glTF Transform, KTX-Software, meshoptimizer, xatlas,
+     fast-simplification, Vite, TypeScript y Playwright.
+10.5 Los sonidos, el carro, los arreos, las casas y los árboles están hechos con código para este proyecto.
+
+
+11. CONSULTADO, PERO NO USADO O SIN DATOS DE LA VILLA
+
+- F. J. Lorenzo Pinar, S. Samaniego Hidalgo y M. Almaraz Vázquez. «Propietarios de carruajes en Zamora durante la
+  Edad Moderna». Studia Zamorensia, XIX, 2020. Trata de coches de la ciudad; deja fuera los carros.
+- Zamora revisada. Trea e IEZ, 2025. ISBN 979-13-87790-96-7. Solo el extracto que aportaste; no nombra la villa.
+- Página municipal de Fuentesaúco y normas de 1998, en busca de los túneles: no los mencionan.
+- Matadero: solo he encontrado casos de otras villas (Ribadavia, 1767; Betanzos, 1798). Faltan sus referencias exactas.
+- Un perfil particular de Facebook con fotos antiguas: no se ha copiado nada de ahí.
+- Modelos descargados que no van en el juego: «Milkcow» (no deja publicar versiones modificadas), «HORSE - Realistic
+  3D Model», «Horse» de henrysteve973, «Horse Trot» (no deja publicar versiones modificadas) y otros dos caballos.
+
+
+12. LO QUE FALTA POR ACLARAR
+
+Historia
+- El libro o los artículos de Jorge Cabanellas sobre los miñones, y qué fonda era la de 1800.
+- Respuestas Generales de Ensenada para la villa (PARES), actas del concejo de 1808-1813 y la voz completa de Madoz.
+- Un plano de la villa del siglo XIX.
+- Cualquier texto sobre los túneles, el grano escondido o los muertos de las cubas.
+- Si había matadero ya en 1808.
+- El estudio de la Universidad de Valladolid sobre las bodegas de Toro, sin leer.
+- Quién es Lozano y qué imágenes antiguas copió.
+
+Antes de publicar la web
+- LiDAR: la copia usada solo permite uso no comercial. Hay que rehacer el relieve con las hojas del IGN.
+- Catastro: revisar condiciones y cita.
+- Gallinas: cambiarlas si algún día hay anuncios o venta.

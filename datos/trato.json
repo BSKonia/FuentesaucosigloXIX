@@ -1,0 +1,780 @@
+{
+ "nota": "Dinero, precios, encargos y sucesos. Precios en reales; INV salvo que se diga, a partir de E-07, P-01, P-06 y P-10. 'importante': corta un salto de días. La fecha en que cada noticia llega a la villa es inventada, aunque el hecho esté documentado. Los soldados aún no se ven: llegan en el paso 4. 'generos' y 'tiendas': lo que se vende y se sirve en el modo libre, sin precio. Qué falta en 1812 es INV, a partir de E-07.",
+ "bolsa": 60,
+ "precios": {
+  "1808-mayo": {
+   "pan": 0.5,
+   "vino": 0.5,
+   "pienso": 1,
+   "queso": 3,
+   "velas": 1,
+   "remedio": 5,
+   "noche": 2,
+   "mula": 6
+  },
+  "1812-junio": {
+   "pan": 3,
+   "vino": 1,
+   "pienso": 5,
+   "queso": 8,
+   "velas": 2,
+   "remedio": 10,
+   "noche": 6,
+   "mula": 10
+  },
+  "1812-julio": {
+   "pan": 2.5,
+   "vino": 1,
+   "pienso": 4,
+   "queso": 7,
+   "velas": 2,
+   "remedio": 10,
+   "noche": 5,
+   "mula": 10
+  }
+ },
+ "cosas": {
+  "pan": "un pan",
+  "vino": "un cuartillo de vino",
+  "pienso": "un celemín de cebada",
+  "queso": "un queso",
+  "velas": "unas velas",
+  "remedio": "un ungüento para la mula"
+ },
+ "molino": {
+  "clase": "VER",
+  "nota": "Molino junto a las fuentes Cohahices (V-24); el sitio sale de un mapa antiguo.",
+  "sitio": [
+   62,
+   -104
+  ]
+ },
+ "cargas": {
+  "nota": "Dónde se arrima el carro cuando no llega a la puerta.",
+  "molino": [
+   76,
+   -80
+  ],
+  "santa-maria": [
+   797,
+   406
+  ]
+ },
+ "salidas": {
+  "salamanca": {
+   "nombre": "Salamanca",
+   "calle": "camino-salamanca",
+   "s": 1020,
+   "sentido": 1,
+   "clase": "VER",
+   "fichas": [
+    "A-17"
+   ]
+  },
+  "toro": {
+   "nombre": "Toro",
+   "calle": "derecha-toro-final",
+   "s": 60,
+   "sentido": -1,
+   "clase": "VER",
+   "fichas": [
+    "A-17"
+   ]
+  }
+ },
+ "encargos": [
+  {
+   "id": "harina",
+   "de": "petra",
+   "desde": "molino",
+   "hasta": "tahona",
+   "que": "cuatro costales de harina",
+   "kg": 140,
+   "pago": 9,
+   "horas": 30,
+   "fragil": false,
+   "pide": "encargo-harina",
+   "bien": "trajo la harina a tiempo",
+   "mal": "me dejó sin harina",
+   "clase": "INV"
+  },
+  {
+   "id": "cantaros",
+   "de": "teresa",
+   "desde": "soportal-huerta",
+   "hasta": "meson",
+   "que": "doce cántaros",
+   "kg": 60,
+   "pago": 7,
+   "horas": 24,
+   "fragil": true,
+   "pide": "encargo-cantaros",
+   "bien": "trajo los cántaros sanos",
+   "mal": "me quedé sin cántaros",
+   "clase": "INV"
+  },
+  {
+   "id": "carbon",
+   "de": "fermin",
+   "desde": "casa-blas",
+   "hasta": "casa-fragua",
+   "que": "seis sacas de carbón",
+   "kg": 150,
+   "pago": 6,
+   "horas": 30,
+   "fragil": false,
+   "pide": "encargo-carbon",
+   "bien": "me trajo el carbón",
+   "mal": "me apagó la fragua",
+   "clase": "INV"
+  },
+  {
+   "id": "verdura",
+   "de": "gil",
+   "desde": "casa-hortelano",
+   "hasta": "meson",
+   "que": "seis cestas de verdura",
+   "kg": 80,
+   "pago": 5,
+   "horas": 8,
+   "fragil": false,
+   "pide": "encargo-verdura",
+   "bien": "llevó la verdura fresca",
+   "mal": "dejó que se pudriera la verdura",
+   "clase": "INV"
+  },
+  {
+   "id": "lana",
+   "de": "ines",
+   "desde": "casa-ines",
+   "hasta": "casa-juana",
+   "que": "dos fardos de lana",
+   "kg": 40,
+   "pago": 3,
+   "horas": 48,
+   "fragil": false,
+   "pide": "encargo-lana",
+   "bien": "le llevó la lana a Juana",
+   "mal": "se quedó con mi lana",
+   "clase": "INV"
+  },
+  {
+   "id": "vino-toro",
+   "de": "teresa",
+   "desde": "meson",
+   "hasta": "viaje:toro",
+   "que": "tres pellejos de vino",
+   "kg": 130,
+   "pago": 42,
+   "horas": 96,
+   "fragil": false,
+   "pide": "encargo-vino-toro",
+   "bien": "llevó el vino a Toro",
+   "mal": "se bebió mi vino",
+   "clase": "INV"
+  },
+  {
+   "id": "cera-salamanca",
+   "de": "anselmo",
+   "desde": "santa-maria",
+   "hasta": "viaje:salamanca",
+   "que": "una caja de cera y una carta",
+   "kg": 35,
+   "pago": 36,
+   "horas": 120,
+   "fragil": false,
+   "pide": "encargo-cera-salamanca",
+   "bien": "llevó la carta en mano",
+   "mal": "no llegó la carta",
+   "clase": "INV"
+  }
+ ],
+ "sucesos": [
+  {
+   "id": "toros",
+   "fecha": "1808-05-10",
+   "hora": 6,
+   "clase": "INV",
+   "fichas": [],
+   "importante": false,
+   "noticia": {
+    "id": "toros",
+    "texto": "nueva-toros"
+   }
+  },
+  {
+   "id": "madrid",
+   "fecha": "1808-05-12",
+   "hora": 11,
+   "clase": "VER",
+   "fichas": [],
+   "importante": true,
+   "aviso": "Un arriero ha llegado de Salamanca sin quitarse el sombrero. Hay corro en la plaza. Habla de Madrid.",
+   "noticia": {
+    "id": "madrid",
+    "texto": "nueva-madrid",
+    "falsa": "nueva-madrid-falsa"
+   }
+  },
+  {
+   "id": "rey",
+   "fecha": "1808-05-24",
+   "hora": 10,
+   "clase": "VER",
+   "fichas": [],
+   "importante": false,
+   "noticia": {
+    "id": "rey",
+    "texto": "nueva-rey",
+    "falsa": "nueva-rey-falsa"
+   }
+  },
+  {
+   "id": "mozos",
+   "fecha": "1808-06-05",
+   "hora": 9,
+   "clase": "DOC",
+   "fichas": [
+    "H-01"
+   ],
+   "importante": true,
+   "aviso": "Lucas echa el pregón dos veces. La Junta de Zamora manda que la villa lleve a sus mozos.",
+   "noticia": {
+    "id": "mozos",
+    "texto": "nueva-mozos",
+    "falsa": "nueva-mozos-falsa"
+   }
+  },
+  {
+   "id": "guarena",
+   "fecha": "1808-06-17",
+   "hora": 12,
+   "clase": "DOC",
+   "fichas": [
+    "H-02"
+   ],
+   "importante": false,
+   "noticia": {
+    "id": "guarena",
+    "texto": "nueva-guarena"
+   }
+  },
+  {
+   "id": "prestamo",
+   "fecha": "1812-06-13",
+   "hora": 6,
+   "clase": "DOC",
+   "fichas": [
+    "H-22"
+   ],
+   "importante": false,
+   "noticia": {
+    "id": "prestamo",
+    "texto": "nueva-prestamo",
+    "falsa": "nueva-prestamo-falsa"
+   }
+  },
+  {
+   "id": "orden",
+   "fecha": "1812-06-14",
+   "hora": 17,
+   "clase": "DOC",
+   "fichas": [
+    "H-05"
+   ],
+   "importante": true,
+   "aviso": "Lucas vuelve de la plaza con mala cara. Los franceses se van a juntar en Bleines y aquí.",
+   "noticia": {
+    "id": "orden",
+    "texto": "nueva-orden",
+    "falsa": "nueva-orden-falsa"
+   }
+  },
+  {
+   "id": "todos",
+   "fecha": "1812-06-19",
+   "hora": 10,
+   "clase": "DOC",
+   "fichas": [
+    "H-06"
+   ],
+   "importante": true,
+   "aviso": "Teresa cierra el portón a media mañana. Dice que Marmont ya los tiene a todos reunidos.",
+   "noticia": {
+    "id": "todos",
+    "texto": "nueva-todos"
+   }
+  },
+  {
+   "id": "marchan",
+   "fecha": "1812-06-20",
+   "hora": 5,
+   "clase": "DOC",
+   "fichas": [
+    "H-07"
+   ],
+   "importante": true,
+   "aviso": "Antes de amanecer, el suelo tiembla. Los franceses salen hacia Salamanca, en tres columnas.",
+   "noticia": {
+    "id": "marchan",
+    "texto": "nueva-marchan",
+    "falsa": "nueva-marchan-falsa"
+   }
+  },
+  {
+   "id": "fuertes",
+   "fecha": "1812-06-28",
+   "hora": 9,
+   "clase": "DOC",
+   "fichas": [
+    "H-23"
+   ],
+   "importante": false,
+   "noticia": {
+    "id": "fuertes",
+    "texto": "nueva-fuertes"
+   }
+  },
+  {
+   "id": "retirada",
+   "fecha": "1812-06-29",
+   "hora": 5,
+   "clase": "DOC",
+   "fichas": [
+    "H-08"
+   ],
+   "importante": true,
+   "aviso": "Golpes en las puertas. Los franceses se retiran, y parte viene hacia aquí.",
+   "noticia": {
+    "id": "retirada",
+    "texto": "nueva-retirada",
+    "falsa": "nueva-retirada-falsa"
+   }
+  },
+  {
+   "id": "castrillo",
+   "fecha": "1812-07-18",
+   "hora": 9,
+   "clase": "DOC",
+   "fichas": [
+    "H-24"
+   ],
+   "importante": true,
+   "aviso": "Se oyen cañones hacia el Guareña. Nadie ha salido a segar.",
+   "noticia": {
+    "id": "castrillo",
+    "texto": "nueva-castrillo",
+    "falsa": "nueva-castrillo-falsa"
+   }
+  },
+  {
+   "id": "fuego",
+   "fecha": "1812-07-19",
+   "hora": 18,
+   "clase": "DOC",
+   "fichas": [
+    "H-25"
+   ],
+   "importante": true,
+   "aviso": "Hay humo hacia el Guareña. Arde el trigo maduro.",
+   "noticia": {
+    "id": "fuego",
+    "texto": "nueva-fuego",
+    "falsa": "nueva-fuego-falsa"
+   }
+  },
+  {
+   "id": "tormenta",
+   "fecha": "1812-07-21",
+   "hora": 22,
+   "clase": "VER",
+   "fichas": [
+    "H-32"
+   ],
+   "importante": false,
+   "noticia": {
+    "id": "tormenta",
+    "texto": "nueva-tormenta"
+   }
+  },
+  {
+   "id": "arapiles",
+   "fecha": "1812-07-24",
+   "hora": 11,
+   "clase": "VER",
+   "fichas": [
+    "H-27"
+   ],
+   "importante": true,
+   "aviso": "Un hombre entra a caballo por la calle Derecha, gritando. Ha habido una batalla junto a Salamanca. Los franceses han perdido.",
+   "noticia": {
+    "id": "arapiles",
+    "texto": "nueva-arapiles",
+    "falsa": "nueva-arapiles-falsa"
+   }
+  },
+  {
+   "id": "heridos",
+   "fecha": "1812-07-27",
+   "hora": 10,
+   "clase": "VER",
+   "fichas": [],
+   "importante": false,
+   "noticia": {
+    "id": "heridos",
+    "texto": "nueva-heridos",
+    "falsa": "nueva-heridos-falsa"
+   }
+  },
+  {
+   "id": "siega",
+   "fecha": "1812-07-31",
+   "hora": 9,
+   "clase": "INV",
+   "fichas": [],
+   "importante": false,
+   "noticia": {
+    "id": "siega",
+    "texto": "nueva-siega"
+   }
+  },
+  {
+   "id": "zamora",
+   "fecha": "1812-09-02",
+   "hora": 12,
+   "clase": "DOC",
+   "fichas": [
+    "H-28"
+   ],
+   "importante": true,
+   "aviso": "Suenan las campanas a media mañana. Los españoles han entrado en Zamora.",
+   "noticia": {
+    "id": "zamora",
+    "texto": "nueva-zamora",
+    "falsa": "nueva-zamora-falsa"
+   }
+  }
+ ],
+ "lineas": {
+  "nueva-toros": {
+   "texto": "La cebada viene alta este año. Si no graniza.",
+   "audio": null
+  },
+  "nueva-madrid": {
+   "texto": "En Madrid se han levantado contra los franceses. Ha habido muertos.",
+   "audio": null
+  },
+  "nueva-madrid-falsa": {
+   "texto": "En Madrid no queda un francés vivo.",
+   "audio": null
+  },
+  "nueva-rey": {
+   "texto": "Dicen que el rey está en Francia y que no lo dejan volver.",
+   "audio": null
+  },
+  "nueva-rey-falsa": {
+   "texto": "El rey viene ya de camino con un ejército.",
+   "audio": null
+  },
+  "nueva-mozos": {
+   "texto": "La Junta de Zamora quiere a los mozos allí. A todos.",
+   "audio": null
+  },
+  "nueva-mozos-falsa": {
+   "texto": "A los mozos casados también se los llevan.",
+   "audio": null
+  },
+  "nueva-guarena": {
+   "texto": "La gente de la Guareña queda a las órdenes del corregidor de Toro.",
+   "audio": null
+  },
+  "nueva-prestamo": {
+   "texto": "A Zamora le piden seiscientos mil reales. ¿Quién tiene eso?",
+   "audio": null
+  },
+  "nueva-prestamo-falsa": {
+   "texto": "A cada pueblo le van a pedir mil fanegas.",
+   "audio": null
+  },
+  "nueva-orden": {
+   "texto": "Los franceses se juntan en Bleines y en la villa. Todo el ejército.",
+   "audio": null
+  },
+  "nueva-orden-falsa": {
+   "texto": "Son cien mil. Me lo ha dicho uno que los contó.",
+   "audio": null
+  },
+  "nueva-todos": {
+   "texto": "Marmont tiene ya a todo su ejército junto. Falta una división.",
+   "audio": null
+  },
+  "nueva-marchan": {
+   "texto": "Se han ido hacia Salamanca. Tres caminos llenos.",
+   "audio": null
+  },
+  "nueva-marchan-falsa": {
+   "texto": "Se han ido para no volver.",
+   "audio": null
+  },
+  "nueva-fuertes": {
+   "texto": "Se han rendido los fuertes de Salamanca.",
+   "audio": null
+  },
+  "nueva-retirada": {
+   "texto": "Los franceses se retiran por la Guareña. Van dejando destrozo.",
+   "audio": null
+  },
+  "nueva-retirada-falsa": {
+   "texto": "Han quemado Alaejos entero.",
+   "audio": null
+  },
+  "nueva-castrillo": {
+   "texto": "Pelean en Castrejón y en Castrillo. Con este calor.",
+   "audio": null
+  },
+  "nueva-castrillo-falsa": {
+   "texto": "Los ingleses han huido hasta Portugal.",
+   "audio": null
+  },
+  "nueva-fuego": {
+   "texto": "Arde el trigo junto al Guareña. Leguas de trigo.",
+   "audio": null
+  },
+  "nueva-fuego-falsa": {
+   "texto": "El fuego ha llegado a las primeras casas.",
+   "audio": null
+  },
+  "nueva-tormenta": {
+   "texto": "Menuda tormenta anoche, hacia Salamanca.",
+   "audio": null
+  },
+  "nueva-arapiles": {
+   "texto": "Han batido a los franceses en los Arapiles. Fue el día veintidós.",
+   "audio": null
+  },
+  "nueva-arapiles-falsa": {
+   "texto": "Marmont ha muerto en los Arapiles.",
+   "audio": null
+  },
+  "nueva-heridos": {
+   "texto": "Pasan heridos por el camino. Piden agua y no dicen de quién son.",
+   "audio": null
+  },
+  "nueva-heridos-falsa": {
+   "texto": "Los heridos traen la peste.",
+   "audio": null
+  },
+  "nueva-siega": {
+   "texto": "Faltan brazos para segar. Quien pueda, que coja una hoz.",
+   "audio": null
+  },
+  "nueva-zamora": {
+   "texto": "Los nuestros han entrado en Zamora. Se han ido los franceses.",
+   "audio": null
+  },
+  "nueva-zamora-falsa": {
+   "texto": "Ya se ha acabado la guerra.",
+   "audio": null
+  },
+  "encargo-harina": {
+   "texto": "Tengo cuatro costales en el molino de la fuente. Si me los traes a la tahona, te pago.",
+   "audio": null
+  },
+  "encargo-cantaros": {
+   "texto": "Un alfarero me ha dejado doce cántaros en el soportal. Tráemelos. Y despacio, que son de barro.",
+   "audio": null
+  },
+  "encargo-carbon": {
+   "texto": "Blas me ha hecho carbón. Está en su casa, en Barrionuevo. Tráemelo a la fragua.",
+   "audio": null
+  },
+  "encargo-verdura": {
+   "texto": "Tengo verdura cortada en casa. Hay que llevarla al mesón hoy, que se pasa.",
+   "audio": null
+  },
+  "encargo-lana": {
+   "texto": "Son dos fardos de lana, para Juana. Yo ya no puedo con ellos.",
+   "audio": null
+  },
+  "encargo-vino-toro": {
+   "texto": "Tengo tres pellejos para una casa de Toro. Es un día de ida y otro de vuelta. Se paga bien.",
+   "audio": null
+  },
+  "encargo-cera-salamanca": {
+   "texto": "Hay que llevar una caja de cera a Salamanca. Y una carta. La carta, en mano.",
+   "audio": null
+  }
+ },
+ "generos": {
+  "pan": {
+   "nombre": "un pan",
+   "uso": "come",
+   "bocados": 5
+  },
+  "rosca": {
+   "nombre": "una rosca",
+   "uso": "come",
+   "bocados": 3
+  },
+  "queso": {
+   "nombre": "un trozo de queso",
+   "uso": "come",
+   "bocados": 4
+  },
+  "chorizo": {
+   "nombre": "un chorizo",
+   "uso": "come",
+   "bocados": 4
+  },
+  "chocolate": {
+   "nombre": "una onza de chocolate",
+   "uso": "come",
+   "bocados": 2
+  },
+  "vino": {
+   "nombre": "un vaso de vino",
+   "uso": "bebe",
+   "bocados": 4
+  },
+  "jicara": {
+   "nombre": "una jícara de chocolate",
+   "uso": "bebe",
+   "bocados": 4,
+   "mesa": true
+  },
+  "cocido": {
+   "nombre": "un plato de garbanzos",
+   "uso": "come",
+   "bocados": 8,
+   "mesa": true
+  },
+  "caldo": {
+   "nombre": "un cuenco de caldo",
+   "uso": "come",
+   "bocados": 7,
+   "mesa": true
+  },
+  "aceite": {
+   "nombre": "una alcuza de aceite",
+   "uso": "casa",
+   "bocados": 0
+  },
+  "sal": {
+   "nombre": "un cucurucho de sal",
+   "uso": "casa",
+   "bocados": 0
+  },
+  "garbanzos": {
+   "nombre": "un celemín de garbanzos",
+   "uso": "casa",
+   "bocados": 0
+  },
+  "bacalao": {
+   "nombre": "una penca de bacalao",
+   "uso": "casa",
+   "bocados": 0
+  },
+  "velas": {
+   "nombre": "un mazo de velas",
+   "uso": "casa",
+   "bocados": 0
+  },
+  "jabon": {
+   "nombre": "una pastilla de jabón",
+   "uso": "casa",
+   "bocados": 0
+  },
+  "carnero": {
+   "nombre": "una libra de carnero",
+   "uso": "casa",
+   "bocados": 0
+  },
+  "tocino": {
+   "nombre": "una hoja de tocino",
+   "uso": "casa",
+   "bocados": 0
+  },
+  "unguento": {
+   "nombre": "un ungüento",
+   "uso": "casa",
+   "bocados": 0
+  },
+  "manzanilla": {
+   "nombre": "un puñado de manzanilla",
+   "uso": "casa",
+   "bocados": 0
+  }
+ },
+ "tiendas": {
+  "abacera": {
+   "paz": [
+    "aceite",
+    "sal",
+    "garbanzos",
+    "bacalao",
+    "chocolate",
+    "queso",
+    "vino",
+    "velas",
+    "jabon"
+   ],
+   "guerra": [
+    "sal",
+    "garbanzos",
+    "vino",
+    "velas"
+   ]
+  },
+  "carnicero": {
+   "paz": [
+    "carnero",
+    "tocino",
+    "chorizo"
+   ],
+   "guerra": [
+    "tocino"
+   ]
+  },
+  "panadera": {
+   "paz": [
+    "pan",
+    "rosca"
+   ],
+   "guerra": [
+    "pan"
+   ]
+  },
+  "boticario": {
+   "paz": [
+    "unguento",
+    "manzanilla"
+   ],
+   "guerra": [
+    "manzanilla"
+   ]
+  },
+  "tabernero": {
+   "paz": [
+    "vino",
+    "pan",
+    "queso"
+   ],
+   "guerra": [
+    "vino"
+   ]
+  },
+  "posada": {
+   "paz": [
+    "vino",
+    "cocido",
+    "pan",
+    "queso",
+    "jicara"
+   ],
+   "guerra": [
+    "vino",
+    "caldo"
+   ]
+  }
+ }
+}

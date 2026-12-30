@@ -1,0 +1,162 @@
+{
+ "nota": "Cuánta gente y de qué vive. 600 vecinos (familias) en 1802 (V-26); unas 2.200 personas (V-02). El reparto por oficios es INV salvo que diga otra cosa: las fuentes nombran los oficios, no cuántos había. 'taller': trabaja a la puerta. 'tienda': además recibe clientes.",
+ "familias": 560,
+ "personas": 2200,
+ "oficios": {
+  "herrero": {
+   "n": 3,
+   "sexo": "h",
+   "que": "forja",
+   "gesto": "martillar",
+   "clase": "VER",
+   "nota": "E-15: herreros.",
+   "taller": true
+  },
+  "carpintero": {
+   "n": 6,
+   "sexo": "h",
+   "que": "sierra una tabla",
+   "gesto": "serrar",
+   "clase": "INV",
+   "nota": "Oficio común en villas; no lo citan las fichas.",
+   "taller": true
+  },
+  "zapatero": {
+   "n": 9,
+   "sexo": "h",
+   "que": "cose un zapato",
+   "gesto": "coser",
+   "clase": "INV",
+   "nota": "Oficio común en villas; no lo citan las fichas.",
+   "taller": true
+  },
+  "sastre": {
+   "n": 5,
+   "sexo": "h",
+   "que": "cose",
+   "gesto": "coser",
+   "clase": "VER",
+   "nota": "E-15: sastres.",
+   "taller": true
+  },
+  "tejedor": {
+   "n": 14,
+   "sexo": "h",
+   "que": "devana hilo",
+   "gesto": "devanar",
+   "clase": "VER",
+   "nota": "E-15: tejedores. El telar está dentro.",
+   "taller": true
+  },
+  "cestero": {
+   "n": 4,
+   "sexo": "h",
+   "que": "hace cestos",
+   "gesto": "coser",
+   "clase": "INV",
+   "nota": "Oficio común en villas; no lo citan las fichas.",
+   "taller": true
+  },
+  "abacera": {
+   "n": 3,
+   "sexo": "m",
+   "que": "despacha en la abacería",
+   "gesto": "vender",
+   "clase": "VER",
+   "nota": "E-15: abacería.",
+   "taller": true,
+   "tienda": "abaceria"
+  },
+  "carnicero": {
+   "n": 2,
+   "sexo": "h",
+   "que": "despacha carne",
+   "gesto": "vender",
+   "clase": "VER",
+   "nota": "E-15: carnicería.",
+   "taller": true,
+   "tienda": "carniceria"
+  },
+  "panadera": {
+   "n": 6,
+   "sexo": "m",
+   "que": "vende pan",
+   "gesto": "vender",
+   "clase": "VER",
+   "nota": "Hornos y tahonas: VER.",
+   "taller": true,
+   "tienda": "pan"
+  },
+  "tabernero": {
+   "n": 3,
+   "sexo": "h",
+   "que": "atiende la taberna",
+   "gesto": "quieto",
+   "clase": "VER",
+   "nota": "E-15: taberna.",
+   "taller": true,
+   "tienda": "taberna"
+  },
+  "boticario": {
+   "n": 1,
+   "sexo": "h",
+   "que": "atiende la botica",
+   "gesto": "quieto",
+   "clase": "VER",
+   "nota": "E-15: boticario.",
+   "taller": true,
+   "tienda": "botica"
+  },
+  "cirujano": {
+   "n": 1,
+   "sexo": "h",
+   "que": "sangra y afeita",
+   "gesto": "quieto",
+   "clase": "VER",
+   "nota": "E-15: cirujano.",
+   "taller": true,
+   "tienda": "barberia"
+  },
+  "maestro": {
+   "n": 1,
+   "sexo": "h",
+   "que": "da escuela",
+   "gesto": "quieto",
+   "clase": "VER",
+   "nota": "E-14: maestro."
+  },
+  "clerigo": {
+   "n": 4,
+   "sexo": "h",
+   "que": "va a la iglesia",
+   "gesto": "quieto",
+   "clase": "VER",
+   "nota": "E-14: clero.",
+   "ropa": "#26242a"
+  },
+  "pastor": {
+   "n": 3,
+   "sexo": "h",
+   "que": "guarda el rebaño",
+   "gesto": "pastor",
+   "clase": "VER",
+   "nota": "E-12: ovejas y cabras."
+  },
+  "aguadora": {
+   "n": 8,
+   "sexo": "m",
+   "que": "lleva agua",
+   "gesto": "sacar",
+   "clase": "VER",
+   "nota": "Los pozos son V-19; que hubiera aguadoras, VER."
+  },
+  "leñador": {
+   "n": 5,
+   "sexo": "h",
+   "que": "trae leña",
+   "gesto": "andar",
+   "clase": "VER",
+   "nota": "INV: alguien traía la leña."
+  }
+ }
+}

@@ -1,0 +1,50 @@
+/** Armas de 1800 a la vista: la de quien juega, el fogonazo, el humo y las manchas del suelo. Las reglas están en sim/combate.ts. */
+import * as THREE from 'three';
+import { mergeGeometries } from 'three/addons/utils/BufferGeometryUtils.js';
+import type { Arma, Suceso } from '../sim/combate.ts';
+import { V } from './modelos.ts';
+import { conLumbre } from './lumbre.ts';
+const tinta = (g: THREE.BufferGeometry, c: number): THREE.BufferGeometry => { const q = g.index ? g.toNonIndexed() : g, n = q.getAttribute('position').count, a = new Float32Array(n * 3), k = new THREE.Color(c); q.deleteAttribute('uv'); for (let i = 0; i < n; i++) k.toArray(a, i * 3); q.setAttribute('color', new THREE.BufferAttribute(a, 3)); return q; };
+const vara = (a: THREE.Vector3, b: THREE.Vector3, r1: number, r2: number, c: number, n = 12): THREE.BufferGeometry => { const d = b.clone().sub(a), g = new THREE.CylinderGeometry(r2, r1, d.length(), n); g.translate(0, d.length() / 2, 0); g.applyQuaternion(new THREE.Quaternion().setFromUnitVectors(V(0, 1, 0), d.normalize())); g.translate(a.x, a.y, a.z); return tinta(g, c); };
+const caja = (x: number, y: number, z: number, w: number, h: number, d: number, c: number, giro = 0): THREE.BufferGeometry => tinta(new THREE.BoxGeometry(w, h, d).rotateZ(giro).translate(x, y, z), c), MADERA = 0x5a3b26, HIERRO = 0x7c7d80, LATON = 0xa8864a;
+/** De la culata a la boca, por +Y. La derecha agarra a .36 y la izquierda a .74; el gatillo queda hacia −X. */
+export function geoArma(k: Arma): THREE.BufferGeometry {
+  const corta = k === 'pistola', fin = k === 'fusil' ? 1.44 : k === 'escopeta' ? 1.32 : k === 'trabuco' ? .98 : .66, r = k === 'trabuco' ? .02 : k === 'escopeta' ? .0135 : .0125;
+  const p = [vara(V(-.012, .36, 0), V(0, corta ? .56 : fin * .86, 0), .022, .017, MADERA), vara(V(.012, .36, 0), V(.012, fin, 0), r, r * .86, HIERRO, 14), caja(.002, .385, .019, .022, .1, .006, HIERRO), caja(.02, .378, .024, .007, .034, .008, HIERRO, .55), caja(.021, .416, .021, .005, .02, .012, HIERRO, -.35), caja(.012, .4, .023, .008, .016, .008, HIERRO), vara(V(-.026, .30, 0), V(-.05, .345, 0), .003, .003, LATON, 5), vara(V(-.05, .345, 0), V(-.03, .40, 0), .003, .003, LATON, 5)];
+  if (corta) p.push(vara(V(-.012, .37, 0), V(-.075, .27, 0), .02, .017, MADERA), vara(V(-.075, .27, 0), V(-.09, .25, 0), .022, .02, LATON)); else p.push(vara(V(-.055, .02, 0), V(-.012, .36, 0), .031, .021, MADERA), caja(-.056, .012, 0, .062, .016, .044, LATON, .12));
+  if (k === 'trabuco') p.push(vara(V(.012, .86, 0), V(.012, 1.0, 0), .019, .038, LATON, 18)); if (k === 'fusil') { for (const y of [.72, 1.02, 1.24]) p.push(vara(V(.006, y, 0), V(.006, y + .024, 0), .0215, .0215, LATON)); p.push(vara(V(.012, 1.37, 0), V(.012, 1.46, 0), .0145, .0145, HIERRO), vara(V(.03, 1.44, 0), V(.03, 1.86, 0), .008, .0018, 0xb9bbbd, 4)); } if (!corta) p.push(vara(V(-.012, .5, 0), V(-.004, fin * .9, 0), .0035, .0035, HIERRO, 5));
+  return mergeGeometries(p.map((g) => g.index ? g.toNonIndexed() : g))!;
+}
+const NH = 260;
+export class Armas {
+  readonly grupo = new THREE.Group(); readonly mia: Partial<Record<Arma, THREE.Mesh>> = {}; private readonly humo: THREE.Points; private readonly p = new Float32Array(NH * 3); private readonly e = new Float32Array(NH * 3); private readonly v = new Float32Array(NH * 3); private i = 0; private readonly fogo: THREE.Mesh; private fogoT = 0; private readonly manchas: THREE.InstancedMesh; private readonly crece: { m: THREE.Vector3; t: number; g: number; r: number }[] = []; private n = 0; private coz = 0; /** Cuánto se apunta, de 0 a 1. */ alza = 0; private readonly boca = new THREE.Vector3();
+  private readonly O = new THREE.Vector3(); private readonly D = new THREE.Vector3(); private readonly M = new THREE.Matrix4();
+  constructor(armas: Arma[]) {
+    const mat = conLumbre(new THREE.MeshStandardMaterial({ vertexColors: true, roughness: .5, metalness: .25 })); for (const k of armas) { const m = new THREE.Mesh(geoArma(k), mat); m.castShadow = true; m.visible = false; m.frustumCulled = false; this.mia[k] = m; this.grupo.add(m); }
+    const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.BufferAttribute(this.p, 3)); g.setAttribute('e', new THREE.BufferAttribute(this.e, 3));
+    this.humo = new THREE.Points(g, new THREE.ShaderMaterial({ transparent: true, depthWrite: false, uniforms: { alto: { value: 900 }, luz: { value: 1 } }, vertexShader: 'attribute vec3 e;varying float a,s;uniform float alto;void main(){vec4 m=modelViewMatrix*vec4(position,1.);gl_Position=projectionMatrix*m;float k=1.-e.x;a=e.x>0.?.42*e.y*min(1.,k*14.)*e.x*e.x:0.;s=e.z;gl_PointSize=a>0.?min(420.,alto*(.22+k*1.7)/max(.5,-m.z)):0.;a*=smoothstep(.3,1.4,-m.z);}', fragmentShader: 'varying float a,s;uniform float luz;void main(){vec2 q=gl_PointCoord-.5;float d=length(q)*2.;d+=.16*sin(q.x*19.+s*40.)*sin(q.y*17.+s*23.);if(d>1.||a<=0.)discard;gl_FragColor=vec4(vec3(.74,.72,.68)*luz,a*(1.-d)*(1.-d*.4));\n#include <tonemapping_fragment>\n#include <colorspace_fragment>\n}' })); this.humo.frustumCulled = false; this.grupo.add(this.humo);
+    const f = new THREE.ConeGeometry(.13, .62, 9, 1, true).translate(0, .31, 0); this.fogo = new THREE.Mesh(mergeGeometries([f.toNonIndexed(), new THREE.SphereGeometry(.11, 10, 8).toNonIndexed()])!, new THREE.MeshBasicMaterial({ color: new THREE.Color(9, 4.6, 1.5), transparent: true, opacity: .9, blending: THREE.AdditiveBlending, depthWrite: false, side: THREE.DoubleSide })); this.fogo.visible = false; this.fogo.frustumCulled = false; this.grupo.add(this.fogo);
+    // La mancha: un borde irregular, sin más
+    const c = document.createElement('canvas'); c.width = c.height = 128; const x = c.getContext('2d')!, G = x.createRadialGradient(64, 64, 6, 64, 64, 60); G.addColorStop(0, 'rgba(255,255,255,1)'); G.addColorStop(.72, 'rgba(255,255,255,.96)'); G.addColorStop(1, 'rgba(255,255,255,0)'); x.fillStyle = G; x.beginPath(); for (let k = 0; k <= 60; k++) { const a = k / 60 * 6.283, r = 48 + 7 * Math.sin(a * 3 + 1) + 4 * Math.sin(a * 7); x.lineTo(64 + Math.cos(a) * r, 64 + Math.sin(a) * r); } x.fill();
+    this.manchas = new THREE.InstancedMesh(new THREE.PlaneGeometry(1, 1).rotateX(-Math.PI / 2), new THREE.MeshStandardMaterial({ color: 0x3a0d0a, alphaMap: new THREE.CanvasTexture(c), transparent: true, roughness: .55, depthWrite: false, polygonOffset: true, polygonOffsetFactor: -4, polygonOffsetUnits: -4 }), 28); this.manchas.count = 0; this.manchas.frustumCulled = false; this.manchas.receiveShadow = true; this.grupo.add(this.manchas);
+  }
+  /** Para preparar los sombreadores de antemano. */
+  muestra(si: boolean): void { this.manchas.count = si ? 1 : this.n; this.fogo.visible = si; for (const m of Object.values(this.mia)) m.visible = si; }
+  limpia(): void { this.n = this.manchas.count = 0; this.crece.length = 0; this.e.fill(0); }
+  suceso(s: Suceso, suelo: number): void {
+    if (s.t === 'tiro') { const m = s.mio && this.alza > .3 ? this.boca : this.O.set(s.x + Math.cos(s.a) * .95, s.z, -(s.y + Math.sin(s.a) * .95)); this.fogo.position.copy(m); this.fogo.quaternion.setFromUnitVectors(V(0, 1, 0), V(Math.cos(s.a), 0, -Math.sin(s.a))); this.fogoT = .07; if (s.mio) this.coz = 1; for (let k = 0; k < 26; k++) { const i = this.i = (this.i + 1) % NH, u = k / 26; this.p.set([m.x + Math.cos(s.a) * u * .5, m.y + (Math.random() - .5) * .1, m.z - Math.sin(s.a) * u * .5], i * 3); const w = 2.8 * (1 - u * .85); this.v.set([Math.cos(s.a) * w + (Math.random() - .5) * .9, .05 + Math.random() * .42, -Math.sin(s.a) * w + (Math.random() - .5) * .9], i * 3); this.e.set([1, .6 + Math.random() * .5, Math.random()], i * 3); } }
+    if (s.t === 'sangre') { const k = this.crece.length >= 28 ? this.crece.shift()! : { m: new THREE.Vector3(), t: 0, g: 0, r: 0 }; k.m.set(s.x + Math.cos(s.a) * .55, suelo + .02, -(s.y + Math.sin(s.a) * .55)); k.t = 0; k.g = Math.random() * 6.28; k.r = .34 + Math.random() * .22; this.crece.push(k); }
+  }
+  /** Coloca el arma en las manos, o ante los ojos. */
+  enMano(k: Arma | null, der: THREE.Vector3 | null, izq: THREE.Vector3 | null, cam: THREE.PerspectiveCamera, dt: number, recarga: number): void {
+    this.coz = Math.max(0, this.coz - dt * 4.5); for (const [n, m] of Object.entries(this.mia)) m.visible = n === k; const m = k && this.mia[k]; if (!m || !k) return; const Y = V(0, 1, 0);
+    if (der && izq) { this.D.copy(izq).sub(der).normalize(); m.quaternion.setFromUnitVectors(Y, this.D); m.position.copy(der).addScaledVector(this.D, -.36 - this.coz * .07); }
+    else { const a = this.alza, corta = k === 'pistola', p = this.O.set(.19 * (1 - a) + .012 * a, -.27 * (1 - a) - (corta ? .13 : .105) * a - recarga * .16, corta ? -.18 : .06 + this.coz * .1); this.D.set((-.16 - recarga * .3) * (1 - a), .12 * (1 - a) + this.coz * .1 + recarga * .55, -1).normalize(); m.quaternion.setFromUnitVectors(Y, this.D).premultiply(cam.quaternion); m.position.copy(p).applyMatrix4(cam.matrixWorld); }
+    m.updateMatrixWorld(); this.boca.set(.012, k === 'fusil' ? 1.44 : k === 'escopeta' ? 1.32 : k === 'trabuco' ? 1 : .66, 0).applyMatrix4(m.matrixWorld);
+  }
+  actualizar(dt: number, alto: number, luz: number): void {
+    const U = (this.humo.material as THREE.ShaderMaterial).uniforms; U.alto.value = alto; U.luz.value = luz; let hay = false; for (let i = 0; i < NH; i++) if (this.e[i * 3] > 0) { hay = true; this.e[i * 3] -= dt / 3.6; const f = Math.max(0, 1 - dt * 1.7); for (let k = 0; k < 3; k++) { this.p[i * 3 + k] += this.v[i * 3 + k] * dt; if (k !== 1) this.v[i * 3 + k] *= f; } } if (hay) this.humo.geometry.attributes.position.needsUpdate = this.humo.geometry.attributes.e.needsUpdate = true;
+    this.fogoT -= dt; this.fogo.visible = this.fogoT > 0; if (this.fogo.visible) this.fogo.scale.setScalar(.7 + Math.random() * .6);
+    this.crece.forEach((k, i) => { k.t += dt; const s = k.r * 2 * Math.min(1, .25 + k.t * .22); this.manchas.setMatrixAt(i, this.M.makeRotationY(k.g).scale(this.D.set(s, 1, s)).setPosition(k.m)); }); this.n = this.manchas.count = this.crece.length; if (this.n) this.manchas.instanceMatrix.needsUpdate = true;
+  }
+}

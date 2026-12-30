@@ -1,0 +1,42 @@
+{
+ "nota": "Edificios y lugares singulares de 1802-1813. Sitio fácil de corregir: después, ejecutar herramientas/mapa/villa.py y campo.py. 'punto' marca la casa más cercana del parcelario. Fuentes: Corografía de 1802 (V-19 a V-24), Madoz y normas urbanísticas de 1998 (V-38 a V-46).",
+ "convento": { "clase": "VER", "nota": "Santa Clara. Las normas de 1998 sitúan sus restos entre la plaza y la calle Monjas. El contorno es aproximado", "alto": 8.2, "poligono": [[652,553],[660,531],[672,529],[697,545],[717,546],[695,567],[673,579],[659,569]] },
+ "marcas": [
+  { "id": "consistorio", "punto": [690,485], "alto": 8.4, "clase": "VER", "nota": "La Corografía lo pone en el lado sur, con balconaje; el ayuntamiento actual, de sillería, está en esa esquina" },
+  { "id": "silleria", "punto": [613,366], "alto": 6.6, "clase": "VER", "nota": "Derecha de Salamanca 22 a 32: hilera de casas del siglo XVIII, de sillería dorada" },
+  { "id": "silleria", "punto": [609,357], "alto": 6.6, "clase": "VER", "nota": "Ídem" },
+  { "id": "silleria", "punto": [603,346], "alto": 6.8, "clase": "VER", "nota": "N.º 26: escudo y balcones" },
+  { "id": "silleria", "punto": [598,336], "alto": 6.6, "clase": "VER", "nota": "Ídem" },
+  { "id": "silleria", "punto": [596,328], "alto": 6.6, "clase": "VER", "nota": "Ídem" },
+  { "id": "silleria", "punto": [632,376], "alto": 6.8, "clase": "VER", "nota": "Derecha de Salamanca 25: esquina, dintel labrado" },
+  { "id": "silleria", "punto": [619,350], "alto": 6.4, "clase": "VER", "nota": "Derecha de Salamanca 33" },
+  { "id": "silleria", "punto": [604,319], "alto": 6.4, "clase": "VER", "nota": "Derecha de Salamanca 37" },
+  { "id": "silleria", "punto": [701,503], "alto": 6.6, "clase": "VER", "nota": "Derecha de Toro 2" },
+  { "id": "silleria", "punto": [710,512], "alto": 6.6, "clase": "VER", "nota": "Derecha de Toro 4" },
+  { "id": "silleria", "punto": [809,482], "alto": 6.8, "clase": "VER", "nota": "Molinos 1 a 5: casa noble de los siglos XVII y XVIII" },
+  { "id": "silleria", "punto": [861.5,539.8], "alto": 6.6, "clase": "VER", "nota": "Molinos 20, la casa de teléfonos: de piedra, según testimonio local. El Catastro da 1900 como año, así que en 1808 podría no estar así" },
+  {"id": null, "punto": [552, 447], "alto": 3.15, "clase": "INV", "nota": "Cuadras bajas de la plumilla de la calle con San Juan al fondo (V-64)"},
+  {"id": null, "punto": [558, 434], "alto": 3.25, "clase": "INV", "nota": "Ídem"}
+ ],
+ "casas": [
+  { "p": [[659,485],[645,468],[653,461],[665,479]], "h": 5.4, "clase": "VER", "nota": "Remate del lado suroeste de la plaza: está en la foto de 1956 y no en el Catastro de hoy" },
+  { "id": "molino", "p": [[64,-71],[75,-74],[78,-61],[67,-58]], "h": 4.6, "clase": "VER", "nota": "Molino de las fuentes Cohahices (V-24, V-39): en 1956 hay un edificio aquí" }
+ ],
+ "soportales": [
+  { "linea": [[661,523.5],[691,498.5]], "clase": "VER", "nota": "Dos lados con soportal en 1802 (V-20) y también en 1998 (V-42). Que fueran los dos largos es lo más probable" },
+  { "linea": [[659.5,486.5],[633.5,507.5]], "clase": "VER", "nota": "Ídem" }
+ ],
+ "fuentes": [ { "punto": [62,-104], "clase": "VER", "nota": "Fuentes Cohahices: manantiales dibujados en el mapa topográfico antiguo, a unos 440 m de las casas" } ],
+ "pozos": { "nota": "Veinte pozos en 1802 (V-19): el número es DOC; los sitios, INV. Dos están en vida.json; estos 18 completan la cuenta", "puntos": [[645.0, 507.0], [795.0, 440.0], [590.0, 524.0], [564.0, 427.0], [563.2, 637.4], [843.5, 462.3], [466.7, 208.1], [507.1, 177.8], [592.3, 384.4], [795.0, 399.2], [836.1, 369.1], [482.0, 270.2], [482.0, 320.9], [475.7, 372.2], [469.3, 421.0], [530.2, 221.0], [561.0, 258.4], [582.4, 301.8]] },
+ "iglesias": { "nota": "Volúmenes para dibujar. Medidas del LiDAR del IGN de 2025 (V-48) y formas de fotos del siglo XX: la obra es del XVI al XVIII, así que en 1808 es VER. 'alero' y 'cumbre' en metros sobre el suelo de la puerta; con 'base', el volumen arranca de ahí", "volumenes": [
+  { "de": "santa-maria", "que": "nave", "alero": 17.6, "cumbre": 19.8, "p": [[820.3, 415.5], [839.6, 412.9], [841.6, 427.2], [822.3, 429.9]] },
+  { "de": "santa-maria", "que": "crucero y cabecera", "alero": 17.4, "cumbre": 19.6, "p": [[837.9, 406.4], [852.6, 404.3], [858.6, 408.2], [861.4, 414.0], [861.6, 422.5], [857.6, 428.6], [854.2, 430.2], [841.9, 431.9]] },
+  { "de": "santa-maria", "que": "cimborrio", "base": 16.5, "alero": 21.6, "cumbre": 25, "cuatro": true, "p": [[839.7, 412.3], [853.7, 410.3], [855.7, 424.8], [841.7, 426.8]] },
+  { "de": "santa-maria", "que": "sacristía sur", "alero": 7.6, "cumbre": 9.4, "p": [[837.1, 402], [851.3, 399.8], [852.2, 405.2], [838.2, 407.4]] },
+  { "de": "santa-maria", "que": "anejo este", "alero": 6.6, "cumbre": 8, "p": [[852.4, 403.4], [858.5, 404.3], [862.3, 430.1], [854.3, 430.9]] },
+  { "de": "san-juan", "que": "nave", "alero": 11, "cumbre": 16, "p": [[571.6, 393.6], [585.5, 394.4], [584.1, 417.7], [570.1, 416.8]] },
+  { "de": "san-juan", "que": "crucero", "alero": 15, "cumbre": 16.4, "p": [[584.6, 394.3], [601.6, 395.3], [600.2, 418.6], [583.2, 417.6]] },
+  { "de": "san-juan", "que": "cimborrio", "base": 14.5, "alero": 17.8, "cumbre": 20.2, "cuatro": true, "p": [[585.9, 397.6], [600.7, 398.5], [599.8, 415.0], [584.9, 414.1]] },
+  { "de": "san-juan", "que": "cabecera", "alero": 14.8, "cumbre": 16.8, "p": [[600.4, 396.9], [606.5, 397.3], [605.4, 417.2], [599.2, 416.8]] } ] },
+ "sin_tapia": {"nota": "Tapias que se quitan porque ahí hay una entrada: el compás de Santa Clara (INV)", "puntos": [[683.12, 575.77]]}
+}

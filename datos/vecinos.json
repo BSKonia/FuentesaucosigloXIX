@@ -1,0 +1,1125 @@
+{
+ "nota": "Los diez vecinos de la prueba visual. Todos inventados. 'h' es la hora solar a la que tienen que haber llegado: la salida la calcula sim/vecinos.ts con la ruta, su 'paso' (metros por segundo) y el ritmo del reloj. Sin 'gesto', está dentro de la casa. Los martes hay mercado (V-13). El saludo lleva identificador y sitio para una grabación.",
+ "lugares": {
+  "casa-juana": {
+   "clase": "INV",
+   "nota": "Casa en la calle Monjas.",
+   "puerta": [
+    687.8,
+    576.5
+   ]
+  },
+  "casa-fragua": {
+   "clase": "INV",
+   "nota": "Fragua en la Derecha de Salamanca. Hubo herreros (E-15); el sitio es inventado.",
+   "puerta": [
+    633,
+    405.3
+   ]
+  },
+  "meson": {
+   "clase": "INV",
+   "nota": "Mesón. Se construyó en 1782 (A-18); el sitio es inventado.",
+   "puerta": [
+    711,
+    514.8
+   ]
+  },
+  "casa-sacristan": {
+   "clase": "INV",
+   "nota": "Casa junto a Santa María.",
+   "puerta": [
+    826.5,
+    442.3
+   ]
+  },
+  "casa-blas": {
+   "clase": "INV",
+   "nota": "Casa en Barrionuevo.",
+   "puerta": [
+    617,
+    214.7
+   ]
+  },
+  "casa-alguacil": {
+   "clase": "INV",
+   "nota": "Casa en la Derecha de Toro.",
+   "puerta": [
+    753.6,
+    546.1
+   ]
+  },
+  "tahona": {
+   "clase": "VER",
+   "nota": "Tahona en la calle que hoy lleva ese nombre. Que ya estuviera allí es suposición.",
+   "puerta": [
+    511.6,
+    421.1
+   ]
+  },
+  "casa-viejo": {
+   "clase": "INV",
+   "nota": "Casa en la calle Obispo.",
+   "puerta": [
+    639.9,
+    466.5
+   ]
+  },
+  "casa-ines": {
+   "clase": "INV",
+   "nota": "Casa en la calle Papatos.",
+   "puerta": [
+    690.2,
+    454.6
+   ]
+  },
+  "casa-hortelano": {
+   "clase": "INV",
+   "nota": "Casa en el arrabal de San Pedro, con cuadra para el burro.",
+   "puerta": [
+    538.9,
+    600.1
+   ]
+  },
+  "santa-maria": {
+   "clase": "VER",
+   "nota": "Portada de Santa María. El edificio es el actual.",
+   "puerta": [
+    821.3,
+    422.7
+   ]
+  },
+  "san-juan": {
+   "clase": "VER",
+   "nota": "Entrada de San Juan.",
+   "puerta": [
+    570.9,
+    405.2
+   ]
+  },
+  "pozo-plaza": {
+   "clase": "INV",
+   "nota": "Pozo de la plaza. Hubo veinte en la villa (V-19); el sitio es inventado.",
+   "pozo": [
+    645,
+    507
+   ]
+  },
+  "soportal-viejo": {
+   "clase": "INV",
+   "nota": "Poyo en el soportal de la plaza.",
+   "sitio": [
+    651.4,
+    491.1
+   ],
+   "mira": 51
+  },
+  "soportal-pan": {
+   "clase": "INV",
+   "nota": "Puesto de pan en el soportal.",
+   "sitio": [
+    646.9,
+    495.3
+   ],
+   "mira": 51
+  },
+  "soportal-pan-cliente": {
+   "clase": "INV",
+   "nota": "Delante del puesto de pan.",
+   "sitio": [
+    647.2,
+    496.5
+   ],
+   "mira": 231
+  },
+  "soportal-huerta": {
+   "clase": "INV",
+   "nota": "Puesto de verdura en el otro soportal.",
+   "sitio": [
+    673.6,
+    508.7
+   ],
+   "mira": -130
+  },
+  "corro": {
+   "clase": "INV",
+   "nota": "Donde se esperan los jornaleros a que los llamen.",
+   "sitio": [
+    664,
+    508
+   ],
+   "mira": -60
+  },
+  "pregon-plaza": {
+   "clase": "INV",
+   "nota": "Primer pregón, en la plaza.",
+   "sitio": [
+    672,
+    499
+   ],
+   "mira": 170
+  },
+  "pregon-san-juan": {
+   "clase": "INV",
+   "nota": "Segundo pregón, en el campo de San Juan.",
+   "sitio": [
+    566,
+    424
+   ],
+   "mira": -60
+  },
+  "pregon-santa-maria": {
+   "clase": "INV",
+   "nota": "Tercer pregón, ante Santa María.",
+   "sitio": [
+    796,
+    422
+   ],
+   "mira": 0
+  },
+  "tajo": {
+   "clase": "INV",
+   "nota": "Tierra donde trabaja Blas, al oeste de las casas.",
+   "campo": [
+    455,
+    560
+   ],
+   "busca": [
+    "trigo",
+    "cebada",
+    "garbanzo",
+    "rastrojo",
+    "gavillas",
+    "barbecho"
+   ]
+  },
+  "huerta": {
+   "clase": "VER",
+   "nota": "La vega de huertas sale de la foto de 1956; la parcela es inventada.",
+   "campo": [
+    490,
+    585
+   ],
+   "busca": [
+    "huerta"
+   ]
+  }
+ },
+ "vecinos": [
+  {
+   "id": "juana",
+   "nombre": "Juana",
+   "oficio": "aguadora",
+   "clase": "INV",
+   "nota": "Personaje inventado. El pozo de la plaza le da oficio.",
+   "cuerpo": "mujer",
+   "ropa": "#5a6d84",
+   "paso": 1.15,
+   "saludo": {
+    "id": "saludo-juana",
+    "texto": "Buenos días nos dé Dios.",
+    "audio": null
+   },
+   "dias": {
+    "diario": [
+     {
+      "h": 5.6,
+      "en": "casa-juana",
+      "que": "se levanta"
+     },
+     {
+      "h": 6.6,
+      "en": "pozo-plaza",
+      "que": "saca agua",
+      "gesto": "sacar"
+     },
+     {
+      "h": 7.2,
+      "en": "meson",
+      "que": "lleva agua al mesón",
+      "lleva": "cantaro"
+     },
+     {
+      "h": 8,
+      "en": "pozo-plaza",
+      "que": "vuelve a sacar agua",
+      "gesto": "sacar"
+     },
+     {
+      "h": 8.9,
+      "en": "casa-juana",
+      "que": "lleva agua a casa",
+      "lleva": "cantaro"
+     },
+     {
+      "h": 11,
+      "en": "pozo-plaza",
+      "que": "saca agua",
+      "gesto": "sacar"
+     },
+     {
+      "h": 11.8,
+      "en": "casa-ines",
+      "que": "lleva agua a la señora Inés",
+      "lleva": "cantaro"
+     },
+     {
+      "h": 13,
+      "en": "casa-juana",
+      "que": "come en casa"
+     },
+     {
+      "h": 17,
+      "en": "pozo-plaza",
+      "que": "saca agua",
+      "gesto": "sacar"
+     },
+     {
+      "h": 17.7,
+      "en": "meson",
+      "que": "lleva agua al mesón",
+      "lleva": "cantaro"
+     },
+     {
+      "h": 19.6,
+      "en": "casa-juana",
+      "que": "está en casa"
+     }
+    ],
+    "domingo": [
+     {
+      "h": 6,
+      "en": "casa-juana",
+      "que": "se levanta"
+     },
+     {
+      "h": 7.2,
+      "en": "pozo-plaza",
+      "que": "saca agua",
+      "gesto": "sacar"
+     },
+     {
+      "h": 8,
+      "en": "casa-juana",
+      "que": "lleva agua a casa",
+      "lleva": "cantaro"
+     },
+     {
+      "h": 10,
+      "en": "santa-maria",
+      "que": "oye misa"
+     },
+     {
+      "h": 12.4,
+      "en": "casa-juana",
+      "que": "come en casa"
+     },
+     {
+      "h": 20,
+      "en": "casa-juana",
+      "que": "está en casa"
+     }
+    ]
+   }
+  },
+  {
+   "id": "fermin",
+   "nombre": "Fermín",
+   "oficio": "herrero",
+   "clase": "INV",
+   "nota": "Personaje inventado. Hubo herreros en la villa (E-15).",
+   "cuerpo": "hombre",
+   "ropa": "#5c4a3a",
+   "paso": 1.2,
+   "saludo": {
+    "id": "saludo-fermin",
+    "texto": "¿Qué, cojea la mula?",
+    "audio": null
+   },
+   "dias": {
+    "diario": [
+     {
+      "h": 5.8,
+      "en": "casa-fragua",
+      "que": "enciende la fragua"
+     },
+     {
+      "h": 6.6,
+      "en": "casa-fragua",
+      "que": "forja a la puerta",
+      "gesto": "martillar"
+     },
+     {
+      "h": 12.5,
+      "en": "casa-fragua",
+      "que": "come en casa"
+     },
+     {
+      "h": 14.5,
+      "en": "casa-fragua",
+      "que": "forja a la puerta",
+      "gesto": "martillar"
+     },
+     {
+      "h": 19,
+      "en": "meson",
+      "que": "bebe un vaso"
+     },
+     {
+      "h": 20.8,
+      "en": "casa-fragua",
+      "que": "está en casa"
+     }
+    ],
+    "domingo": [
+     {
+      "h": 6.5,
+      "en": "casa-fragua",
+      "que": "se levanta"
+     },
+     {
+      "h": 10,
+      "en": "san-juan",
+      "que": "oye misa"
+     },
+     {
+      "h": 12.2,
+      "en": "meson",
+      "que": "bebe un vaso"
+     },
+     {
+      "h": 14,
+      "en": "casa-fragua",
+      "que": "come en casa"
+     },
+     {
+      "h": 20,
+      "en": "casa-fragua",
+      "que": "está en casa"
+     }
+    ]
+   }
+  },
+  {
+   "id": "teresa",
+   "nombre": "Teresa",
+   "oficio": "mesonera",
+   "clase": "INV",
+   "nota": "Personaje inventado; el mesón también lo es salvo su existencia (A-18).",
+   "cuerpo": "moza",
+   "ropa": "#8f5b4c",
+   "paso": 1.2,
+   "saludo": {
+    "id": "saludo-teresa",
+    "texto": "Hay sitio en la cuadra, si lo quieres.",
+    "audio": null
+   },
+   "dias": {
+    "diario": [
+     {
+      "h": 5,
+      "en": "meson",
+      "que": "enciende la lumbre"
+     },
+     {
+      "h": 6.8,
+      "en": "meson",
+      "que": "barre la puerta",
+      "gesto": "barrer"
+     },
+     {
+      "h": 7.8,
+      "en": "meson",
+      "que": "atiende el mesón"
+     },
+     {
+      "h": 9.2,
+      "en": "soportal-pan-cliente",
+      "que": "compra pan",
+      "gesto": "hablar"
+     },
+     {
+      "h": 9.9,
+      "en": "meson",
+      "que": "guisa",
+      "lleva": "cesta"
+     },
+     {
+      "h": 16,
+      "en": "meson",
+      "que": "toma el aire a la puerta",
+      "gesto": "quieto"
+     },
+     {
+      "h": 16.8,
+      "en": "meson",
+      "que": "atiende el mesón"
+     }
+    ],
+    "domingo": [
+     {
+      "h": 6,
+      "en": "meson",
+      "que": "atiende el mesón"
+     },
+     {
+      "h": 9,
+      "en": "meson",
+      "que": "barre la puerta",
+      "gesto": "barrer"
+     },
+     {
+      "h": 9.6,
+      "en": "meson",
+      "que": "atiende el mesón"
+     },
+     {
+      "h": 16,
+      "en": "meson",
+      "que": "toma el aire a la puerta",
+      "gesto": "quieto"
+     },
+     {
+      "h": 17,
+      "en": "meson",
+      "que": "atiende el mesón"
+     }
+    ]
+   }
+  },
+  {
+   "id": "anselmo",
+   "nombre": "Anselmo",
+   "oficio": "sacristán",
+   "clase": "INV",
+   "nota": "Personaje inventado. Hubo sacristanes (E-14).",
+   "cuerpo": "hombre",
+   "ropa": "#3b3835",
+   "paso": 1.1,
+   "saludo": {
+    "id": "saludo-anselmo",
+    "texto": "Con Dios.",
+    "audio": null
+   },
+   "dias": {
+    "diario": [
+     {
+      "h": 5.2,
+      "en": "casa-sacristan",
+      "que": "se levanta"
+     },
+     {
+      "h": 5.9,
+      "en": "santa-maria",
+      "que": "abre la iglesia y toca"
+     },
+     {
+      "h": 8,
+      "en": "santa-maria",
+      "que": "barre el atrio",
+      "gesto": "barrer"
+     },
+     {
+      "h": 9,
+      "en": "casa-sacristan",
+      "que": "almuerza"
+     },
+     {
+      "h": 11.8,
+      "en": "santa-maria",
+      "que": "toca a mediodía"
+     },
+     {
+      "h": 13,
+      "en": "casa-sacristan",
+      "que": "come en casa"
+     },
+     {
+      "h": 16.4,
+      "en": "soportal-viejo",
+      "que": "habla con el tío Marcos",
+      "gesto": "hablar"
+     },
+     {
+      "h": 19,
+      "en": "santa-maria",
+      "que": "toca a la oración"
+     },
+     {
+      "h": 20.4,
+      "en": "casa-sacristan",
+      "que": "está en casa"
+     }
+    ],
+    "domingo": [
+     {
+      "h": 5.2,
+      "en": "casa-sacristan",
+      "que": "se levanta"
+     },
+     {
+      "h": 6,
+      "en": "santa-maria",
+      "que": "abre la iglesia y toca"
+     },
+     {
+      "h": 8.4,
+      "en": "santa-maria",
+      "que": "barre el atrio",
+      "gesto": "barrer"
+     },
+     {
+      "h": 9.2,
+      "en": "santa-maria",
+      "que": "prepara la misa"
+     },
+     {
+      "h": 13,
+      "en": "casa-sacristan",
+      "que": "come en casa"
+     },
+     {
+      "h": 19,
+      "en": "santa-maria",
+      "que": "toca a la oración"
+     },
+     {
+      "h": 20.4,
+      "en": "casa-sacristan",
+      "que": "está en casa"
+     }
+    ]
+   }
+  },
+  {
+   "id": "blas",
+   "nombre": "Blas",
+   "oficio": "jornalero",
+   "clase": "INV",
+   "nota": "Personaje inventado.",
+   "cuerpo": "jornalero",
+   "ropa": "#9a7f60",
+   "paso": 1.3,
+   "saludo": {
+    "id": "saludo-blas",
+    "texto": "A ver si hoy hay jornal.",
+    "audio": null
+   },
+   "dias": {
+    "diario": [
+     {
+      "h": 4,
+      "en": "casa-blas",
+      "que": "se levanta"
+     },
+     {
+      "h": 5.9,
+      "en": "corro",
+      "que": "espera a que lo llamen",
+      "gesto": "quieto"
+     },
+     {
+      "h": 8,
+      "en": "tajo",
+      "que": "trabaja la tierra",
+      "gesto": "labor"
+     },
+     {
+      "h": 17,
+      "en": "tajo",
+      "que": "recoge la herramienta",
+      "gesto": "quieto"
+     },
+     {
+      "h": 19.6,
+      "en": "casa-blas",
+      "que": "está en casa"
+     }
+    ],
+    "domingo": [
+     {
+      "h": 6.5,
+      "en": "casa-blas",
+      "que": "se levanta"
+     },
+     {
+      "h": 10,
+      "en": "san-juan",
+      "que": "oye misa"
+     },
+     {
+      "h": 12,
+      "en": "corro",
+      "que": "habla en la plaza",
+      "gesto": "hablar"
+     },
+     {
+      "h": 14.6,
+      "en": "casa-blas",
+      "que": "come en casa"
+     },
+     {
+      "h": 20,
+      "en": "casa-blas",
+      "que": "está en casa"
+     }
+    ]
+   }
+  },
+  {
+   "id": "lucas",
+   "nombre": "Lucas",
+   "oficio": "alguacil y pregonero",
+   "clase": "INV",
+   "nota": "Personaje inventado. El alguacil hacía de pregonero (E-13).",
+   "cuerpo": "hombre",
+   "ropa": "#66758a",
+   "paso": 1.2,
+   "saludo": {
+    "id": "saludo-lucas",
+    "texto": "¿Traes los papeles en regla?",
+    "audio": null
+   },
+   "dias": {
+    "diario": [
+     {
+      "h": 6.6,
+      "en": "casa-alguacil",
+      "que": "se levanta"
+     },
+     {
+      "h": 8.6,
+      "en": "pregon-plaza",
+      "que": "echa el pregón",
+      "gesto": "pregonar"
+     },
+     {
+      "h": 10,
+      "en": "pregon-san-juan",
+      "que": "echa el pregón",
+      "gesto": "pregonar"
+     },
+     {
+      "h": 12,
+      "en": "pregon-santa-maria",
+      "que": "echa el pregón",
+      "gesto": "pregonar"
+     },
+     {
+      "h": 13.6,
+      "en": "casa-alguacil",
+      "que": "come en casa"
+     },
+     {
+      "h": 16.6,
+      "en": "pregon-plaza",
+      "que": "ronda la plaza",
+      "gesto": "quieto"
+     },
+     {
+      "h": 18.2,
+      "en": "meson",
+      "que": "bebe un vaso"
+     },
+     {
+      "h": 20.6,
+      "en": "casa-alguacil",
+      "que": "está en casa"
+     }
+    ],
+    "martes": [
+     {
+      "h": 6,
+      "en": "casa-alguacil",
+      "que": "se levanta"
+     },
+     {
+      "h": 7.6,
+      "en": "pregon-plaza",
+      "que": "vigila el mercado",
+      "gesto": "quieto"
+     },
+     {
+      "h": 9,
+      "en": "pregon-plaza",
+      "que": "echa el pregón",
+      "gesto": "pregonar"
+     },
+     {
+      "h": 9.8,
+      "en": "pregon-plaza",
+      "que": "vigila el mercado",
+      "gesto": "quieto"
+     },
+     {
+      "h": 14,
+      "en": "casa-alguacil",
+      "que": "come en casa"
+     },
+     {
+      "h": 17,
+      "en": "pregon-plaza",
+      "que": "ronda la plaza",
+      "gesto": "quieto"
+     },
+     {
+      "h": 20.2,
+      "en": "casa-alguacil",
+      "que": "está en casa"
+     }
+    ],
+    "domingo": [
+     {
+      "h": 6.6,
+      "en": "casa-alguacil",
+      "que": "se levanta"
+     },
+     {
+      "h": 10,
+      "en": "santa-maria",
+      "que": "oye misa"
+     },
+     {
+      "h": 12,
+      "en": "pregon-plaza",
+      "que": "echa el pregón",
+      "gesto": "pregonar"
+     },
+     {
+      "h": 13.4,
+      "en": "casa-alguacil",
+      "que": "come en casa"
+     },
+     {
+      "h": 20,
+      "en": "casa-alguacil",
+      "que": "está en casa"
+     }
+    ]
+   }
+  },
+  {
+   "id": "petra",
+   "nombre": "Petra",
+   "oficio": "panadera",
+   "clase": "INV",
+   "nota": "Personaje inventado.",
+   "cuerpo": "mujer",
+   "ropa": "#98804f",
+   "paso": 1.15,
+   "saludo": {
+    "id": "saludo-petra",
+    "texto": "Pan de hoy, recién hecho.",
+    "audio": null
+   },
+   "dias": {
+    "diario": [
+     {
+      "h": 3.5,
+      "en": "tahona",
+      "que": "cuece el pan"
+     },
+     {
+      "h": 7.6,
+      "en": "soportal-pan",
+      "que": "vende pan",
+      "gesto": "vender",
+      "lleva": "cesta"
+     },
+     {
+      "h": 12.4,
+      "en": "tahona",
+      "que": "come en casa"
+     },
+     {
+      "h": 17,
+      "en": "tahona",
+      "que": "toma el aire a la puerta",
+      "gesto": "quieto"
+     },
+     {
+      "h": 18,
+      "en": "tahona",
+      "que": "amasa para mañana"
+     }
+    ],
+    "domingo": [
+     {
+      "h": 4,
+      "en": "tahona",
+      "que": "cuece el pan"
+     },
+     {
+      "h": 10,
+      "en": "san-juan",
+      "que": "oye misa"
+     },
+     {
+      "h": 12.4,
+      "en": "tahona",
+      "que": "come en casa"
+     },
+     {
+      "h": 17,
+      "en": "tahona",
+      "que": "toma el aire a la puerta",
+      "gesto": "quieto"
+     },
+     {
+      "h": 18.4,
+      "en": "tahona",
+      "que": "amasa para mañana"
+     }
+    ]
+   }
+  },
+  {
+   "id": "marcos",
+   "nombre": "Tío Marcos",
+   "oficio": "labrador viejo",
+   "clase": "INV",
+   "nota": "Personaje inventado.",
+   "cuerpo": "viejo",
+   "ropa": "#857663",
+   "paso": 0.75,
+   "saludo": {
+    "id": "saludo-marcos",
+    "texto": "Tú no eres de aquí.",
+    "audio": null
+   },
+   "dias": {
+    "diario": [
+     {
+      "h": 6.6,
+      "en": "casa-viejo",
+      "que": "se levanta"
+     },
+     {
+      "h": 8.8,
+      "en": "soportal-viejo",
+      "que": "se sienta al sol",
+      "gesto": "sentado"
+     },
+     {
+      "h": 12.8,
+      "en": "casa-viejo",
+      "que": "come en casa"
+     },
+     {
+      "h": 17,
+      "en": "casa-viejo",
+      "que": "se sienta a la puerta",
+      "gesto": "sentado"
+     },
+     {
+      "h": 19.4,
+      "en": "casa-viejo",
+      "que": "está en casa"
+     }
+    ],
+    "domingo": [
+     {
+      "h": 7,
+      "en": "casa-viejo",
+      "que": "se levanta"
+     },
+     {
+      "h": 10,
+      "en": "san-juan",
+      "que": "oye misa"
+     },
+     {
+      "h": 12.8,
+      "en": "casa-viejo",
+      "que": "come en casa"
+     },
+     {
+      "h": 16.5,
+      "en": "soportal-viejo",
+      "que": "se sienta al fresco",
+      "gesto": "sentado"
+     },
+     {
+      "h": 19.4,
+      "en": "casa-viejo",
+      "que": "está en casa"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ines",
+   "nombre": "Señora Inés",
+   "oficio": "hilandera",
+   "clase": "INV",
+   "nota": "Personaje inventado.",
+   "cuerpo": "vieja",
+   "ropa": "#70566a",
+   "paso": 0.85,
+   "saludo": {
+    "id": "saludo-ines",
+    "texto": "Pasa, hijo, que no muerdo.",
+    "audio": null
+   },
+   "dias": {
+    "diario": [
+     {
+      "h": 6.4,
+      "en": "casa-ines",
+      "que": "se levanta"
+     },
+     {
+      "h": 8.8,
+      "en": "casa-ines",
+      "que": "hila a la puerta",
+      "gesto": "hilar"
+     },
+     {
+      "h": 12.6,
+      "en": "casa-ines",
+      "que": "come en casa"
+     },
+     {
+      "h": 16.2,
+      "en": "casa-ines",
+      "que": "hila a la puerta",
+      "gesto": "hilar"
+     },
+     {
+      "h": 18.6,
+      "en": "casa-ines",
+      "que": "está en casa"
+     }
+    ],
+    "domingo": [
+     {
+      "h": 6.8,
+      "en": "casa-ines",
+      "que": "se levanta"
+     },
+     {
+      "h": 10,
+      "en": "santa-maria",
+      "que": "oye misa"
+     },
+     {
+      "h": 12.9,
+      "en": "casa-ines",
+      "que": "come en casa"
+     },
+     {
+      "h": 17,
+      "en": "casa-ines",
+      "que": "toma el aire a la puerta",
+      "gesto": "quieto"
+     },
+     {
+      "h": 19,
+      "en": "casa-ines",
+      "que": "está en casa"
+     }
+    ]
+   }
+  },
+  {
+   "id": "gil",
+   "nombre": "Gil",
+   "oficio": "hortelano",
+   "clase": "INV",
+   "nota": "Personaje inventado.",
+   "cuerpo": "viejo",
+   "ropa": "#a8937a",
+   "paso": 1.1,
+   "saludo": {
+    "id": "saludo-gil",
+    "texto": "Cuidado con el burro, que tira.",
+    "audio": null
+   },
+   "burro": true,
+   "dias": {
+    "diario": [
+     {
+      "h": 4.8,
+      "en": "casa-hortelano",
+      "que": "se levanta"
+     },
+     {
+      "h": 6.2,
+      "en": "huerta",
+      "que": "cava la huerta",
+      "gesto": "cavar"
+     },
+     {
+      "h": 11.8,
+      "en": "casa-hortelano",
+      "que": "come en casa"
+     },
+     {
+      "h": 16,
+      "en": "huerta",
+      "que": "riega y cava",
+      "gesto": "cavar"
+     },
+     {
+      "h": 19.8,
+      "en": "casa-hortelano",
+      "que": "está en casa"
+     }
+    ],
+    "martes": [
+     {
+      "h": 5,
+      "en": "casa-hortelano",
+      "que": "carga el burro"
+     },
+     {
+      "h": 7.8,
+      "en": "soportal-huerta",
+      "que": "vende verdura en el mercado",
+      "gesto": "vender",
+      "lleva": "cesta"
+     },
+     {
+      "h": 14,
+      "en": "casa-hortelano",
+      "que": "come en casa"
+     },
+     {
+      "h": 17,
+      "en": "huerta",
+      "que": "riega y cava",
+      "gesto": "cavar"
+     },
+     {
+      "h": 19.8,
+      "en": "casa-hortelano",
+      "que": "está en casa"
+     }
+    ],
+    "domingo": [
+     {
+      "h": 6.6,
+      "en": "casa-hortelano",
+      "que": "se levanta"
+     },
+     {
+      "h": 8,
+      "en": "huerta",
+      "que": "riega",
+      "gesto": "quieto"
+     },
+     {
+      "h": 12.5,
+      "en": "casa-hortelano",
+      "que": "come en casa"
+     },
+     {
+      "h": 20,
+      "en": "casa-hortelano",
+      "que": "está en casa"
+     }
+    ]
+   }
+  }
+ ]
+}

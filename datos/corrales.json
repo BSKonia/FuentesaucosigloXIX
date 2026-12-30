@@ -1,0 +1,733 @@
+{
+ "nota": "Corrales con ganado, en patios que hoy existen cerrados con tapia. Que hubo corrales y qué ganado había es VER (V-12, E-12); en qué patio, cuántos animales y el portillo es INV. 'portillo' es un punto de la tapia donde se abre el hueco; 'centro' y 'radio', por dónde andan. Las caballerías de los corrales 'mulas' están en animales.json.",
+ "corrales": [
+  {
+   "id": "corral-1",
+   "que": "ovejas",
+   "clase": "INV",
+   "portillo": [
+    744.4,
+    473.5
+   ],
+   "fuera": [
+    743.7,
+    472
+   ],
+   "centro": [
+    744.9,
+    481.1
+   ],
+   "radio": 6,
+   "calle": "iglesia",
+   "ganado": [
+    {
+     "t": "oveja",
+     "n": 16
+    }
+   ]
+  },
+  {
+   "id": "corral-2",
+   "que": "bueyes",
+   "clase": "INV",
+   "portillo": [
+    611.6,
+    358.7
+   ],
+   "fuera": [
+    613.1,
+    358
+   ],
+   "centro": [
+    603.2,
+    357.1
+   ],
+   "radio": 6,
+   "calle": "derecha-salamanca",
+   "ganado": [
+    {
+     "t": "vaca",
+     "n": 4
+    }
+   ]
+  },
+  {
+   "id": "corral-3",
+   "que": "cerdos",
+   "clase": "INV",
+   "portillo": [
+    761.3,
+    565.7
+   ],
+   "fuera": [
+    760.1,
+    564.6
+   ],
+   "centro": [
+    766.8,
+    575.7
+   ],
+   "radio": 5,
+   "calle": "derecha-toro",
+   "ganado": [
+    {
+     "t": "cerdo",
+     "n": 6
+    },
+    {
+     "t": "gallina",
+     "n": 4
+    }
+   ]
+  },
+  {
+   "id": "corral-4",
+   "que": "mulas",
+   "clase": "INV",
+   "portillo": [
+    799.1,
+    597.9
+   ],
+   "fuera": [
+    800,
+    596.6
+   ],
+   "centro": [
+    795.4,
+    601.4
+   ],
+   "radio": 4.5,
+   "calle": "derecha-toro",
+   "ganado": []
+  },
+  {
+   "id": "corral-5",
+   "que": "cabras",
+   "clase": "INV",
+   "portillo": [
+    543.6,
+    243.7
+   ],
+   "fuera": [
+    544.8,
+    242.8
+   ],
+   "centro": [
+    539.8,
+    245.3
+   ],
+   "radio": 3.5,
+   "calle": "derecha-salamanca",
+   "ganado": [
+    {
+     "t": "cabra",
+     "n": 8
+    }
+   ]
+  },
+  {
+   "id": "corral-6",
+   "que": "gallinas",
+   "clase": "INV",
+   "portillo": [
+    628.5,
+    510.1
+   ],
+   "fuera": [
+    629.6,
+    511.3
+   ],
+   "centro": [
+    627.3,
+    507.2
+   ],
+   "radio": 3,
+   "calle": "salida-arrabal",
+   "ganado": [
+    {
+     "t": "gallina",
+     "n": 6
+    },
+    {
+     "t": "cerdo",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "id": "corral-7",
+   "que": "vacas",
+   "clase": "INV",
+   "portillo": [
+    908.6,
+    550.8
+   ],
+   "fuera": [
+    909.7,
+    552
+   ],
+   "centro": [
+    907.8,
+    542.3
+   ],
+   "radio": 6,
+   "calle": "arrastrabueyes",
+   "ganado": [
+    {
+     "t": "vaca",
+     "n": 3
+    },
+    {
+     "t": "gallina",
+     "n": 5
+    }
+   ]
+  },
+  {
+   "id": "corral-8",
+   "que": "ovejas",
+   "clase": "INV",
+   "portillo": [
+    904,
+    500.3
+   ],
+   "fuera": [
+    905.3,
+    499.4
+   ],
+   "centro": [
+    895.4,
+    500.2
+   ],
+   "radio": 6,
+   "calle": "matadero",
+   "ganado": [
+    {
+     "t": "oveja",
+     "n": 16
+    }
+   ]
+  },
+  {
+   "id": "corral-9",
+   "que": "bueyes",
+   "clase": "INV",
+   "portillo": [
+    820,
+    366.2
+   ],
+   "fuera": [
+    818.8,
+    367.3
+   ],
+   "centro": [
+    821.1,
+    357
+   ],
+   "radio": 6,
+   "calle": "plateria",
+   "ganado": [
+    {
+     "t": "vaca",
+     "n": 4
+    }
+   ]
+  },
+  {
+   "id": "corral-10",
+   "que": "cerdos",
+   "clase": "INV",
+   "portillo": [
+    807.3,
+    482.8
+   ],
+   "fuera": [
+    808.7,
+    482
+   ],
+   "centro": [
+    800.3,
+    484.5
+   ],
+   "radio": 6,
+   "calle": "parra",
+   "ganado": [
+    {
+     "t": "cerdo",
+     "n": 6
+    },
+    {
+     "t": "gallina",
+     "n": 4
+    }
+   ]
+  },
+  {
+   "id": "corral-11",
+   "que": "mulas",
+   "clase": "INV",
+   "portillo": [
+    715.8,
+    339.2
+   ],
+   "fuera": [
+    714.5,
+    338.4
+   ],
+   "centro": [
+    717.9,
+    347.5
+   ],
+   "radio": 6,
+   "calle": "angel",
+   "ganado": []
+  },
+  {
+   "id": "corral-12",
+   "que": "cabras",
+   "clase": "INV",
+   "portillo": [
+    758.7,
+    414.3
+   ],
+   "fuera": [
+    760.2,
+    414
+   ],
+   "centro": [
+    751.2,
+    413.1
+   ],
+   "radio": 6,
+   "calle": "gonzalez-longoria",
+   "ganado": [
+    {
+     "t": "cabra",
+     "n": 8
+    }
+   ]
+  },
+  {
+   "id": "corral-13",
+   "que": "gallinas",
+   "clase": "INV",
+   "portillo": [
+    736.7,
+    392.3
+   ],
+   "fuera": [
+    737.3,
+    390.8
+   ],
+   "centro": [
+    739.9,
+    400.9
+   ],
+   "radio": 6,
+   "calle": "gonzalez-longoria",
+   "ganado": [
+    {
+     "t": "gallina",
+     "n": 9
+    },
+    {
+     "t": "cerdo",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "id": "corral-14",
+   "que": "vacas",
+   "clase": "INV",
+   "portillo": [
+    719.2,
+    584.7
+   ],
+   "fuera": [
+    720.1,
+    586
+   ],
+   "centro": [
+    717.1,
+    577.7
+   ],
+   "radio": 6,
+   "calle": "abrazamozas",
+   "ganado": [
+    {
+     "t": "vaca",
+     "n": 3
+    },
+    {
+     "t": "gallina",
+     "n": 5
+    }
+   ]
+  },
+  {
+   "id": "corral-15",
+   "que": "ovejas",
+   "clase": "INV",
+   "portillo": [
+    649,
+    660.8
+   ],
+   "fuera": [
+    648.4,
+    662.3
+   ],
+   "centro": [
+    656.4,
+    656.4
+   ],
+   "radio": 6,
+   "calle": "huertos",
+   "ganado": [
+    {
+     "t": "oveja",
+     "n": 16
+    }
+   ]
+  },
+  {
+   "id": "corral-16",
+   "que": "bueyes",
+   "clase": "INV",
+   "portillo": [
+    676.6,
+    672.8
+   ],
+   "fuera": [
+    675.9,
+    674.3
+   ],
+   "centro": [
+    673.9,
+    664
+   ],
+   "radio": 6,
+   "calle": "huertos",
+   "ganado": [
+    {
+     "t": "vaca",
+     "n": 4
+    }
+   ]
+  },
+  {
+   "id": "corral-17",
+   "que": "cerdos",
+   "clase": "INV",
+   "portillo": [
+    717.2,
+    303.1
+   ],
+   "fuera": [
+    718,
+    301.7
+   ],
+   "centro": [
+    709.4,
+    306.6
+   ],
+   "radio": 6,
+   "calle": "barrionuevo",
+   "ganado": [
+    {
+     "t": "cerdo",
+     "n": 6
+    },
+    {
+     "t": "gallina",
+     "n": 4
+    }
+   ]
+  },
+  {
+   "id": "corral-18",
+   "que": "mulas",
+   "clase": "INV",
+   "portillo": [
+    637.3,
+    462.9
+   ],
+   "fuera": [
+    638.2,
+    464.2
+   ],
+   "centro": [
+    637,
+    454.8
+   ],
+   "radio": 6,
+   "calle": "obispo",
+   "ganado": []
+  },
+  {
+   "id": "corral-19",
+   "que": "cabras",
+   "clase": "INV",
+   "portillo": [
+    632.5,
+    630.7
+   ],
+   "fuera": [
+    633.9,
+    631.5
+   ],
+   "centro": [
+    623.4,
+    622.3
+   ],
+   "radio": 6,
+   "calle": "jazmin-final",
+   "ganado": [
+    {
+     "t": "cabra",
+     "n": 8
+    }
+   ]
+  },
+  {
+   "id": "corral-20",
+   "que": "gallinas",
+   "clase": "INV",
+   "portillo": [
+    599.2,
+    541.6
+   ],
+   "fuera": [
+    599.6,
+    540.1
+   ],
+   "centro": [
+    593.5,
+    547.4
+   ],
+   "radio": 6,
+   "calle": "alegria",
+   "ganado": [
+    {
+     "t": "gallina",
+     "n": 9
+    },
+    {
+     "t": "cerdo",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "id": "corral-21",
+   "que": "vacas",
+   "clase": "INV",
+   "portillo": [
+    569,
+    339.1
+   ],
+   "fuera": [
+    570,
+    340.3
+   ],
+   "centro": [
+    567.6,
+    331.2
+   ],
+   "radio": 6,
+   "calle": "traviesa",
+   "ganado": [
+    {
+     "t": "vaca",
+     "n": 3
+    },
+    {
+     "t": "gallina",
+     "n": 5
+    }
+   ]
+  },
+  {
+   "id": "corral-22",
+   "que": "ovejas",
+   "clase": "INV",
+   "portillo": [
+    502.5,
+    418.2
+   ],
+   "fuera": [
+    503.5,
+    419.5
+   ],
+   "centro": [
+    499.9,
+    411.4
+   ],
+   "radio": 6,
+   "calle": "tahona",
+   "ganado": [
+    {
+     "t": "oveja",
+     "n": 16
+    }
+   ]
+  },
+  {
+   "id": "corral-23",
+   "que": "bueyes",
+   "clase": "INV",
+   "portillo": [
+    532.4,
+    361.3
+   ],
+   "fuera": [
+    534,
+    361
+   ],
+   "centro": [
+    525.2,
+    360.5
+   ],
+   "radio": 6,
+   "calle": "palanca",
+   "ganado": [
+    {
+     "t": "vaca",
+     "n": 4
+    }
+   ]
+  },
+  {
+   "id": "corral-24",
+   "que": "cerdos",
+   "clase": "INV",
+   "portillo": [
+    524.6,
+    319
+   ],
+   "fuera": [
+    526.2,
+    318.7
+   ],
+   "centro": [
+    516.8,
+    315.4
+   ],
+   "radio": 6,
+   "calle": "palanca",
+   "ganado": [
+    {
+     "t": "cerdo",
+     "n": 6
+    },
+    {
+     "t": "gallina",
+     "n": 4
+    }
+   ]
+  },
+  {
+   "id": "corral-25",
+   "que": "mulas",
+   "clase": "INV",
+   "portillo": [
+    497,
+    200.1
+   ],
+   "fuera": [
+    498.4,
+    199.4
+   ],
+   "centro": [
+    489,
+    199.1
+   ],
+   "radio": 6,
+   "calle": "palanca",
+   "ganado": []
+  },
+  {
+   "id": "corral-26",
+   "que": "cabras",
+   "clase": "INV",
+   "portillo": [
+    787.2,
+    542.7
+   ],
+   "fuera": [
+    788.6,
+    543.4
+   ],
+   "centro": [
+    783.8,
+    536.3
+   ],
+   "radio": 6,
+   "calle": "doctor-armenteros",
+   "ganado": [
+    {
+     "t": "cabra",
+     "n": 8
+    }
+   ]
+  },
+  {
+   "id": "corral-27",
+   "que": "gallinas",
+   "clase": "INV",
+   "portillo": [
+    691.1,
+    567.6
+   ],
+   "fuera": [
+    692.2,
+    568.7
+   ],
+   "centro": [
+    686.7,
+    560.6
+   ],
+   "radio": 6,
+   "calle": "monjas",
+   "ganado": [
+    {
+     "t": "gallina",
+     "n": 9
+    },
+    {
+     "t": "cerdo",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "id": "corral-28",
+   "que": "vacas",
+   "clase": "INV",
+   "portillo": [
+    617.5,
+    206.8
+   ],
+   "fuera": [
+    616.2,
+    207.8
+   ],
+   "centro": [
+    624.8,
+    204.8
+   ],
+   "radio": 6,
+   "calle": "barrionuevo",
+   "ganado": [
+    {
+     "t": "vaca",
+     "n": 3
+    },
+    {
+     "t": "gallina",
+     "n": 5
+    }
+   ]
+  }
+ ]
+}

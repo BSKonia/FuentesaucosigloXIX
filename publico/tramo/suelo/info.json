@@ -1,0 +1,52 @@
+[
+ {
+  "nombre": "dirt_floor",
+  "metros": 2.07,
+  "media": [
+   0.4735,
+   0.2641,
+   0.129
+  ],
+  "alturaMedia": 0.519
+ },
+ {
+  "nombre": "dry_ground_rocks",
+  "metros": 4.0,
+  "media": [
+   0.3162,
+   0.1854,
+   0.0859
+  ],
+  "alturaMedia": 0.467
+ },
+ {
+  "nombre": "brown_mud_dry",
+  "metros": 1.3,
+  "media": [
+   0.1946,
+   0.1206,
+   0.057
+  ],
+  "alturaMedia": 0.537
+ },
+ {
+  "nombre": "forrest_ground_01",
+  "metros": 2.0,
+  "media": [
+   0.2938,
+   0.25,
+   0.1215
+  ],
+  "alturaMedia": 0.542
+ },
+ {
+  "nombre": "cobblestone_floor_13",
+  "metros": 2.0,
+  "media": [
+   0.2787,
+   0.2249,
+   0.1354
+  ],
+  "alturaMedia": 0.566
+ }
+]

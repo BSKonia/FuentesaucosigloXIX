@@ -1,0 +1,42 @@
+{
+ "nota": "Campo alrededor de la villa. Metros locales: x al este, y al norte. Zonas y caminos calcados del vuelo de 1956-57 (VER: que en 1812 fuera igual es suposición). Las parcelas las sortea herramientas/mapa/campo.py (INV). Para corregir una parcela concreta, añade una línea en 'correcciones' y vuelve a ejecutar la herramienta.",
+ "reparto": { "clase": "VER", "nota": "Año y vez (E-02), mucha viña (E-08) y garbanzo sobre la hoja que descansa. Las proporciones exactas son INV", "vina": 0.13, "cereal_en_descanso": 0.5, "cebada_en_lo_sembrado": 0.27, "garbanzo_en_lo_que_descansa": 0.2 },
+ "momentos": {
+  "nota": "Estado de la mies en cada momento. INV, a partir de HISTORIA 12",
+  "1808-mayo": { "trigo": { "en_pie": 1 }, "cebada": { "en_pie": 1 } },
+  "1812-junio": { "trigo": { "en_pie": 1 }, "cebada": { "en_pie": 0.8, "gavillas": 0.15, "rastrojo": 0.05 } },
+  "1812-julio": { "trigo": { "en_pie": 0.34, "gavillas": 0.3, "rastrojo": 0.18, "pisado": 0.18 }, "cebada": { "rastrojo": 0.7, "gavillas": 0.1, "pisado": 0.2 } }
+ },
+ "zonas": [
+  { "id": "prado-fuentes", "tipo": "prado", "clase": "INV", "nota": "Hierba alrededor de las fuentes Cohahices y del molino", "puntos": [[38,-132],[84,-126],[98,-84],[92,-48],[58,-46],[34,-88]] },
+  { "id": "vega", "tipo": "huerta", "clase": "VER", "nota": "Huertas entre dos líneas de árboles en 1956; la Corografía pone huertas regadas al oeste (V-24)", "puntos": [[-20,170],[20,260],[60,340],[110,380],[180,420],[260,480],[310,540],[350,600],[400,640],[470,665],[505,670],[500,590],[450,510],[400,460],[330,400],[290,350],[230,280],[160,210],[100,150],[40,110]] },
+  { "id": "prado-boyal", "tipo": "prado", "clase": "VER", "nota": "Gran mancha oscura al noreste en 1956. La Corografía cita un prado boyal y otro llamado Casafranca, sin situarlos", "puntos": [[860,1040],[850,1180],[900,1230],[1050,1320],[1280,1450],[1310,1600],[1300,1720],[1400,1740],[1520,1760],[1490,1650],[1380,1400],[1290,1310],[1300,1100],[1250,960],[1130,950],[1050,1020],[950,1040]] },
+  { "id": "prado-norte", "tipo": "prado", "clase": "VER", "nota": "Pradera junto al arroyo, al norte de las casas", "puntos": [[525,655],[520,720],[600,780],[820,800],[830,770],[740,725],[620,680]] },
+  { "id": "eras-oeste", "tipo": "era", "clase": "VER", "nota": "Terreno claro con círculos en 1956, a la llegada del camino: eras. Que ya lo fueran en 1812 es suposición", "puntos": [[425,-30],[415,75],[470,118],[500,108],[552,112],[553,-35],[490,-60]] },
+  { "id": "eras-este", "tipo": "era", "clase": "VER", "nota": "Como la anterior. En 1956 llegaban más al sur; aquí se acortan para dejar mies junto al camino: INV", "puntos": [[568,90],[568,118],[640,125],[720,105],[700,90]] }
+ ],
+ "arroyos": [
+  { "id": "fuente", "clase": "VER", "nota": "Sale de una balsa que se ve en 1956 al suroeste, a la derecha de quien va a Salamanca. No es la fuente Cohahices, que está más cerca de la villa (V-39)", "arboles": 0.5, "puntos": [[-100,-490],[-70,-450],[-20,-370],[0,-250],[20,-150],[30,-100],[-10,-50],[-40,20]] },
+  { "id": "caz", "clase": "VER", "nota": "Línea de árboles del sur de la vega", "arboles": 0.8, "puntos": [[-40,20],[30,100],[100,150],[160,210],[230,280],[290,350],[330,400],[400,460],[450,510],[500,585],[512,650]] },
+  { "id": "arroyo", "clase": "VER", "nota": "Línea de árboles del norte de la vega; sigue hacia el prado. El enlace junto a las casas es INV", "arboles": 1, "puntos": [[40,110],[-20,170],[20,260],[60,340],[110,380],[180,420],[260,480],[310,540],[350,600],[400,640],[470,670],[512,650],[575,675],[615,690],[640,760],[670,850],[690,950],[740,1010],[850,1060],[980,1160],[1130,1290],[1330,1480],[1390,1620],[1450,1790],[1600,1900]] }
+ ],
+ "caminos": [
+  {"nombre": "A las fuentes Cohahices", "clase": "VER", "ancho": 4, "puntos": [[76,-80],[110,-62],[154,-52],[239,-24],[334,4],[419,61],[455,116]]},
+  { "nombre": "Al oeste", "clase": "VER", "ancho": 3.5, "puntos": [[-1000,60],[-400,80],[-180,130],[0,110],[200,108],[320,135],[440,172]] },
+  { "nombre": "Del suroeste", "clase": "VER", "ancho": 3.5, "puntos": [[500,120],[440,70],[405,-30],[385,-130],[330,-210],[240,-290],[140,-380],[30,-560],[-100,-740],[-270,-980],[-700,-1500]] },
+  { "nombre": "Del molino", "clase": "VER", "ancho": 3, "puntos": [[405,-20],[250,-60],[120,-90],[50,-110]] },
+  { "nombre": "De Peñaranda", "clase": "VER", "ancho": 4, "puntos": [[850,350],[950,260],[1100,130],[1290,-170],[1340,-400],[1400,-700],[1500,-900],[1620,-1060],[2000,-1450],[2250,-1900]] },
+  { "nombre": "Del sureste", "clase": "VER", "ancho": 3, "puntos": [[572,95],[640,-60],[760,-240],[870,-410],[950,-600],[1100,-730],[1400,-860]] },
+  { "nombre": "De Toro", "clase": "VER", "ancho": 4.5, "puntos": [[925,690],[1100,820],[1250,980],[1450,1300],[1700,1600],[1950,1990]] },
+  { "nombre": "Del norte", "clase": "VER", "ancho": 3.5, "puntos": [[690,815],[760,1100],[800,1280],[900,1400],[1080,1700],[1200,1990]] },
+  { "nombre": "Del noroeste", "clase": "VER", "ancho": 3.5, "puntos": [[530,700],[515,850],[380,1200],[200,1550],[50,1990]] },
+  { "nombre": "De Zamora", "clase": "VER", "ancho": 4, "puntos": [[520,810],[380,780],[150,840],[0,930],[-300,960],[-1000,920]] },
+  { "nombre": "Del este", "clase": "VER", "ancho": 3, "puntos": [[1180,850],[1500,850],[1800,960],[2100,1130],[2600,1380]] }
+ ],
+ "correcciones": [
+  { "poligono": [[566,-72],[596,-72],[604,86],[566,86]], "cultivo": "trigo", "clase": "INV", "nota": "Mies junto al punto de salida" },
+  { "poligono": [[598,-72],[628,-72],[642,86],[606,86]], "cultivo": "cebada", "clase": "INV", "nota": "Segunda tierra, detrás de la primera" },
+  { "poligono": [[536,-240],[582,-240],[588,-168],[548,-168]], "cultivo": "barbecho", "clase": "INV", "nota": "Barbecho donde pasta el primer rebaño" },
+  { "poligono": [[494,-150],[536,-138],[549,-40],[492,-64]], "cultivo": "cebada", "clase": "INV", "nota": "Mies al otro lado, antes de las eras" }
+ ]
+}
